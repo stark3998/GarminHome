@@ -1,0 +1,681 @@
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Attention,1,14,23]; ]
+import Toybox.Attention;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Communications,2,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 6; @symbol_classdef = [ThermostatControlDelegate,6,6,31]; @symbol_extends<0> = [WatchUi,6,40,47]; @symbol_extends<1> = [BehaviorDelegate,6,48,64]; ]
+class ThermostatControlDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 8; @position = 16; @symbol_vardef = [_deviceId,8,16,25]; @symbol_type<0> = [String,8,29,35]; ]
+    private
+    var _deviceId as String;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; @symbol_param<0> = [deviceId,10,24,32]; @symbol_param<0>_type<0> = [String,10,36,42]; ]
+    function initialize(deviceId as String) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_10_44_13_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 11 8 ]
+        symbol [ BehaviorDelegate %tmp.2 11 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 11 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 12 8 ]
+        %tmp.4 = lgetv %deviceId;
+        symbol [ deviceId %tmp.4 12 20 28 ];
+        symbol [ _deviceId ? 12 8 17 ];
+        putv self :_deviceId %tmp.4;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_10_44_13_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 15; @symbol_functiondef = [onTap,15,13,18]; @symbol_param<0> = [evt,15,19,22]; @symbol_param<0>_type<0> = [ClickEvent,15,26,36]; @symbol_return<0> = [Boolean,15,41,48]; ]
+    function onTap(evt as ClickEvent) as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 16 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %coords.1 = local;
+        symbol [ coords %coords.1 16 12 18 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 16 21 24 ];
+        symbol [ getCoordinates %tmp.2 16 25 39 ];
+        %tmp.2 = getv function %tmp.1 :getCoordinates;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %coords.1 %tmp.3;
+        symbol [ coords %coords.1 16 12 18 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 17 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %y.2 = local;
+        symbol [ y %y.2 17 12 13 ];
+        %tmp.4 = lgetv %coords.1;
+        symbol [ coords %tmp.4 17 16 22 ];
+        %tmp.5 = 1;
+        %tmp.6 = agetv %tmp.4 %tmp.5;
+        lputv %y.2 %tmp.6;
+        symbol [ y %y.2 17 12 13 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 18 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %screenHeight.3 = local;
+        symbol [ screenHeight %screenHeight.3 18 12 24 ];
+        %tmp.7 = 454;
+        lputv %screenHeight.3 %tmp.7;
+        symbol [ screenHeight %screenHeight.3 18 12 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 19 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %midpoint.4 = local;
+        symbol [ midpoint %midpoint.4 19 12 20 ];
+        %tmp.8 = lgetv %screenHeight.3;
+        symbol [ screenHeight %tmp.8 19 23 35 ];
+        %tmp.9 = 2;
+        %tmp.10 = div %tmp.8 %tmp.9;
+        lputv %midpoint.4 %tmp.10;
+        symbol [ midpoint %midpoint.4 19 12 20 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 21 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %view.5 = local;
+        symbol [ view %view.5 21 12 16 ];
+        %tmp.11 = self;
+        symbol [ getView %tmp.12 21 19 26 ];
+        %tmp.12 = getv function %tmp.11 :getView;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        lputv %view.5 %tmp.13;
+        symbol [ view %view.5 21 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 22 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_8_24_8_if_stmt:
+        %tmp.14 = lgetv %view.5;
+        symbol [ view %tmp.14 22 12 16 ];
+        %tmp.15 = null;
+        %tmp.16 = eq %tmp.14 %tmp.15;
+        bf %tmp.16 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_8_24_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_26_24_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 23 12 ]
+        %tmp.17 = false;
+        ret %tmp.17;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_26_24_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_22_8_24_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 26 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop" ]
+        %target.6 = local;
+        symbol [ target %target.6 26 12 18 ];
+        %tmp.18 = lgetv %view.5;
+        symbol [ view %tmp.18 26 21 25 ];
+        symbol [ getTargetTemp %tmp.19 26 26 39 ];
+        %tmp.19 = getv function %tmp.18 :getTargetTemp;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        lputv %target.6 %tmp.20;
+        symbol [ target %target.6 26 12 18 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 27 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_stmt:
+        %tmp.21 = lgetv %y.2;
+        symbol [ y %tmp.21 27 12 13 ];
+        %tmp.22 = lgetv %midpoint.4;
+        symbol [ midpoint %tmp.22 27 16 24 ];
+        %tmp.23 = lt %tmp.21 %tmp.22;
+        bf %tmp.23 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_26_29_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 28 12 ]
+        %tmp.24 = lgetv %target.6;
+        symbol [ target %tmp.24 28 12 18 ];
+        %tmp.25 = 1;
+        %tmp.26 = add %tmp.24 %tmp.25;
+        lputv %target.6 %tmp.26;
+        symbol [ target %target.6 28 12 18 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_26_29_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_29_15_31_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 30 12 ]
+        %tmp.27 = lgetv %target.6;
+        symbol [ target %tmp.27 30 12 18 ];
+        %tmp.28 = 1;
+        %tmp.29 = sub %tmp.27 %tmp.28;
+        lputv %target.6 %tmp.29;
+        symbol [ target %target.6 30 12 18 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_29_15_31_8_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_27_8_31_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 32 8 ]
+        %tmp.30 = lgetv %view.5;
+        symbol [ view %tmp.30 32 8 12 ];
+        symbol [ setTargetTemp %tmp.31 32 13 26 ];
+        %tmp.31 = getv function %tmp.30 :setTargetTemp;
+        %tmp.32 = lgetv %target.6;
+        symbol [ target %tmp.32 32 27 33 ];
+        invoke %tmp.30 %tmp.31(%tmp.32);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 33 8 ]
+        symbol [ WatchUi %tmp.33 33 8 15 ];
+        %tmp.33 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.34 33 16 29 ];
+        %tmp.34 = getv function %tmp.33 :requestUpdate;
+        invoke %tmp.33 %tmp.34();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 35 8 ]
+        %tmp.35 = self;
+        symbol [ sendTempCommand %tmp.36 35 8 23 ];
+        %tmp.36 = getv function %tmp.35 :sendTempCommand;
+        %tmp.37 = lgetv %view.5;
+        symbol [ view %tmp.37 35 24 28 ];
+        symbol [ getTargetTemp %tmp.38 35 29 42 ];
+        %tmp.38 = getv function %tmp.37 :getTargetTemp;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        invoke %tmp.35 %tmp.36(%tmp.39);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 36 8 ]
+        %tmp.40 = true;
+        ret %tmp.40;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_15_49_37_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 39; @symbol_functiondef = [onHold,39,13,19]; @symbol_param<0> = [evt,39,20,23]; @symbol_param<0>_type<0> = [ClickEvent,39,27,37]; @symbol_return<0> = [Boolean,39,42,49]; ]
+    function onHold(evt as ClickEvent) as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_39_50_42_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 40 8 ]
+        %tmp.1 = self;
+        symbol [ showModeMenu %tmp.2 40 8 20 ];
+        %tmp.2 = getv function %tmp.1 :showModeMenu;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 41 8 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_39_50_42_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 44; @symbol_functiondef = [onMenu,44,13,19]; @symbol_return<0> = [Boolean,44,25,32]; ]
+    function onMenu() as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_44_33_47_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 45 8 ]
+        %tmp.1 = self;
+        symbol [ showModeMenu %tmp.2 45 8 20 ];
+        %tmp.2 = getv function %tmp.1 :showModeMenu;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 46 8 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_44_33_47_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 49; @symbol_functiondef = [onBack,49,13,19]; @symbol_return<0> = [Boolean,49,25,32]; ]
+    function onBack() as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_49_33_52_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 50 8 ]
+        symbol [ WatchUi %tmp.1 50 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 50 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 50 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.4 50 32 43 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 51 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_49_33_52_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 54; @symbol_functiondef = [showModeMenu,54,21,33]; ]
+    private
+    function showModeMenu() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_54_44_61_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 55 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_54_44_61_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_54_44_61_4_stop" ]
+        %menu.1 = local;
+        symbol [ menu %menu.1 55 12 16 ];
+        symbol [ WatchUi %tmp.3 55 23 30 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.4 55 31 36 ];
+        %tmp.4 = getv function ? %tmp.3 :Menu2;
+        %tmp.5 = newd 1;
+        %tmp.7 = const :title;
+        symbol [ title %tmp.7 55 39 44 const ];
+        %tmp.8 = "Thermostat Mode";
+        %tmp.9 = dup %tmp.5;
+        %tmp.10 = aputv %tmp.9 %tmp.7 %tmp.8;
+        %tmp.1 = newc %tmp.4 (%tmp.10);
+        lputv %menu.1 %tmp.1;
+        symbol [ menu %menu.1 55 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 56 8 ]
+        %tmp.11 = lgetv %menu.1;
+        symbol [ menu %tmp.11 56 8 12 ];
+        symbol [ addItem %tmp.12 56 13 20 ];
+        %tmp.12 = getv function %tmp.11 :addItem;
+        symbol [ WatchUi %tmp.15 56 25 32 ];
+        %tmp.15 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.16 56 33 41 ];
+        %tmp.16 = getv function ? %tmp.15 :MenuItem;
+        %tmp.17 = "Heat";
+        %tmp.18 = null;
+        %tmp.19 = "heat";
+        %tmp.20 = null;
+        %tmp.13 = newc %tmp.16 (%tmp.17, %tmp.18, %tmp.19, %tmp.20);
+        invoke %tmp.11 %tmp.12(%tmp.13);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 57 8 ]
+        %tmp.21 = lgetv %menu.1;
+        symbol [ menu %tmp.21 57 8 12 ];
+        symbol [ addItem %tmp.22 57 13 20 ];
+        %tmp.22 = getv function %tmp.21 :addItem;
+        symbol [ WatchUi %tmp.25 57 25 32 ];
+        %tmp.25 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.26 57 33 41 ];
+        %tmp.26 = getv function ? %tmp.25 :MenuItem;
+        %tmp.27 = "Cool";
+        %tmp.28 = null;
+        %tmp.29 = "cool";
+        %tmp.30 = null;
+        %tmp.23 = newc %tmp.26 (%tmp.27, %tmp.28, %tmp.29, %tmp.30);
+        invoke %tmp.21 %tmp.22(%tmp.23);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 58 8 ]
+        %tmp.31 = lgetv %menu.1;
+        symbol [ menu %tmp.31 58 8 12 ];
+        symbol [ addItem %tmp.32 58 13 20 ];
+        %tmp.32 = getv function %tmp.31 :addItem;
+        symbol [ WatchUi %tmp.35 58 25 32 ];
+        %tmp.35 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.36 58 33 41 ];
+        %tmp.36 = getv function ? %tmp.35 :MenuItem;
+        %tmp.37 = "Auto";
+        %tmp.38 = null;
+        %tmp.39 = "auto";
+        %tmp.40 = null;
+        %tmp.33 = newc %tmp.36 (%tmp.37, %tmp.38, %tmp.39, %tmp.40);
+        invoke %tmp.31 %tmp.32(%tmp.33);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 59 8 ]
+        %tmp.41 = lgetv %menu.1;
+        symbol [ menu %tmp.41 59 8 12 ];
+        symbol [ addItem %tmp.42 59 13 20 ];
+        %tmp.42 = getv function %tmp.41 :addItem;
+        symbol [ WatchUi %tmp.45 59 25 32 ];
+        %tmp.45 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.46 59 33 41 ];
+        %tmp.46 = getv function ? %tmp.45 :MenuItem;
+        %tmp.47 = "Off";
+        %tmp.48 = null;
+        %tmp.49 = "off";
+        %tmp.50 = null;
+        %tmp.43 = newc %tmp.46 (%tmp.47, %tmp.48, %tmp.49, %tmp.50);
+        invoke %tmp.41 %tmp.42(%tmp.43);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 60 8 ]
+        symbol [ WatchUi %tmp.51 60 8 15 ];
+        %tmp.51 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.52 60 16 24 ];
+        %tmp.52 = getv function %tmp.51 :pushView;
+        %tmp.53 = lgetv %menu.1;
+        symbol [ menu %tmp.53 60 25 29 ];
+        symbol [ $ %tmp.57 60 35 36 ];
+        %tmp.57 = getm $;
+        symbol [ ThermostatModeDelegate %tmp.58 60 37 59 ];
+        %tmp.58 = getv %tmp.57 :ThermostatModeDelegate;
+        symbol [ _deviceId %tmp.60 60 60 69 ];
+        %tmp.60 = getv ? :_deviceId;
+        %tmp.54 = newc %tmp.58 (%tmp.60);
+        symbol [ WatchUi %tmp.61 60 72 79 ];
+        %tmp.61 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_UP %tmp.62 60 80 88 ];
+        %tmp.62 = getv %tmp.61 :SLIDE_UP;
+        invoke %tmp.51 %tmp.52(%tmp.53, %tmp.54, %tmp.62);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_54_44_61_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 63; @symbol_functiondef = [sendTempCommand,63,21,36]; @symbol_param<0> = [temp,63,37,41]; @symbol_param<0>_type<0> = [Number,63,45,51]; ]
+    private
+    function sendTempCommand(temp as Number) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_63_61_69_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 64 8 ]
+        symbol [ ApiClient %tmp.2 64 8 17 ];
+        %tmp.2 = getv ? :ApiClient;
+        symbol [ post %tmp.3 64 18 22 ];
+        %tmp.3 = getv function %tmp.2 :post;
+        %tmp.4 = "/api/devices/";
+        symbol [ _deviceId %tmp.6 65 30 39 ];
+        %tmp.6 = getv ? :_deviceId;
+        %tmp.7 = add %tmp.4 %tmp.6;
+        %tmp.8 = "/command";
+        %tmp.9 = add %tmp.7 %tmp.8;
+        %tmp.10 = newd 2;
+        %tmp.11 = "command";
+        %tmp.12 = "set_temp";
+        %tmp.13 = dup %tmp.10;
+        %tmp.14 = aputv %tmp.13 %tmp.11 %tmp.12;
+        %tmp.15 = "value";
+        %tmp.16 = lgetv %temp;
+        symbol [ temp %tmp.16 66 49 53 ];
+        %tmp.17 = dup %tmp.14;
+        %tmp.18 = aputv %tmp.17 %tmp.15 %tmp.16;
+        %tmp.19 = self;
+        symbol [ method %tmp.20 67 12 18 ];
+        %tmp.20 = getv function %tmp.19 :method;
+        %tmp.22 = const :onCommandResult;
+        symbol [ onCommandResult %tmp.22 67 20 35 const ];
+        %tmp.23 = invoke %tmp.19 %tmp.20(%tmp.22);
+        invoke %tmp.2 %tmp.3(%tmp.9, %tmp.18, %tmp.23);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_63_61_69_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 71; @symbol_functiondef = [onCommandResult,71,13,28]; @symbol_param<0> = [responseCode,71,29,41]; @symbol_param<0>_type<0> = [Number,71,45,51]; @symbol_param<1> = [data,71,53,57]; @symbol_param<1>_type<0> = [Dictionary,71,61,71]; @symbol_param<1>_type<1> = [String,71,75,81]; ]
+    function onCommandResult(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_71_99_75_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 72 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_8_74_8_if_stmt:
+        %tmp.1 = lgetv %responseCode;
+        symbol [ responseCode %tmp.1 72 12 24 ];
+        %tmp.2 = 200;
+        %tmp.3 = ne %tmp.1 %tmp.2;
+        bf %tmp.3 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_8_74_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_8_74_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_33_74_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 73 12 ]
+        %tmp.4 = self;
+        symbol [ vibrate %tmp.5 73 12 19 ];
+        %tmp.5 = getv function %tmp.4 :vibrate;
+        invoke %tmp.4 %tmp.5();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_33_74_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_8_74_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_72_8_74_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_71_99_75_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 77; @symbol_functiondef = [getView,77,21,28]; @symbol_return<0> = [ThermostatControlView,77,34,55]; ]
+    private
+    function getView() as ThermostatControlView or Null {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_77_57_79_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 78 8 ]
+        symbol [ WatchUi %tmp.1 78 15 22 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ getCurrentView %tmp.2 78 23 37 ];
+        %tmp.2 = getv function %tmp.1 :getCurrentView;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 0;
+        %tmp.5 = agetv %tmp.3 %tmp.4;
+        %tmp.6 = as %tmp.5 ThermostatControlView or Null;
+        symbol [ ThermostatControlView %tmp.6 78 46 67 ];
+        ret %tmp.6;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_77_57_79_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 81; @symbol_functiondef = [vibrate,81,23,30]; ]
+    protected
+    function vibrate() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_81_41_89_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 82 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_8_88_8_if_stmt:
+        symbol [ Attention %tmp.1 82 12 21 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        %tmp.3 = const :vibrate;
+        symbol [ vibrate %tmp.3 82 27 34 const ];
+        %tmp.4 = canhazplz %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_8_88_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_8_88_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_36_88_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 83 12 ]
+        symbol [ Attention %tmp.5 83 12 21 ];
+        %tmp.5 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.6 83 22 29 ];
+        %tmp.6 = getv function %tmp.5 :vibrate;
+        %tmp.7 = newa 3 Array<VibeProfile>;
+        symbol [ Array %tmp.7 87 17 22 ];
+        symbol [ VibeProfile %tmp.7 87 23 34 ];
+        symbol [ Attention %tmp.10 84 20 29 ];
+        %tmp.10 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.11 84 30 41 ];
+        %tmp.11 = getv function ? %tmp.10 :VibeProfile;
+        %tmp.12 = 50;
+        %tmp.13 = 100;
+        %tmp.8 = newc %tmp.11 (%tmp.12, %tmp.13);
+        %tmp.14 = dup %tmp.7;
+        %tmp.15 = aputv %tmp.14 0 %tmp.8;
+        symbol [ Attention %tmp.18 85 20 29 ];
+        %tmp.18 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.19 85 30 41 ];
+        %tmp.19 = getv function ? %tmp.18 :VibeProfile;
+        %tmp.20 = 0;
+        %tmp.21 = 50;
+        %tmp.16 = newc %tmp.19 (%tmp.20, %tmp.21);
+        %tmp.22 = dup %tmp.15;
+        %tmp.23 = aputv %tmp.22 1 %tmp.16;
+        symbol [ Attention %tmp.26 86 20 29 ];
+        %tmp.26 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.27 86 30 41 ];
+        %tmp.27 = getv function ? %tmp.26 :VibeProfile;
+        %tmp.28 = 50;
+        %tmp.29 = 100;
+        %tmp.24 = newc %tmp.27 (%tmp.28, %tmp.29);
+        %tmp.30 = dup %tmp.23;
+        %tmp.31 = aputv %tmp.30 2 %tmp.24;
+        invoke %tmp.5 %tmp.6(%tmp.31);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_36_88_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_8_88_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_82_8_88_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_81_41_89_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 92; @symbol_classdef = [ThermostatModeDelegate,92,6,28]; @symbol_extends<0> = [WatchUi,92,37,44]; @symbol_extends<1> = [Menu2InputDelegate,92,45,63]; ]
+class ThermostatModeDelegate extends WatchUi.Menu2InputDelegate {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 92; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 92; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 94; @position = 16; @symbol_vardef = [_deviceId,94,16,25]; @symbol_type<0> = [String,94,29,35]; ]
+    private
+    var _deviceId as String;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 96; @symbol_functiondef = [initialize,96,13,23]; @symbol_param<0> = [deviceId,96,24,32]; @symbol_param<0>_type<0> = [String,96,36,42]; ]
+    function initialize(deviceId as String) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_96_44_99_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 97 8 ]
+        symbol [ Menu2InputDelegate %tmp.2 97 8 26 ];
+        %tmp.2 = getv ? :Menu2InputDelegate;
+        symbol [ initialize %tmp.3 97 27 37 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 98 8 ]
+        %tmp.4 = lgetv %deviceId;
+        symbol [ deviceId %tmp.4 98 20 28 ];
+        symbol [ _deviceId ? 98 8 17 ];
+        putv self :_deviceId %tmp.4;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_96_44_99_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 101; @symbol_functiondef = [onSelect,101,13,21]; @symbol_param<0> = [item,101,22,26]; @symbol_param<0>_type<0> = [MenuItem,101,30,38]; ]
+    function onSelect(item as MenuItem) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 102 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_stop" ]
+        %mode.1 = local;
+        symbol [ mode %mode.1 102 12 16 ];
+        %tmp.1 = lgetv %item;
+        symbol [ item %tmp.1 102 19 23 ];
+        symbol [ getId %tmp.2 102 24 29 ];
+        %tmp.2 = getv function %tmp.1 :getId;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = as %tmp.3 String;
+        symbol [ String %tmp.4 102 35 41 ];
+        lputv %mode.1 %tmp.4;
+        symbol [ mode %mode.1 102 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 104 8 ]
+        symbol [ ApiClient %tmp.6 104 8 17 ];
+        %tmp.6 = getv ? :ApiClient;
+        symbol [ post %tmp.7 104 18 22 ];
+        %tmp.7 = getv function %tmp.6 :post;
+        %tmp.8 = "/api/devices/";
+        symbol [ _deviceId %tmp.10 105 30 39 ];
+        %tmp.10 = getv ? :_deviceId;
+        %tmp.11 = add %tmp.8 %tmp.10;
+        %tmp.12 = "/command";
+        %tmp.13 = add %tmp.11 %tmp.12;
+        %tmp.14 = newd 2;
+        %tmp.15 = "command";
+        %tmp.16 = "set_mode";
+        %tmp.17 = dup %tmp.14;
+        %tmp.18 = aputv %tmp.17 %tmp.15 %tmp.16;
+        %tmp.19 = "value";
+        %tmp.20 = lgetv %mode.1;
+        symbol [ mode %tmp.20 106 49 53 ];
+        %tmp.21 = dup %tmp.18;
+        %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+        %tmp.23 = self;
+        symbol [ method %tmp.24 107 12 18 ];
+        %tmp.24 = getv function %tmp.23 :method;
+        %tmp.26 = const :onModeResult;
+        symbol [ onModeResult %tmp.26 107 20 32 const ];
+        %tmp.27 = invoke %tmp.23 %tmp.24(%tmp.26);
+        invoke %tmp.6 %tmp.7(%tmp.13, %tmp.22, %tmp.27);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 110 8 ]
+        symbol [ WatchUi %tmp.28 110 8 15 ];
+        %tmp.28 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.29 110 16 23 ];
+        %tmp.29 = getv function %tmp.28 :popView;
+        symbol [ WatchUi %tmp.30 110 24 31 ];
+        %tmp.30 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.31 110 32 42 ];
+        %tmp.31 = getv %tmp.30 :SLIDE_DOWN;
+        invoke %tmp.28 %tmp.29(%tmp.31);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 112 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_stop" ]
+        %views.2 = local;
+        symbol [ views %views.2 112 12 17 ];
+        symbol [ WatchUi %tmp.32 112 20 27 ];
+        %tmp.32 = getm $.Toybox.WatchUi;
+        symbol [ getCurrentView %tmp.33 112 28 42 ];
+        %tmp.33 = getv function %tmp.32 :getCurrentView;
+        %tmp.34 = invoke %tmp.32 %tmp.33();
+        lputv %views.2 %tmp.34;
+        symbol [ views %views.2 112 12 17 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 113 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_8_116_8_if_stmt:
+        %tmp.35 = lgetv %views.2;
+        symbol [ views %tmp.35 113 12 17 ];
+        %tmp.36 = 0;
+        %tmp.37 = agetv %tmp.35 %tmp.36;
+        symbol [ ThermostatControlView %tmp.39 113 32 53 ];
+        %tmp.39 = getv ? :ThermostatControlView;
+        %tmp.40 = isa %tmp.37 %tmp.39;
+        bf %tmp.40 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_8_116_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_8_116_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_55_116_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 114 12 ]
+        %tmp.41 = lgetv %views.2;
+        symbol [ views %tmp.41 114 13 18 ];
+        %tmp.42 = 0;
+        %tmp.43 = agetv %tmp.41 %tmp.42;
+        %tmp.44 = as %tmp.43 ThermostatControlView;
+        symbol [ ThermostatControlView %tmp.44 114 25 46 ];
+        symbol [ setMode %tmp.45 114 48 55 ];
+        %tmp.45 = getv function %tmp.44 :setMode;
+        %tmp.46 = lgetv %mode.1;
+        symbol [ mode %tmp.46 114 56 60 ];
+        invoke %tmp.44 %tmp.45(%tmp.46);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 115 12 ]
+        symbol [ WatchUi %tmp.47 115 12 19 ];
+        %tmp.47 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.48 115 20 33 ];
+        %tmp.48 = getv function %tmp.47 :requestUpdate;
+        invoke %tmp.47 %tmp.48();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_55_116_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_8_116_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_113_8_116_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_101_48_117_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 119; @symbol_functiondef = [onBack,119,13,19]; ]
+    function onBack() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_119_30_121_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 120 8 ]
+        symbol [ WatchUi %tmp.1 120 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 120 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 120 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.4 120 32 42 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_DOWN;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_119_30_121_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 123; @symbol_functiondef = [onModeResult,123,13,25]; @symbol_param<0> = [responseCode,123,26,38]; @symbol_param<0>_type<0> = [Number,123,42,48]; @symbol_param<1> = [data,123,50,54]; @symbol_param<1>_type<0> = [Dictionary,123,58,68]; @symbol_param<1>_type<1> = [String,123,72,78]; ]
+    function onModeResult(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_123_96_135_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 124 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_8_134_8_if_stmt:
+        symbol [ Attention %tmp.1 124 12 21 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        %tmp.3 = const :vibrate;
+        symbol [ vibrate %tmp.3 124 27 34 const ];
+        %tmp.4 = canhazplz %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_8_134_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_8_134_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_36_134_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 125 12 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_stmt:
+        %tmp.5 = lgetv %responseCode;
+        symbol [ responseCode %tmp.5 125 16 28 ];
+        %tmp.6 = 200;
+        %tmp.7 = eq %tmp.5 %tmp.6;
+        bf %tmp.7 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_37_127_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 126 16 ]
+        symbol [ Attention %tmp.8 126 16 25 ];
+        %tmp.8 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.9 126 26 33 ];
+        %tmp.9 = getv function %tmp.8 :vibrate;
+        %tmp.10 = newa 1 Array<VibeProfile>;
+        symbol [ Array %tmp.10 126 74 79 ];
+        symbol [ VibeProfile %tmp.10 126 80 91 ];
+        symbol [ Attention %tmp.13 126 39 48 ];
+        %tmp.13 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.14 126 49 60 ];
+        %tmp.14 = getv function ? %tmp.13 :VibeProfile;
+        %tmp.15 = 50;
+        %tmp.16 = 100;
+        %tmp.11 = newc %tmp.14 (%tmp.15, %tmp.16);
+        %tmp.17 = dup %tmp.10;
+        %tmp.18 = aputv %tmp.17 0 %tmp.11;
+        invoke %tmp.8 %tmp.9(%tmp.18);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_37_127_12_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_127_19_133_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" 128 16 ]
+        symbol [ Attention %tmp.19 128 16 25 ];
+        %tmp.19 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.20 128 26 33 ];
+        %tmp.20 = getv function %tmp.19 :vibrate;
+        %tmp.21 = newa 3 Array<VibeProfile>;
+        symbol [ Array %tmp.21 132 21 26 ];
+        symbol [ VibeProfile %tmp.21 132 27 38 ];
+        symbol [ Attention %tmp.24 129 24 33 ];
+        %tmp.24 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.25 129 34 45 ];
+        %tmp.25 = getv function ? %tmp.24 :VibeProfile;
+        %tmp.26 = 50;
+        %tmp.27 = 100;
+        %tmp.22 = newc %tmp.25 (%tmp.26, %tmp.27);
+        %tmp.28 = dup %tmp.21;
+        %tmp.29 = aputv %tmp.28 0 %tmp.22;
+        symbol [ Attention %tmp.32 130 24 33 ];
+        %tmp.32 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.33 130 34 45 ];
+        %tmp.33 = getv function ? %tmp.32 :VibeProfile;
+        %tmp.34 = 0;
+        %tmp.35 = 50;
+        %tmp.30 = newc %tmp.33 (%tmp.34, %tmp.35);
+        %tmp.36 = dup %tmp.29;
+        %tmp.37 = aputv %tmp.36 1 %tmp.30;
+        symbol [ Attention %tmp.40 131 24 33 ];
+        %tmp.40 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.41 131 34 45 ];
+        %tmp.41 = getv function ? %tmp.40 :VibeProfile;
+        %tmp.42 = 50;
+        %tmp.43 = 100;
+        %tmp.38 = newc %tmp.41 (%tmp.42, %tmp.43);
+        %tmp.44 = dup %tmp.37;
+        %tmp.45 = aputv %tmp.44 2 %tmp.38;
+        invoke %tmp.19 %tmp.20(%tmp.45);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_127_19_133_12_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_125_12_133_12_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_36_134_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_8_134_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_124_8_134_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_ThermostatControlDelegate_mc_123_96_135_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc"; @line = 1; ]
+<init> {
+}

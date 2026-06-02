@@ -1,0 +1,51 @@
+{
+  "settings" : [ {
+    "key" : "apiUrl",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "ApiUrlTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "apiKey",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "ApiKeyTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "Temperature" : "Temperature",
+      "Brightness" : "Brightness",
+      "ApiUrlTitle" : "Azure Function URL",
+      "Error" : "Error",
+      "ApiKeyTitle" : "API Key",
+      "Off" : "Off",
+      "AppName" : "GarminHome",
+      "Rooms" : "Rooms",
+      "Loading" : "Loading...",
+      "Groups" : "Groups",
+      "NoData" : "No data yet",
+      "On" : "On",
+      "NoConnection" : "No connection"
+    }
+  }
+}

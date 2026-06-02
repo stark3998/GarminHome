@@ -1,0 +1,1366 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/jaycrapple/Documents/GitHub/GarminHome/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="1" lineNum="10" parent="globals/GarminHomeApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="2" lineNum="8" parent="globals/GarminHomeBackgroundService" pc="268435472" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="3" lineNum="16" parent="globals/GarminHomeApp" pc="268435484" symbol="onStart"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="3" lineNum="17" parent="globals/GarminHomeApp" pc="268435486" symbol="onStart"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="3" lineNum="18" parent="globals/GarminHomeApp" pc="268435501" symbol="onStart"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="4" lineNum="45" parent="globals/GarminHomeApp" pc="268435543" symbol="getSettingsView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="4" lineNum="46" parent="globals/GarminHomeApp" pc="268435545" symbol="getSettingsView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="5" lineNum="34" parent="globals/GarminHomeApp" pc="268435547" symbol="getServiceDelegate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="5" lineNum="35" parent="globals/GarminHomeApp" pc="268435549" symbol="getServiceDelegate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="6" lineNum="25" parent="globals/GarminHomeApp" pc="268435579" symbol="getInitialView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="6" lineNum="26" parent="globals/GarminHomeApp" pc="268435581" symbol="getInitialView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="7" lineNum="12" parent="globals/GarminHomeApp" pc="268435636" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="7" lineNum="13" parent="globals/GarminHomeApp" pc="268435638" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="8" lineNum="38" parent="globals/GarminHomeApp" pc="268435651" symbol="onBackgroundData"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="8" lineNum="39" parent="globals/GarminHomeApp" pc="268435653" symbol="onBackgroundData"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="8" lineNum="40" parent="globals/GarminHomeApp" pc="268435668" symbol="onBackgroundData"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="8" lineNum="42" parent="globals/GarminHomeApp" pc="268435691" symbol="onBackgroundData"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="9" lineNum="30" parent="globals/GarminHomeApp" pc="268435703" symbol="getGlanceView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="9" lineNum="31" parent="globals/GarminHomeApp" pc="268435705" symbol="getGlanceView"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeApp.mc" id="10" lineNum="22" parent="globals/GarminHomeApp" pc="268435735" symbol="onStop"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="14" parent="globals/GarminHomeBackgroundService" pc="268435738" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="15" parent="globals/GarminHomeBackgroundService" pc="268435741" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="16" parent="globals/GarminHomeBackgroundService" pc="268435760" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="18" parent="globals/GarminHomeBackgroundService" pc="268435779" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="19" parent="globals/GarminHomeBackgroundService" pc="268435827" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="20" parent="globals/GarminHomeBackgroundService" pc="268435841" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="23" parent="globals/GarminHomeBackgroundService" pc="268435845" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="11" lineNum="31" parent="globals/GarminHomeBackgroundService" pc="268435886" symbol="onTemporalEvent"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="12" lineNum="10" parent="globals/GarminHomeBackgroundService" pc="268435924" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="12" lineNum="11" parent="globals/GarminHomeBackgroundService" pc="268435926" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="13" lineNum="39" parent="globals/GarminHomeBackgroundService" pc="268435939" symbol="onReceive"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="13" lineNum="40" parent="globals/GarminHomeBackgroundService" pc="268435941" symbol="onReceive"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="13" lineNum="41" parent="globals/GarminHomeBackgroundService" pc="268435965" symbol="onReceive"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" id="13" lineNum="43" parent="globals/GarminHomeBackgroundService" pc="268435983" symbol="onReceive"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="14" lineNum="7" parent="globals/GarminHomeGlanceView" pc="268435998" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="15" lineNum="9" parent="globals/GarminHomeGlanceView" pc="268436010" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="15" lineNum="10" parent="globals/GarminHomeGlanceView" pc="268436012" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="13" parent="globals/GarminHomeGlanceView" pc="268436025" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="14" parent="globals/GarminHomeGlanceView" pc="268436028" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="16" parent="globals/GarminHomeGlanceView" pc="268436045" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="17" parent="globals/GarminHomeGlanceView" pc="268436064" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="18" parent="globals/GarminHomeGlanceView" pc="268436070" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="19" parent="globals/GarminHomeGlanceView" pc="268436100" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="22" parent="globals/GarminHomeGlanceView" pc="268436104" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="23" parent="globals/GarminHomeGlanceView" pc="268436108" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="25" parent="globals/GarminHomeGlanceView" pc="268436124" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="26" parent="globals/GarminHomeGlanceView" pc="268436140" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="27" parent="globals/GarminHomeGlanceView" pc="268436146" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="28" parent="globals/GarminHomeGlanceView" pc="268436162" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="29" parent="globals/GarminHomeGlanceView" pc="268436206" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="30" parent="globals/GarminHomeGlanceView" pc="268436212" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="32" parent="globals/GarminHomeGlanceView" pc="268436246" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="33" parent="globals/GarminHomeGlanceView" pc="268436265" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="36" parent="globals/GarminHomeGlanceView" pc="268436275" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="37" parent="globals/GarminHomeGlanceView" pc="268436291" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="38" parent="globals/GarminHomeGlanceView" pc="268436307" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="39" parent="globals/GarminHomeGlanceView" pc="268436313" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="40" parent="globals/GarminHomeGlanceView" pc="268436329" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="41" parent="globals/GarminHomeGlanceView" pc="268436335" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="43" parent="globals/GarminHomeGlanceView" pc="268436365" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="44" parent="globals/GarminHomeGlanceView" pc="268436384" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="47" parent="globals/GarminHomeGlanceView" pc="268436394" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="48" parent="globals/GarminHomeGlanceView" pc="268436410" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="16" lineNum="49" parent="globals/GarminHomeGlanceView" pc="268436416" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="17" lineNum="53" parent="globals/GarminHomeGlanceView" pc="268436479" symbol="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="17" lineNum="54" parent="globals/GarminHomeGlanceView" pc="268436481" symbol="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="17" lineNum="55" parent="globals/GarminHomeGlanceView" pc="268436493" symbol="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeGlanceView.mc" id="17" lineNum="57" parent="globals/GarminHomeGlanceView" pc="268436499" symbol="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="18" lineNum="7" parent="globals/RoomListView" pc="268436537" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="19" lineNum="6" parent="globals/LightControlView" pc="268436549" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/bin/gen/006-B4260-00/source/Rez.mcgen" id="20" lineNum="7" parent="globals/Rez" pc="268436561" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="21" lineNum="6" parent="globals/DeviceListDelegate" pc="268436581" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="22" lineNum="6" parent="globals/ThermostatControlDelegate" pc="268436593" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="23" lineNum="92" parent="globals/ThermostatModeDelegate" pc="268436605" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="24" lineNum="6" parent="globals/LightControlDelegate" pc="268436617" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="25" lineNum="6" parent="globals/RoomListDelegate" pc="268436629" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="26" lineNum="6" parent="globals/DeviceListView" pc="268436641" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="27" lineNum="6" parent="globals/ThermostatControlView" pc="268436653" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="18" parent="globals/RoomListView" pc="268436665" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="19" parent="globals/RoomListView" pc="268436667" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="20" parent="globals/RoomListView" pc="268436682" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="21" parent="globals/RoomListView" pc="268436690" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="22" parent="globals/RoomListView" pc="268436702" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="23" parent="globals/RoomListView" pc="268436713" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="28" lineNum="25" parent="globals/RoomListView" pc="268436717" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="62" parent="globals/RoomListView" pc="268436725" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="63" parent="globals/RoomListView" pc="268436728" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="65" parent="globals/RoomListView" pc="268436768" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="66" parent="globals/RoomListView" pc="268436777" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="67" parent="globals/RoomListView" pc="268436784" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="68" parent="globals/RoomListView" pc="268436800" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="69" parent="globals/RoomListView" pc="268436807" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="70" parent="globals/RoomListView" pc="268436823" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="71" parent="globals/RoomListView" pc="268436839" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="72" parent="globals/RoomListView" pc="268436855" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="73" parent="globals/RoomListView" pc="268436871" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="75" parent="globals/RoomListView" pc="268436900" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="85" parent="globals/RoomListView" pc="268436984" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="86" parent="globals/RoomListView" pc="268436993" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="87" parent="globals/RoomListView" pc="268437000" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="88" parent="globals/RoomListView" pc="268437037" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="90" parent="globals/RoomListView" pc="268437084" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="91" parent="globals/RoomListView" pc="268437100" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="92" parent="globals/RoomListView" pc="268437107" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="93" parent="globals/RoomListView" pc="268437123" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="94" parent="globals/RoomListView" pc="268437139" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="95" parent="globals/RoomListView" pc="268437155" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="96" parent="globals/RoomListView" pc="268437171" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="98" parent="globals/RoomListView" pc="268437200" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="29" lineNum="108" parent="globals/RoomListView" pc="268437284" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="30" lineNum="14" parent="globals/RoomListView" pc="268437324" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="30" lineNum="15" parent="globals/RoomListView" pc="268437326" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="35" parent="globals/RoomListView" pc="268437339" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="36" parent="globals/RoomListView" pc="268437342" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="38" parent="globals/RoomListView" pc="268437350" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="39" parent="globals/RoomListView" pc="268437375" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="41" parent="globals/RoomListView" pc="268437395" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="42" parent="globals/RoomListView" pc="268437414" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="43" parent="globals/RoomListView" pc="268437420" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="44" parent="globals/RoomListView" pc="268437442" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="45" parent="globals/RoomListView" pc="268437464" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="48" parent="globals/RoomListView" pc="268437475" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="49" parent="globals/RoomListView" pc="268437486" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="50" parent="globals/RoomListView" pc="268437495" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="53" parent="globals/RoomListView" pc="268437502" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="54" parent="globals/RoomListView" pc="268437506" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="55" parent="globals/RoomListView" pc="268437527" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="56" parent="globals/RoomListView" pc="268437548" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="31" lineNum="59" parent="globals/RoomListView" pc="268437568" symbol="onRoomsReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="32" lineNum="28" parent="globals/RoomListView" pc="268437576" symbol="fetchRooms"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="32" lineNum="29" parent="globals/RoomListView" pc="268437578" symbol="fetchRooms"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="32" lineNum="30" parent="globals/RoomListView" pc="268437586" symbol="fetchRooms"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="32" lineNum="31" parent="globals/RoomListView" pc="268437594" symbol="fetchRooms"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="32" lineNum="32" parent="globals/RoomListView" pc="268437605" symbol="fetchRooms"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="111" parent="globals/RoomListView" pc="268437638" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="112" parent="globals/RoomListView" pc="268437641" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="113" parent="globals/RoomListView" pc="268437657" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="115" parent="globals/RoomListView" pc="268437665" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="116" parent="globals/RoomListView" pc="268437677" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="118" parent="globals/RoomListView" pc="268437689" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="119" parent="globals/RoomListView" pc="268437697" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="120" parent="globals/RoomListView" pc="268437723" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="121" parent="globals/RoomListView" pc="268437732" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" id="33" lineNum="122" parent="globals/RoomListView" pc="268437748" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="34" lineNum="20" parent="globals/LightControlView" pc="268437775" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="34" lineNum="21" parent="globals/LightControlView" pc="268437777" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="34" lineNum="22" parent="globals/LightControlView" pc="268437785" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="34" lineNum="23" parent="globals/LightControlView" pc="268437796" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="35" lineNum="92" parent="globals/LightControlView" pc="268437835" symbol="setOn"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="35" lineNum="93" parent="globals/LightControlView" pc="268437837" symbol="setOn"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="36" lineNum="96" parent="globals/LightControlView" pc="268437847" symbol="getBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="36" lineNum="97" parent="globals/LightControlView" pc="268437849" symbol="getBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="26" parent="globals/LightControlView" pc="268437855" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="27" parent="globals/LightControlView" pc="268437858" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="28" parent="globals/LightControlView" pc="268437866" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="29" parent="globals/LightControlView" pc="268437890" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="30" parent="globals/LightControlView" pc="268437894" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="31" parent="globals/LightControlView" pc="268437910" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="32" parent="globals/LightControlView" pc="268437916" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="34" parent="globals/LightControlView" pc="268437928" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="35" parent="globals/LightControlView" pc="268437944" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="36" parent="globals/LightControlView" pc="268437950" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="37" lineNum="39" parent="globals/LightControlView" pc="268437965" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="38" lineNum="117" parent="globals/LightControlView" pc="268437977" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="38" lineNum="118" parent="globals/LightControlView" pc="268437979" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="38" lineNum="119" parent="globals/LightControlView" pc="268437991" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="38" lineNum="120" parent="globals/LightControlView" pc="268438018" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="38" lineNum="121" parent="globals/LightControlView" pc="268438045" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="39" lineNum="84" parent="globals/LightControlView" pc="268438058" symbol="getDeviceId"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="39" lineNum="85" parent="globals/LightControlView" pc="268438060" symbol="getDeviceId"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="100" parent="globals/LightControlView" pc="268438066" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="101" parent="globals/LightControlView" pc="268438068" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="102" parent="globals/LightControlView" pc="268438075" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="104" parent="globals/LightControlView" pc="268438081" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="105" parent="globals/LightControlView" pc="268438089" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="40" lineNum="107" parent="globals/LightControlView" pc="268438096" symbol="setBrightness"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="41" lineNum="110" parent="globals/LightControlView" pc="268438106" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="41" lineNum="111" parent="globals/LightControlView" pc="268438108" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="41" lineNum="112" parent="globals/LightControlView" pc="268438120" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="41" lineNum="113" parent="globals/LightControlView" pc="268438147" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="41" lineNum="114" parent="globals/LightControlView" pc="268438174" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="42" lineNum="88" parent="globals/LightControlView" pc="268438187" symbol="isOn"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="42" lineNum="89" parent="globals/LightControlView" pc="268438189" symbol="isOn"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="124" parent="globals/LightControlView" pc="268438195" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="125" parent="globals/LightControlView" pc="268438197" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="126" parent="globals/LightControlView" pc="268438205" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="127" parent="globals/LightControlView" pc="268438214" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="128" parent="globals/LightControlView" pc="268438222" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="129" parent="globals/LightControlView" pc="268438231" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="130" parent="globals/LightControlView" pc="268438239" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="43" lineNum="132" parent="globals/LightControlView" pc="268438248" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="44" lineNum="14" parent="globals/LightControlView" pc="268438254" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="44" lineNum="15" parent="globals/LightControlView" pc="268438256" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="44" lineNum="16" parent="globals/LightControlView" pc="268438268" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="44" lineNum="17" parent="globals/LightControlView" pc="268438277" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="42" parent="globals/LightControlView" pc="268438287" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="43" parent="globals/LightControlView" pc="268438290" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="44" parent="globals/LightControlView" pc="268438306" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="46" parent="globals/LightControlView" pc="268438314" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="47" parent="globals/LightControlView" pc="268438323" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="48" parent="globals/LightControlView" pc="268438332" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="50" parent="globals/LightControlView" pc="268438339" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="51" parent="globals/LightControlView" pc="268438347" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="52" parent="globals/LightControlView" pc="268438373" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="55" parent="globals/LightControlView" pc="268438377" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="58" parent="globals/LightControlView" pc="268438400" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="59" parent="globals/LightControlView" pc="268438416" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="62" parent="globals/LightControlView" pc="268438431" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="63" parent="globals/LightControlView" pc="268438439" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="64" parent="globals/LightControlView" pc="268438454" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="65" parent="globals/LightControlView" pc="268438468" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="67" parent="globals/LightControlView" pc="268438512" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="68" parent="globals/LightControlView" pc="268438528" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="72" parent="globals/LightControlView" pc="268438557" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="73" parent="globals/LightControlView" pc="268438573" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="76" parent="globals/LightControlView" pc="268438591" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="77" parent="globals/LightControlView" pc="268438622" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="80" parent="globals/LightControlView" pc="268438664" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlView.mc" id="45" lineNum="81" parent="globals/LightControlView" pc="268438681" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="46" lineNum="54" parent="globals/DeviceListDelegate" pc="268438707" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="46" lineNum="55" parent="globals/DeviceListDelegate" pc="268438709" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="47" lineNum="64" parent="globals/DeviceListDelegate" pc="268438725" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="47" lineNum="65" parent="globals/DeviceListDelegate" pc="268438727" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="47" lineNum="66" parent="globals/DeviceListDelegate" pc="268438742" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="47" lineNum="67" parent="globals/DeviceListDelegate" pc="268438747" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="47" lineNum="69" parent="globals/DeviceListDelegate" pc="268438796" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="48" lineNum="8" parent="globals/DeviceListDelegate" pc="268438903" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="48" lineNum="9" parent="globals/DeviceListDelegate" pc="268438905" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="49" lineNum="58" parent="globals/DeviceListDelegate" pc="268438918" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="49" lineNum="59" parent="globals/DeviceListDelegate" pc="268438920" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="49" lineNum="60" parent="globals/DeviceListDelegate" pc="268438929" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="12" parent="globals/DeviceListDelegate" pc="268438943" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="13" parent="globals/DeviceListDelegate" pc="268438946" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="14" parent="globals/DeviceListDelegate" pc="268438955" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="15" parent="globals/DeviceListDelegate" pc="268438977" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="18" parent="globals/DeviceListDelegate" pc="268438981" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="19" parent="globals/DeviceListDelegate" pc="268438997" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="20" parent="globals/DeviceListDelegate" pc="268439003" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="23" parent="globals/DeviceListDelegate" pc="268439007" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="24" parent="globals/DeviceListDelegate" pc="268439021" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="26" parent="globals/DeviceListDelegate" pc="268439044" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="27" parent="globals/DeviceListDelegate" pc="268439059" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="28" parent="globals/DeviceListDelegate" pc="268439063" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="29" parent="globals/DeviceListDelegate" pc="268439072" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="31" parent="globals/DeviceListDelegate" pc="268439092" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="36" parent="globals/DeviceListDelegate" pc="268439146" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="38" parent="globals/DeviceListDelegate" pc="268439159" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="39" parent="globals/DeviceListDelegate" pc="268439176" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="44" parent="globals/DeviceListDelegate" pc="268439250" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListDelegate.mc" id="50" lineNum="45" parent="globals/DeviceListDelegate" pc="268439267" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="51" lineNum="49" parent="globals/ThermostatControlDelegate" pc="268439342" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="51" lineNum="50" parent="globals/ThermostatControlDelegate" pc="268439344" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="51" lineNum="51" parent="globals/ThermostatControlDelegate" pc="268439359" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="52" lineNum="44" parent="globals/ThermostatControlDelegate" pc="268439361" symbol="onMenu"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="52" lineNum="45" parent="globals/ThermostatControlDelegate" pc="268439363" symbol="onMenu"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="52" lineNum="46" parent="globals/ThermostatControlDelegate" pc="268439370" symbol="onMenu"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="53" lineNum="63" parent="globals/ThermostatControlDelegate" pc="268439372" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;sendTempCommand&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="53" lineNum="64" parent="globals/ThermostatControlDelegate" pc="268439374" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;sendTempCommand&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="54" lineNum="39" parent="globals/ThermostatControlDelegate" pc="268439434" symbol="onHold"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="54" lineNum="40" parent="globals/ThermostatControlDelegate" pc="268439436" symbol="onHold"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="54" lineNum="41" parent="globals/ThermostatControlDelegate" pc="268439443" symbol="onHold"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="55" lineNum="81" parent="globals/ThermostatControlDelegate" pc="268439445" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="55" lineNum="82" parent="globals/ThermostatControlDelegate" pc="268439447" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="55" lineNum="83" parent="globals/ThermostatControlDelegate" pc="268439462" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="56" lineNum="10" parent="globals/ThermostatControlDelegate" pc="268439569" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="56" lineNum="11" parent="globals/ThermostatControlDelegate" pc="268439571" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="56" lineNum="12" parent="globals/ThermostatControlDelegate" pc="268439583" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="15" parent="globals/ThermostatControlDelegate" pc="268439593" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="16" parent="globals/ThermostatControlDelegate" pc="268439596" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="17" parent="globals/ThermostatControlDelegate" pc="268439605" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="18" parent="globals/ThermostatControlDelegate" pc="268439612" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="19" parent="globals/ThermostatControlDelegate" pc="268439617" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="21" parent="globals/ThermostatControlDelegate" pc="268439624" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="22" parent="globals/ThermostatControlDelegate" pc="268439632" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="23" parent="globals/ThermostatControlDelegate" pc="268439638" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="26" parent="globals/ThermostatControlDelegate" pc="268439643" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="27" parent="globals/ThermostatControlDelegate" pc="268439652" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="28" parent="globals/ThermostatControlDelegate" pc="268439660" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="30" parent="globals/ThermostatControlDelegate" pc="268439670" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="32" parent="globals/ThermostatControlDelegate" pc="268439677" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="33" parent="globals/ThermostatControlDelegate" pc="268439689" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="35" parent="globals/ThermostatControlDelegate" pc="268439700" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="57" lineNum="36" parent="globals/ThermostatControlDelegate" pc="268439716" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="54" parent="globals/ThermostatControlDelegate" pc="268439718" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="55" parent="globals/ThermostatControlDelegate" pc="268439721" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="56" parent="globals/ThermostatControlDelegate" pc="268439761" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="57" parent="globals/ThermostatControlDelegate" pc="268439805" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="58" parent="globals/ThermostatControlDelegate" pc="268439849" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="59" parent="globals/ThermostatControlDelegate" pc="268439893" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="58" lineNum="60" parent="globals/ThermostatControlDelegate" pc="268439937" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="59" lineNum="77" parent="globals/ThermostatControlDelegate" pc="268439982" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="59" lineNum="78" parent="globals/ThermostatControlDelegate" pc="268439984" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="60" lineNum="71" parent="globals/ThermostatControlDelegate" pc="268439997" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="60" lineNum="72" parent="globals/ThermostatControlDelegate" pc="268439999" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="60" lineNum="73" parent="globals/ThermostatControlDelegate" pc="268440008" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="61" lineNum="119" parent="globals/ThermostatModeDelegate" pc="268440019" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="61" lineNum="120" parent="globals/ThermostatModeDelegate" pc="268440021" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="62" lineNum="123" parent="globals/ThermostatModeDelegate" pc="268440037" symbol="onModeResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="62" lineNum="124" parent="globals/ThermostatModeDelegate" pc="268440039" symbol="onModeResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="62" lineNum="125" parent="globals/ThermostatModeDelegate" pc="268440054" symbol="onModeResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="62" lineNum="126" parent="globals/ThermostatModeDelegate" pc="268440063" symbol="onModeResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="62" lineNum="128" parent="globals/ThermostatModeDelegate" pc="268440112" symbol="onModeResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="63" lineNum="96" parent="globals/ThermostatModeDelegate" pc="268440219" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="63" lineNum="97" parent="globals/ThermostatModeDelegate" pc="268440221" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="63" lineNum="98" parent="globals/ThermostatModeDelegate" pc="268440233" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="101" parent="globals/ThermostatModeDelegate" pc="268440243" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="102" parent="globals/ThermostatModeDelegate" pc="268440246" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="104" parent="globals/ThermostatModeDelegate" pc="268440255" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="110" parent="globals/ThermostatModeDelegate" pc="268440314" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="112" parent="globals/ThermostatModeDelegate" pc="268440329" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="113" parent="globals/ThermostatModeDelegate" pc="268440341" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="114" parent="globals/ThermostatModeDelegate" pc="268440354" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlDelegate.mc" id="64" lineNum="115" parent="globals/ThermostatModeDelegate" pc="268440369" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="65" lineNum="8" parent="globals/ApiClient" pc="268440384" symbol="getBaseUrl"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="65" lineNum="9" parent="globals/ApiClient" pc="268440387" symbol="getBaseUrl"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="65" lineNum="10" parent="globals/ApiClient" pc="268440406" symbol="getBaseUrl"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="65" lineNum="11" parent="globals/ApiClient" pc="268440446" symbol="getBaseUrl"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="65" lineNum="13" parent="globals/ApiClient" pc="268440455" symbol="getBaseUrl"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="66" lineNum="24" parent="globals/ApiClient" pc="268440458" symbol="isConfigured"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="66" lineNum="25" parent="globals/ApiClient" pc="268440461" symbol="isConfigured"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="66" lineNum="26" parent="globals/ApiClient" pc="268440469" symbol="isConfigured"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="66" lineNum="27" parent="globals/ApiClient" pc="268440477" symbol="isConfigured"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="67" lineNum="16" parent="globals/ApiClient" pc="268440514" symbol="getApiKey"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="67" lineNum="17" parent="globals/ApiClient" pc="268440517" symbol="getApiKey"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="67" lineNum="18" parent="globals/ApiClient" pc="268440536" symbol="getApiKey"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="67" lineNum="19" parent="globals/ApiClient" pc="268440558" symbol="getApiKey"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="67" lineNum="21" parent="globals/ApiClient" pc="268440567" symbol="getApiKey"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="68" lineNum="37" parent="globals/ApiClient" pc="268440570" symbol="post"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="68" lineNum="42" parent="globals/ApiClient" pc="268440572" symbol="post"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="69" lineNum="30" parent="globals/ApiClient" pc="268440590" symbol="get"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="69" lineNum="34" parent="globals/ApiClient" pc="268440592" symbol="get"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="71" lineNum="45" parent="globals/ApiClient" pc="268440609" symbol="makeRequest"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="71" lineNum="51" parent="globals/ApiClient" pc="268440612" symbol="makeRequest"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="71" lineNum="52" parent="globals/ApiClient" pc="268440623" symbol="makeRequest"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="71" lineNum="54" parent="globals/ApiClient" pc="268440631" symbol="makeRequest"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ApiClient.mc" id="71" lineNum="63" parent="globals/ApiClient" pc="268440674" symbol="makeRequest"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="72" lineNum="63" parent="globals/LightControlDelegate" pc="268440696" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="72" lineNum="64" parent="globals/LightControlDelegate" pc="268440698" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="72" lineNum="65" parent="globals/LightControlDelegate" pc="268440713" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="73" lineNum="86" parent="globals/LightControlDelegate" pc="268440715" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="73" lineNum="87" parent="globals/LightControlDelegate" pc="268440717" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="73" lineNum="88" parent="globals/LightControlDelegate" pc="268440732" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="74" lineNum="68" parent="globals/LightControlDelegate" pc="268440782" symbol="&lt;globals/LightControlDelegate/&lt;&gt;sendBrightnessCommand&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="74" lineNum="69" parent="globals/LightControlDelegate" pc="268440784" symbol="&lt;globals/LightControlDelegate/&lt;&gt;sendBrightnessCommand&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="75" lineNum="10" parent="globals/LightControlDelegate" pc="268440844" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="75" lineNum="11" parent="globals/LightControlDelegate" pc="268440846" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="75" lineNum="12" parent="globals/LightControlDelegate" pc="268440858" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="15" parent="globals/LightControlDelegate" pc="268440868" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="16" parent="globals/LightControlDelegate" pc="268440871" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="17" parent="globals/LightControlDelegate" pc="268440880" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="18" parent="globals/LightControlDelegate" pc="268440887" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="19" parent="globals/LightControlDelegate" pc="268440892" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="21" parent="globals/LightControlDelegate" pc="268440899" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="22" parent="globals/LightControlDelegate" pc="268440907" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="23" parent="globals/LightControlDelegate" pc="268440913" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="26" parent="globals/LightControlDelegate" pc="268440918" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="27" parent="globals/LightControlDelegate" pc="268440929" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="30" parent="globals/LightControlDelegate" pc="268440934" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="31" parent="globals/LightControlDelegate" pc="268440943" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="32" parent="globals/LightControlDelegate" pc="268440951" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="34" parent="globals/LightControlDelegate" pc="268440961" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="36" parent="globals/LightControlDelegate" pc="268440968" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="37" parent="globals/LightControlDelegate" pc="268440980" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="39" parent="globals/LightControlDelegate" pc="268440991" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="76" lineNum="40" parent="globals/LightControlDelegate" pc="268441002" symbol="onTap"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="77" lineNum="82" parent="globals/LightControlDelegate" pc="268441004" symbol="&lt;globals/LightControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="77" lineNum="83" parent="globals/LightControlDelegate" pc="268441006" symbol="&lt;globals/LightControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="78" lineNum="76" parent="globals/LightControlDelegate" pc="268441019" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="78" lineNum="77" parent="globals/LightControlDelegate" pc="268441021" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="78" lineNum="78" parent="globals/LightControlDelegate" pc="268441030" symbol="onCommandResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="43" parent="globals/LightControlDelegate" pc="268441041" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="44" parent="globals/LightControlDelegate" pc="268441044" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="45" parent="globals/LightControlDelegate" pc="268441052" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="46" parent="globals/LightControlDelegate" pc="268441058" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="49" parent="globals/LightControlDelegate" pc="268441063" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="50" parent="globals/LightControlDelegate" pc="268441073" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="51" parent="globals/LightControlDelegate" pc="268441085" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="53" parent="globals/LightControlDelegate" pc="268441096" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="54" parent="globals/LightControlDelegate" pc="268441116" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="59" parent="globals/LightControlDelegate" pc="268441173" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" id="79" lineNum="60" parent="globals/LightControlDelegate" pc="268441180" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="80" lineNum="25" parent="globals/RoomListDelegate" pc="268441182" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="80" lineNum="26" parent="globals/RoomListDelegate" pc="268441184" symbol="onBack"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="50" parent="globals/RoomListDelegate" pc="268441200" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="51" parent="globals/RoomListDelegate" pc="268441203" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="52" parent="globals/RoomListDelegate" pc="268441215" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="53" parent="globals/RoomListDelegate" pc="268441221" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="55" parent="globals/RoomListDelegate" pc="268441228" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="81" lineNum="56" parent="globals/RoomListDelegate" pc="268441262" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="82" lineNum="64" parent="globals/RoomListDelegate" pc="268441329" symbol="onToggleResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="82" lineNum="65" parent="globals/RoomListDelegate" pc="268441331" symbol="onToggleResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="82" lineNum="66" parent="globals/RoomListDelegate" pc="268441340" symbol="onToggleResult"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="29" parent="globals/RoomListDelegate" pc="268441354" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="30" parent="globals/RoomListDelegate" pc="268441357" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="31" parent="globals/RoomListDelegate" pc="268441366" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="33" parent="globals/RoomListDelegate" pc="268441386" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="34" parent="globals/RoomListDelegate" pc="268441398" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="35" parent="globals/RoomListDelegate" pc="268441404" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="37" parent="globals/RoomListDelegate" pc="268441411" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="38" parent="globals/RoomListDelegate" pc="268441418" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="39" parent="globals/RoomListDelegate" pc="268441435" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="40" parent="globals/RoomListDelegate" pc="268441454" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="41" parent="globals/RoomListDelegate" pc="268441471" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="44" parent="globals/RoomListDelegate" pc="268441490" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="45" parent="globals/RoomListDelegate" pc="268441508" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="83" lineNum="46" parent="globals/RoomListDelegate" pc="268441550" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="84" lineNum="80" parent="globals/RoomListDelegate" pc="268441564" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="84" lineNum="81" parent="globals/RoomListDelegate" pc="268441566" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="84" lineNum="82" parent="globals/RoomListDelegate" pc="268441581" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="84" lineNum="83" parent="globals/RoomListDelegate" pc="268441586" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="84" lineNum="85" parent="globals/RoomListDelegate" pc="268441635" symbol="vibrate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="85" lineNum="8" parent="globals/RoomListDelegate" pc="268441742" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="85" lineNum="9" parent="globals/RoomListDelegate" pc="268441744" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="70" parent="globals/RoomListDelegate" pc="268441757" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="71" parent="globals/RoomListDelegate" pc="268441760" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="72" parent="globals/RoomListDelegate" pc="268441776" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="73" parent="globals/RoomListDelegate" pc="268441782" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="75" parent="globals/RoomListDelegate" pc="268441797" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="76" parent="globals/RoomListDelegate" pc="268441811" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="86" lineNum="77" parent="globals/RoomListDelegate" pc="268441834" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="12" parent="globals/RoomListDelegate" pc="268441849" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="13" parent="globals/RoomListDelegate" pc="268441852" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="14" parent="globals/RoomListDelegate" pc="268441861" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="15" parent="globals/RoomListDelegate" pc="268441885" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="18" parent="globals/RoomListDelegate" pc="268441889" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="19" parent="globals/RoomListDelegate" pc="268441904" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListDelegate.mc" id="87" lineNum="21" parent="globals/RoomListDelegate" pc="268441920" symbol="onSelect"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="29" parent="globals/DeviceListView" pc="268441932" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="30" parent="globals/DeviceListView" pc="268441935" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="32" parent="globals/DeviceListView" pc="268441943" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="33" parent="globals/DeviceListView" pc="268441968" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="34" parent="globals/DeviceListView" pc="268441988" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="35" parent="globals/DeviceListView" pc="268441999" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="38" parent="globals/DeviceListView" pc="268442003" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="39" parent="globals/DeviceListView" pc="268442007" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="40" parent="globals/DeviceListView" pc="268442023" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="41" parent="globals/DeviceListView" pc="268442045" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="43" parent="globals/DeviceListView" pc="268442064" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="44" parent="globals/DeviceListView" pc="268442086" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="46" parent="globals/DeviceListView" pc="268442101" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="48" parent="globals/DeviceListView" pc="268442110" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="88" lineNum="50" parent="globals/DeviceListView" pc="268442131" symbol="onDevicesReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="89" lineNum="21" parent="globals/DeviceListView" pc="268442139" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="89" lineNum="22" parent="globals/DeviceListView" pc="268442142" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="89" lineNum="23" parent="globals/DeviceListView" pc="268442150" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="89" lineNum="25" parent="globals/DeviceListView" pc="268442161" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="89" lineNum="26" parent="globals/DeviceListView" pc="268442186" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="53" parent="globals/DeviceListView" pc="268442216" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="54" parent="globals/DeviceListView" pc="268442219" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="56" parent="globals/DeviceListView" pc="268442259" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="57" parent="globals/DeviceListView" pc="268442268" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="58" parent="globals/DeviceListView" pc="268442275" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="59" parent="globals/DeviceListView" pc="268442291" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="60" parent="globals/DeviceListView" pc="268442298" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="61" parent="globals/DeviceListView" pc="268442314" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="62" parent="globals/DeviceListView" pc="268442330" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="63" parent="globals/DeviceListView" pc="268442346" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="65" parent="globals/DeviceListView" pc="268442362" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="66" parent="globals/DeviceListView" pc="268442379" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="67" parent="globals/DeviceListView" pc="268442395" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="68" parent="globals/DeviceListView" pc="268442411" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="69" parent="globals/DeviceListView" pc="268442418" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="70" parent="globals/DeviceListView" pc="268442424" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="72" parent="globals/DeviceListView" pc="268442443" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="73" parent="globals/DeviceListView" pc="268442449" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="75" parent="globals/DeviceListView" pc="268442471" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="82" parent="globals/DeviceListView" pc="268442519" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="83" parent="globals/DeviceListView" pc="268442526" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="84" parent="globals/DeviceListView" pc="268442543" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="85" parent="globals/DeviceListView" pc="268442559" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="86" parent="globals/DeviceListView" pc="268442570" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="89" parent="globals/DeviceListView" pc="268442592" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="90" lineNum="100" parent="globals/DeviceListView" pc="268442712" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="91" lineNum="15" parent="globals/DeviceListView" pc="268442752" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="91" lineNum="16" parent="globals/DeviceListView" pc="268442754" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="91" lineNum="17" parent="globals/DeviceListView" pc="268442766" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="91" lineNum="18" parent="globals/DeviceListView" pc="268442775" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="103" parent="globals/DeviceListView" pc="268442785" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="104" parent="globals/DeviceListView" pc="268442788" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="105" parent="globals/DeviceListView" pc="268442804" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="107" parent="globals/DeviceListView" pc="268442812" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="108" parent="globals/DeviceListView" pc="268442824" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="110" parent="globals/DeviceListView" pc="268442836" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="111" parent="globals/DeviceListView" pc="268442844" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="112" parent="globals/DeviceListView" pc="268442870" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="113" parent="globals/DeviceListView" pc="268442879" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" id="92" lineNum="114" parent="globals/DeviceListView" pc="268442895" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="104" parent="globals/ThermostatControlView" pc="268442922" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="105" parent="globals/ThermostatControlView" pc="268442924" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="105" parent="globals/ThermostatControlView" pc="268442932" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="106" parent="globals/ThermostatControlView" pc="268442939" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="106" parent="globals/ThermostatControlView" pc="268442947" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="93" lineNum="107" parent="globals/ThermostatControlView" pc="268442954" symbol="setTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="94" lineNum="21" parent="globals/ThermostatControlView" pc="268442964" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="94" lineNum="22" parent="globals/ThermostatControlView" pc="268442966" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="94" lineNum="23" parent="globals/ThermostatControlView" pc="268442974" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="94" lineNum="24" parent="globals/ThermostatControlView" pc="268442985" symbol="onShow"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="27" parent="globals/ThermostatControlView" pc="268443024" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="28" parent="globals/ThermostatControlView" pc="268443027" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="29" parent="globals/ThermostatControlView" pc="268443035" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="30" parent="globals/ThermostatControlView" pc="268443059" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="31" parent="globals/ThermostatControlView" pc="268443063" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="32" parent="globals/ThermostatControlView" pc="268443079" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="33" parent="globals/ThermostatControlView" pc="268443085" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="35" parent="globals/ThermostatControlView" pc="268443097" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="36" parent="globals/ThermostatControlView" pc="268443113" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="37" parent="globals/ThermostatControlView" pc="268443119" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="39" parent="globals/ThermostatControlView" pc="268443131" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="40" parent="globals/ThermostatControlView" pc="268443147" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="41" parent="globals/ThermostatControlView" pc="268443153" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="95" lineNum="44" parent="globals/ThermostatControlView" pc="268443168" symbol="onDeviceReceived"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="96" lineNum="114" parent="globals/ThermostatControlView" pc="268443180" symbol="setMode"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="96" lineNum="115" parent="globals/ThermostatControlView" pc="268443182" symbol="setMode"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="97" lineNum="125" parent="globals/ThermostatControlView" pc="268443192" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="97" lineNum="126" parent="globals/ThermostatControlView" pc="268443194" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="97" lineNum="127" parent="globals/ThermostatControlView" pc="268443206" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="97" lineNum="128" parent="globals/ThermostatControlView" pc="268443233" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="97" lineNum="129" parent="globals/ThermostatControlView" pc="268443260" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="132" parent="globals/ThermostatControlView" pc="268443273" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="133" parent="globals/ThermostatControlView" pc="268443275" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="134" parent="globals/ThermostatControlView" pc="268443296" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="135" parent="globals/ThermostatControlView" pc="268443305" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="136" parent="globals/ThermostatControlView" pc="268443326" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="137" parent="globals/ThermostatControlView" pc="268443334" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="138" parent="globals/ThermostatControlView" pc="268443355" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="98" lineNum="140" parent="globals/ThermostatControlView" pc="268443363" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="99" lineNum="96" parent="globals/ThermostatControlView" pc="268443368" symbol="getDeviceId"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="99" lineNum="97" parent="globals/ThermostatControlView" pc="268443370" symbol="getDeviceId"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="100" lineNum="118" parent="globals/ThermostatControlView" pc="268443376" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="100" lineNum="119" parent="globals/ThermostatControlView" pc="268443378" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="100" lineNum="120" parent="globals/ThermostatControlView" pc="268443390" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="100" lineNum="121" parent="globals/ThermostatControlView" pc="268443417" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="100" lineNum="122" parent="globals/ThermostatControlView" pc="268443444" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="101" lineNum="100" parent="globals/ThermostatControlView" pc="268443457" symbol="getTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="101" lineNum="101" parent="globals/ThermostatControlView" pc="268443459" symbol="getTargetTemp"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="102" lineNum="15" parent="globals/ThermostatControlView" pc="268443465" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="102" lineNum="16" parent="globals/ThermostatControlView" pc="268443467" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="102" lineNum="17" parent="globals/ThermostatControlView" pc="268443479" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="102" lineNum="18" parent="globals/ThermostatControlView" pc="268443488" symbol="initialize"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="103" lineNum="110" parent="globals/ThermostatControlView" pc="268443498" symbol="getMode"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="103" lineNum="111" parent="globals/ThermostatControlView" pc="268443500" symbol="getMode"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="47" parent="globals/ThermostatControlView" pc="268443506" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="48" parent="globals/ThermostatControlView" pc="268443509" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="49" parent="globals/ThermostatControlView" pc="268443525" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="51" parent="globals/ThermostatControlView" pc="268443533" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="52" parent="globals/ThermostatControlView" pc="268443542" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="53" parent="globals/ThermostatControlView" pc="268443551" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="55" parent="globals/ThermostatControlView" pc="268443558" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="56" parent="globals/ThermostatControlView" pc="268443566" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="57" parent="globals/ThermostatControlView" pc="268443592" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="61" parent="globals/ThermostatControlView" pc="268443596" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="64" parent="globals/ThermostatControlView" pc="268443619" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="65" parent="globals/ThermostatControlView" pc="268443635" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="68" parent="globals/ThermostatControlView" pc="268443650" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="69" parent="globals/ThermostatControlView" pc="268443658" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="70" parent="globals/ThermostatControlView" pc="268443672" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="73" parent="globals/ThermostatControlView" pc="268443713" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="74" parent="globals/ThermostatControlView" pc="268443730" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="77" parent="globals/ThermostatControlView" pc="268443758" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="78" parent="globals/ThermostatControlView" pc="268443774" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="81" parent="globals/ThermostatControlView" pc="268443792" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="82" parent="globals/ThermostatControlView" pc="268443809" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="86" parent="globals/ThermostatControlView" pc="268443853" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="87" parent="globals/ThermostatControlView" pc="268443867" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="92" parent="globals/ThermostatControlView" pc="268443899" symbol="onUpdate"/>
+        <entry filename="/Users/jaycrapple/Documents/GitHub/GarminHome/source/ThermostatControlView.mc" id="104" lineNum="93" parent="globals/ThermostatControlView" pc="268443916" symbol="onUpdate"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="51" method="true" symbol="isConfigured"/>
+        <entry id="8390043" method="true" symbol="setMode"/>
+        <entry id="35" method="true" symbol="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry id="59" method="true" symbol="onToggleResult"/>
+        <entry id="75" method="true" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="94" symbol="Temperature"/>
+        <entry id="58" method="true" symbol="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;"/>
+        <entry field="true" id="90" symbol="NoData"/>
+        <entry id="42" method="true" symbol="onCommandResult"/>
+        <entry field="true" id="32" symbol="&lt;globals/LightControlView/&lt;&gt;_name&gt;"/>
+        <entry field="true" id="91" symbol="Off"/>
+        <entry field="true" id="22" symbol="&lt;globals/RoomListView/&lt;&gt;_groupData&gt;"/>
+        <entry field="true" id="93" symbol="Rooms"/>
+        <entry field="true" id="72" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_mode&gt;"/>
+        <entry id="2" module="true" symbol="globals/ApiClient/&lt;statics&gt;"/>
+        <entry id="13" object="true" symbol="LightControlView"/>
+        <entry id="33" method="true" symbol="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;"/>
+        <entry field="true" id="30" symbol="&lt;globals/LightControlView/&lt;&gt;_isOn&gt;"/>
+        <entry id="8390424" module="true" symbol="Storage"/>
+        <entry id="25" method="true" symbol="fetchRooms"/>
+        <entry id="36" method="true" symbol="getBrightness"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="14" object="true" symbol="RoomListDelegate"/>
+        <entry id="15" object="true" symbol="RoomListView"/>
+        <entry id="76" method="true" symbol="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;"/>
+        <entry field="true" id="84" symbol="AppName"/>
+        <entry field="true" id="73" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_name&gt;"/>
+        <entry field="true" id="28" symbol="&lt;globals/LightControlView/&lt;&gt;_brightness&gt;"/>
+        <entry id="7" object="true" symbol="DeviceListDelegate"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="55" method="true" symbol="&lt;globals/LightControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry id="8389594" symbol="headers"/>
+        <entry id="8389080" method="true" symbol="onMenu"/>
+        <entry field="true" id="61" symbol="&lt;globals/DeviceListView/&lt;&gt;_devices&gt;"/>
+        <entry id="18" object="true" symbol="ThermostatModeDelegate"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="74" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_targetTemp&gt;"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry field="true" id="29" symbol="&lt;globals/LightControlView/&lt;&gt;_deviceId&gt;"/>
+        <entry id="17" object="true" symbol="ThermostatControlView"/>
+        <entry id="8390425" module="true" symbol="Properties"/>
+        <entry id="3" module="true" symbol="globals/Rez"/>
+        <entry id="8390148" method="true" symbol="onTemporalEvent"/>
+        <entry field="true" id="87" symbol="Groups"/>
+        <entry id="10" object="true" symbol="GarminHomeBackgroundService"/>
+        <entry id="8388789" method="true" symbol="get"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="63" symbol="&lt;globals/DeviceListView/&lt;&gt;_entityType&gt;"/>
+        <entry id="8390439" symbol="disabled"/>
+        <entry id="38" method="true" symbol="isOn"/>
+        <entry field="true" id="89" symbol="NoConnection"/>
+        <entry field="true" id="24" symbol="&lt;globals/RoomListView/&lt;&gt;_roomData&gt;"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8390169" method="true" symbol="getServiceDelegate"/>
+        <entry id="12" object="true" symbol="LightControlDelegate"/>
+        <entry id="49" method="true" symbol="getApiKey"/>
+        <entry id="56" method="true" symbol="&lt;globals/LightControlDelegate/&lt;&gt;sendBrightnessCommand&gt;"/>
+        <entry field="true" id="64" symbol="&lt;globals/DeviceListView/&lt;&gt;_error&gt;"/>
+        <entry field="true" id="47" symbol="&lt;globals/ThermostatModeDelegate/&lt;&gt;_deviceId&gt;"/>
+        <entry field="true" id="86" symbol="Error"/>
+        <entry id="37" method="true" symbol="getDeviceId"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry id="8388987" method="true" symbol="vibrate"/>
+        <entry id="44" method="true" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;getView&gt;"/>
+        <entry id="52" method="true" symbol="makeRequest"/>
+        <entry id="16" object="true" symbol="ThermostatControlDelegate"/>
+        <entry id="80" method="true" symbol="setTargetTemp"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry field="true" id="54" symbol="&lt;globals/LightControlDelegate/&lt;&gt;_deviceId&gt;"/>
+        <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8390170" method="true" symbol="onBackgroundData"/>
+        <entry field="true" id="62" symbol="&lt;globals/DeviceListView/&lt;&gt;_entityId&gt;"/>
+        <entry id="8389844" symbol="responseType"/>
+        <entry field="true" id="92" symbol="On"/>
+        <entry id="45" method="true" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;sendTempCommand&gt;"/>
+        <entry field="true" id="66" symbol="&lt;globals/DeviceListView/&lt;&gt;_roomName&gt;"/>
+        <entry field="true" id="21" symbol="&lt;globals/RoomListView/&lt;&gt;_error&gt;"/>
+        <entry field="true" id="70" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_deviceId&gt;"/>
+        <entry field="true" id="8390438" symbol="enabled"/>
+        <entry id="8388786" method="true" symbol="method"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="46" method="true" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="57" method="true" symbol="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;"/>
+        <entry id="27" method="true" symbol="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;"/>
+        <entry id="19" method="true" symbol="onReceive"/>
+        <entry field="true" id="31" symbol="&lt;globals/LightControlView/&lt;&gt;_loading&gt;"/>
+        <entry field="true" id="23" symbol="&lt;globals/RoomListView/&lt;&gt;_loading&gt;"/>
+        <entry id="67" method="true" symbol="onDevicesReceived"/>
+        <entry id="34" method="true" symbol="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;"/>
+        <entry id="77" method="true" symbol="getMode"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8390153" method="true" symbol="registerForTemporalEvent"/>
+        <entry field="true" id="81" symbol="LauncherIcon"/>
+        <entry field="true" id="69" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_currentTemp&gt;"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry field="true" id="71" symbol="&lt;globals/ThermostatControlView/&lt;&gt;_loading&gt;"/>
+        <entry id="6" object="true" symbol="ApiClient"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="60" method="true" symbol="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8390146" module="true" symbol="Background"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="40" method="true" symbol="setBrightness"/>
+        <entry field="true" id="65" symbol="&lt;globals/DeviceListView/&lt;&gt;_loading&gt;"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="11" object="true" symbol="GarminHomeGlanceView"/>
+        <entry id="20" method="true" symbol="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;"/>
+        <entry id="39" method="true" symbol="onDeviceReceived"/>
+        <entry id="48" method="true" symbol="onModeResult"/>
+        <entry id="50" method="true" symbol="getBaseUrl"/>
+        <entry id="8391703" method="true" symbol="getSettingsView"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="95" symbol="divider"/>
+        <entry id="8" object="true" symbol="DeviceListView"/>
+        <entry id="41" method="true" symbol="setOn"/>
+        <entry id="78" method="true" symbol="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;"/>
+        <entry field="true" id="83" symbol="ApiUrlTitle"/>
+        <entry id="26" method="true" symbol="onRoomsReceived"/>
+        <entry id="53" method="true" symbol="post"/>
+        <entry field="true" id="85" symbol="Brightness"/>
+        <entry id="8388636" module="true" symbol="Attention"/>
+        <entry field="true" id="82" symbol="ApiKeyTitle"/>
+        <entry field="true" id="88" symbol="Loading"/>
+        <entry field="true" id="43" symbol="&lt;globals/ThermostatControlDelegate/&lt;&gt;_deviceId&gt;"/>
+        <entry id="8391457" method="true" symbol="getGlanceView"/>
+        <entry id="79" method="true" symbol="getTargetTemp"/>
+        <entry id="9" object="true" symbol="GarminHomeApp"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+        <entry id="8389099" method="true" symbol="onHold"/>
+        <entry id="68" method="true" symbol="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435542" name="state" stackId="1" startPc="268435484"/>
+        <entry arg="true" endPc="268435702" name="data" stackId="1" startPc="268435651"/>
+        <entry endPc="268435922" name="url" stackId="1" startPc="268435741"/>
+        <entry endPc="268435922" name="apiKey" stackId="2" startPc="268435741"/>
+        <entry endPc="268435922" name="options" stackId="3" startPc="268435741"/>
+        <entry arg="true" endPc="268435997" name="responseCode" stackId="1" startPc="268435939"/>
+        <entry arg="true" endPc="268435997" name="data" stackId="2" startPc="268435939"/>
+        <entry arg="true" endPc="268436478" name="dc" stackId="1" startPc="268436025"/>
+        <entry endPc="268436477" name="status" stackId="2" startPc="268436028"/>
+        <entry endPc="268436477" name="y" stackId="3" startPc="268436028"/>
+        <entry endPc="268436477" name="lineHeight" stackId="4" startPc="268436028"/>
+        <entry endPc="268436477" name="lightsOn" stackId="5" startPc="268436028"/>
+        <entry endPc="268436271" name="lightsTotal" stackId="6" startPc="268436146"/>
+        <entry endPc="268436271" name="lightsText" stackId="7" startPc="268436146"/>
+        <entry endPc="268436477" name="temp" stackId="8" startPc="268436028"/>
+        <entry endPc="268436477" name="mode" stackId="9" startPc="268436028"/>
+        <entry endPc="268436390" name="thermoText" stackId="10" startPc="268436313"/>
+        <entry endPc="268436477" name="plugsOn" stackId="11" startPc="268436028"/>
+        <entry arg="true" endPc="268436536" name="s" stackId="1" startPc="268436479"/>
+        <entry endPc="268437322" name="menu" stackId="1" startPc="268436728"/>
+        <entry endPc="268436980" name="rooms" stackId="2" startPc="268436777"/>
+        <entry endPc="268436980" name="i" stackId="3" startPc="268436800"/>
+        <entry endPc="268436970" name="room" stackId="4" startPc="268436800"/>
+        <entry endPc="268436970" name="name" stackId="5" startPc="268436800"/>
+        <entry endPc="268436970" name="id" stackId="6" startPc="268436800"/>
+        <entry endPc="268436970" name="onCount" stackId="7" startPc="268436800"/>
+        <entry endPc="268436970" name="deviceCount" stackId="8" startPc="268436800"/>
+        <entry endPc="268436970" name="sublabel" stackId="9" startPc="268436800"/>
+        <entry endPc="268437280" name="groups" stackId="10" startPc="268436993"/>
+        <entry endPc="268437280" name="i" stackId="11" startPc="268437100"/>
+        <entry endPc="268437270" name="group" stackId="12" startPc="268437100"/>
+        <entry endPc="268437270" name="name" stackId="13" startPc="268437100"/>
+        <entry endPc="268437270" name="id" stackId="14" startPc="268437100"/>
+        <entry endPc="268437270" name="onCount" stackId="15" startPc="268437100"/>
+        <entry endPc="268437270" name="deviceCount" stackId="16" startPc="268437100"/>
+        <entry endPc="268437270" name="sublabel" stackId="17" startPc="268437100"/>
+        <entry arg="true" endPc="268437575" name="responseCode" stackId="1" startPc="268437339"/>
+        <entry arg="true" endPc="268437575" name="data" stackId="2" startPc="268437339"/>
+        <entry endPc="268437498" name="cached" stackId="3" startPc="268437375"/>
+        <entry endPc="268437567" name="dict" stackId="4" startPc="268437502"/>
+        <entry arg="true" endPc="268437774" name="dc" stackId="1" startPc="268437638"/>
+        <entry endPc="268437773" name="cx" stackId="2" startPc="268437641"/>
+        <entry endPc="268437773" name="cy" stackId="3" startPc="268437641"/>
+        <entry arg="true" endPc="268437846" name="on" stackId="1" startPc="268437835"/>
+        <entry arg="true" endPc="268437976" name="responseCode" stackId="1" startPc="268437855"/>
+        <entry arg="true" endPc="268437976" name="data" stackId="2" startPc="268437855"/>
+        <entry endPc="268437961" name="dict" stackId="3" startPc="268437890"/>
+        <entry endPc="268437961" name="isOn" stackId="4" startPc="268437890"/>
+        <entry endPc="268437961" name="brightness" stackId="5" startPc="268437890"/>
+        <entry arg="true" endPc="268438057" name="dc" stackId="1" startPc="268437977"/>
+        <entry arg="true" endPc="268438057" name="cx" stackId="2" startPc="268437977"/>
+        <entry arg="true" endPc="268438057" name="cy" stackId="3" startPc="268437977"/>
+        <entry arg="true" endPc="268438105" name="brightness" stackId="1" startPc="268438066"/>
+        <entry arg="true" endPc="268438186" name="dc" stackId="1" startPc="268438106"/>
+        <entry arg="true" endPc="268438186" name="cx" stackId="2" startPc="268438106"/>
+        <entry arg="true" endPc="268438186" name="cy" stackId="3" startPc="268438106"/>
+        <entry arg="true" endPc="268438253" name="brightness" stackId="1" startPc="268438195"/>
+        <entry arg="true" endPc="268438286" name="deviceId" stackId="1" startPc="268438254"/>
+        <entry arg="true" endPc="268438286" name="name" stackId="2" startPc="268438254"/>
+        <entry arg="true" endPc="268438706" name="dc" stackId="1" startPc="268438287"/>
+        <entry endPc="268438705" name="w" stackId="2" startPc="268438290"/>
+        <entry endPc="268438705" name="h" stackId="3" startPc="268438290"/>
+        <entry endPc="268438705" name="cx" stackId="4" startPc="268438290"/>
+        <entry endPc="268438508" name="brightnessColor" stackId="5" startPc="268438439"/>
+        <entry arg="true" endPc="268438902" name="success" stackId="1" startPc="268438725"/>
+        <entry arg="true" endPc="268438942" name="responseCode" stackId="1" startPc="268438918"/>
+        <entry arg="true" endPc="268438942" name="data" stackId="2" startPc="268438918"/>
+        <entry arg="true" endPc="268439341" name="item" stackId="1" startPc="268438943"/>
+        <entry endPc="268439340" name="rawId" stackId="2" startPc="268438946"/>
+        <entry endPc="268439340" name="colonIdx" stackId="3" startPc="268438946"/>
+        <entry endPc="268439340" name="deviceId" stackId="4" startPc="268438946"/>
+        <entry endPc="268439340" name="deviceType" stackId="5" startPc="268438946"/>
+        <entry endPc="268439155" name="toggleItem" stackId="6" startPc="268439059"/>
+        <entry endPc="268439155" name="isEnabled" stackId="7" startPc="268439059"/>
+        <entry endPc="268439155" name="command" stackId="8" startPc="268439059"/>
+        <entry arg="true" endPc="268439433" name="temp" stackId="1" startPc="268439372"/>
+        <entry arg="true" endPc="268439444" name="evt" stackId="1" startPc="268439434"/>
+        <entry arg="true" endPc="268439592" name="deviceId" stackId="1" startPc="268439569"/>
+        <entry arg="true" endPc="268439717" name="evt" stackId="1" startPc="268439593"/>
+        <entry endPc="268439717" name="coords" stackId="2" startPc="268439596"/>
+        <entry endPc="268439717" name="y" stackId="3" startPc="268439596"/>
+        <entry endPc="268439717" name="screenHeight" stackId="4" startPc="268439596"/>
+        <entry endPc="268439717" name="midpoint" stackId="5" startPc="268439596"/>
+        <entry endPc="268439717" name="view" stackId="6" startPc="268439596"/>
+        <entry endPc="268439717" name="target" stackId="7" startPc="268439596"/>
+        <entry endPc="268439980" name="menu" stackId="1" startPc="268439721"/>
+        <entry arg="true" endPc="268440018" name="responseCode" stackId="1" startPc="268439997"/>
+        <entry arg="true" endPc="268440018" name="data" stackId="2" startPc="268439997"/>
+        <entry arg="true" endPc="268440218" name="responseCode" stackId="1" startPc="268440037"/>
+        <entry arg="true" endPc="268440218" name="data" stackId="2" startPc="268440037"/>
+        <entry arg="true" endPc="268440242" name="deviceId" stackId="1" startPc="268440219"/>
+        <entry arg="true" endPc="268440383" name="item" stackId="1" startPc="268440243"/>
+        <entry endPc="268440382" name="mode" stackId="2" startPc="268440246"/>
+        <entry endPc="268440382" name="views" stackId="3" startPc="268440246"/>
+        <entry endPc="268440457" name="url" stackId="1" startPc="268440387"/>
+        <entry endPc="268440513" name="url" stackId="1" startPc="268440461"/>
+        <entry endPc="268440513" name="key" stackId="2" startPc="268440461"/>
+        <entry endPc="268440569" name="key" stackId="1" startPc="268440517"/>
+        <entry arg="true" endPc="268440589" name="path" stackId="1" startPc="268440570"/>
+        <entry arg="true" endPc="268440589" name="body" stackId="2" startPc="268440570"/>
+        <entry arg="true" endPc="268440589" name="callback" stackId="3" startPc="268440570"/>
+        <entry arg="true" endPc="268440608" name="path" stackId="1" startPc="268440590"/>
+        <entry arg="true" endPc="268440608" name="callback" stackId="2" startPc="268440590"/>
+        <entry arg="true" endPc="268440695" name="path" stackId="1" startPc="268440609"/>
+        <entry arg="true" endPc="268440695" name="method" stackId="2" startPc="268440609"/>
+        <entry arg="true" endPc="268440695" name="params" stackId="3" startPc="268440609"/>
+        <entry arg="true" endPc="268440695" name="callback" stackId="4" startPc="268440609"/>
+        <entry endPc="268440694" name="url" stackId="5" startPc="268440612"/>
+        <entry endPc="268440694" name="apiKey" stackId="6" startPc="268440612"/>
+        <entry endPc="268440694" name="options" stackId="7" startPc="268440612"/>
+        <entry arg="true" endPc="268440843" name="brightness" stackId="1" startPc="268440782"/>
+        <entry arg="true" endPc="268440867" name="deviceId" stackId="1" startPc="268440844"/>
+        <entry arg="true" endPc="268441003" name="evt" stackId="1" startPc="268440868"/>
+        <entry endPc="268441003" name="coords" stackId="2" startPc="268440871"/>
+        <entry endPc="268441003" name="y" stackId="3" startPc="268440871"/>
+        <entry endPc="268441003" name="screenHeight" stackId="4" startPc="268440871"/>
+        <entry endPc="268441003" name="midpoint" stackId="5" startPc="268440871"/>
+        <entry endPc="268441003" name="view" stackId="6" startPc="268440871"/>
+        <entry endPc="268441003" name="brightness" stackId="7" startPc="268440871"/>
+        <entry arg="true" endPc="268441040" name="responseCode" stackId="1" startPc="268441019"/>
+        <entry arg="true" endPc="268441040" name="data" stackId="2" startPc="268441019"/>
+        <entry endPc="268441181" name="view" stackId="1" startPc="268441044"/>
+        <entry endPc="268441181" name="newState" stackId="2" startPc="268441044"/>
+        <entry endPc="268441181" name="command" stackId="3" startPc="268441044"/>
+        <entry arg="true" endPc="268441328" name="id" stackId="1" startPc="268441200"/>
+        <entry endPc="268441327" name="parts" stackId="2" startPc="268441203"/>
+        <entry endPc="268441327" name="type" stackId="3" startPc="268441203"/>
+        <entry endPc="268441327" name="entityId" stackId="4" startPc="268441203"/>
+        <entry arg="true" endPc="268441353" name="responseCode" stackId="1" startPc="268441329"/>
+        <entry arg="true" endPc="268441353" name="data" stackId="2" startPc="268441329"/>
+        <entry arg="true" endPc="268441563" name="item" stackId="1" startPc="268441354"/>
+        <entry arg="true" endPc="268441563" name="id" stackId="2" startPc="268441354"/>
+        <entry endPc="268441562" name="isEnabled" stackId="3" startPc="268441357"/>
+        <entry endPc="268441562" name="state" stackId="4" startPc="268441357"/>
+        <entry endPc="268441562" name="parts" stackId="5" startPc="268441357"/>
+        <entry endPc="268441562" name="type" stackId="6" startPc="268441357"/>
+        <entry endPc="268441562" name="entityId" stackId="7" startPc="268441357"/>
+        <entry endPc="268441562" name="path" stackId="8" startPc="268441357"/>
+        <entry arg="true" endPc="268441741" name="success" stackId="1" startPc="268441564"/>
+        <entry arg="true" endPc="268441848" name="id" stackId="1" startPc="268441757"/>
+        <entry endPc="268441848" name="colonIdx" stackId="2" startPc="268441760"/>
+        <entry endPc="268441848" name="type" stackId="3" startPc="268441760"/>
+        <entry endPc="268441848" name="entityId" stackId="4" startPc="268441760"/>
+        <entry arg="true" endPc="268441931" name="item" stackId="1" startPc="268441849"/>
+        <entry endPc="268441930" name="id" stackId="2" startPc="268441852"/>
+        <entry arg="true" endPc="268442138" name="responseCode" stackId="1" startPc="268441932"/>
+        <entry arg="true" endPc="268442138" name="data" stackId="2" startPc="268441932"/>
+        <entry endPc="268442137" name="dict" stackId="3" startPc="268441935"/>
+        <entry endPc="268442137" name="roomName" stackId="4" startPc="268441935"/>
+        <entry endPc="268442214" name="path" stackId="1" startPc="268442142"/>
+        <entry endPc="268442750" name="menu" stackId="1" startPc="268442219"/>
+        <entry endPc="268442708" name="devices" stackId="2" startPc="268442268"/>
+        <entry endPc="268442708" name="i" stackId="3" startPc="268442291"/>
+        <entry endPc="268442698" name="device" stackId="4" startPc="268442291"/>
+        <entry endPc="268442698" name="name" stackId="5" startPc="268442291"/>
+        <entry endPc="268442698" name="id" stackId="6" startPc="268442291"/>
+        <entry endPc="268442698" name="type" stackId="7" startPc="268442291"/>
+        <entry endPc="268442698" name="isOn" stackId="8" startPc="268442291"/>
+        <entry endPc="268442515" name="temp" stackId="9" startPc="268442379"/>
+        <entry endPc="268442515" name="mode" stackId="10" startPc="268442379"/>
+        <entry endPc="268442515" name="sublabel" stackId="11" startPc="268442379"/>
+        <entry endPc="268442698" name="sublabel" stackId="12" startPc="268442519"/>
+        <entry endPc="268442588" name="brightness" stackId="13" startPc="268442543"/>
+        <entry arg="true" endPc="268442784" name="entityId" stackId="1" startPc="268442752"/>
+        <entry arg="true" endPc="268442784" name="entityType" stackId="2" startPc="268442752"/>
+        <entry arg="true" endPc="268442921" name="dc" stackId="1" startPc="268442785"/>
+        <entry endPc="268442920" name="cx" stackId="2" startPc="268442788"/>
+        <entry endPc="268442920" name="cy" stackId="3" startPc="268442788"/>
+        <entry arg="true" endPc="268442963" name="temp" stackId="1" startPc="268442922"/>
+        <entry arg="true" endPc="268443179" name="responseCode" stackId="1" startPc="268443024"/>
+        <entry arg="true" endPc="268443179" name="data" stackId="2" startPc="268443024"/>
+        <entry endPc="268443164" name="dict" stackId="3" startPc="268443059"/>
+        <entry endPc="268443164" name="temp" stackId="4" startPc="268443059"/>
+        <entry endPc="268443164" name="target" stackId="5" startPc="268443059"/>
+        <entry endPc="268443164" name="mode" stackId="6" startPc="268443059"/>
+        <entry arg="true" endPc="268443191" name="mode" stackId="1" startPc="268443180"/>
+        <entry arg="true" endPc="268443272" name="dc" stackId="1" startPc="268443192"/>
+        <entry arg="true" endPc="268443272" name="cx" stackId="2" startPc="268443192"/>
+        <entry arg="true" endPc="268443272" name="cy" stackId="3" startPc="268443192"/>
+        <entry arg="true" endPc="268443456" name="dc" stackId="1" startPc="268443376"/>
+        <entry arg="true" endPc="268443456" name="cx" stackId="2" startPc="268443376"/>
+        <entry arg="true" endPc="268443456" name="cy" stackId="3" startPc="268443376"/>
+        <entry arg="true" endPc="268443497" name="deviceId" stackId="1" startPc="268443465"/>
+        <entry arg="true" endPc="268443497" name="name" stackId="2" startPc="268443465"/>
+        <entry arg="true" endPc="268443941" name="dc" stackId="1" startPc="268443506"/>
+        <entry endPc="268443940" name="w" stackId="2" startPc="268443509"/>
+        <entry endPc="268443940" name="h" stackId="3" startPc="268443509"/>
+        <entry endPc="268443940" name="cx" stackId="4" startPc="268443509"/>
+        <entry endPc="268443940" name="modeColor" stackId="5" startPc="268443509"/>
+    </localVars>
+    <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B4260-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Error"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Off"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="glance" class="GarminHomeGlanceView" module="globals" symbol="capitalize"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="onStart"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="onStart"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="On"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Loading"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="getInitialView"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="getInitialView"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="getServiceDelegate"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="getServiceDelegate"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="getSettingsView"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="getSettingsView"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="NoConnection"/>
+        <annotationEntry annotation="glance" class="GarminHomeGlanceView" module="globals" symbol="onUpdate"/>
+        <annotationEntry annotation="background" class="GarminHomeBackgroundService" module="globals" symbol="onReceive"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Brightness"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Groups"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="onBackgroundData"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="onBackgroundData"/>
+        <annotationEntry annotation="background" class="GarminHomeBackgroundService" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Temperature"/>
+        <annotationEntry annotation="background" class="GarminHomeBackgroundService" module="globals" symbol="onTemporalEvent"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="onStop"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="onStop"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Rooms"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="NoData"/>
+        <annotationEntry annotation="glance" class="GarminHomeApp" module="globals" symbol="getGlanceView"/>
+        <annotationEntry annotation="background" class="GarminHomeApp" module="globals" symbol="getGlanceView"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ApiKeyTitle"/>
+        <annotationEntry annotation="glance" class="GarminHomeGlanceView" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ApiUrlTitle"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/GarminHomeApp" offset="215" parentId="globals" symbolId="GarminHomeApp" type="class"/>
+        <dataEntry label="globals/GarminHomeBackgroundService" offset="322" parentId="globals" symbolId="GarminHomeBackgroundService" type="class"/>
+        <dataEntry label="globals/GarminHomeGlanceView" offset="446" parentId="globals" symbolId="GarminHomeGlanceView" type="class"/>
+        <dataEntry label="globals/RoomListView" offset="663" parentId="globals" symbolId="RoomListView" type="class"/>
+        <dataEntry label="globals/LightControlView" offset="788" parentId="globals" symbolId="LightControlView" type="class"/>
+        <dataEntry label="globals/Rez" offset="976" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/DeviceListDelegate" offset="1020" parentId="globals" symbolId="DeviceListDelegate" type="class"/>
+        <dataEntry label="globals/ThermostatControlDelegate" offset="1100" parentId="globals" symbolId="ThermostatControlDelegate" type="class"/>
+        <dataEntry label="globals/ThermostatModeDelegate" offset="1234" parentId="globals" symbolId="ThermostatModeDelegate" type="class"/>
+        <dataEntry label="globals/ApiClient" offset="1314" parentId="globals" symbolId="ApiClient" type="class"/>
+        <dataEntry label="globals/ApiClient/&lt;statics&gt;" offset="1362" parentId="ApiClient" symbolId="&lt;statics&gt;" type="module"/>
+        <dataEntry label="globals/LightControlDelegate" offset="1438" parentId="globals" symbolId="LightControlDelegate" type="class"/>
+        <dataEntry label="globals/RoomListDelegate" offset="1554" parentId="globals" symbolId="RoomListDelegate" type="class"/>
+        <dataEntry label="globals/DeviceListView" offset="1661" parentId="globals" symbolId="DeviceListView" type="class"/>
+        <dataEntry label="globals/ThermostatControlView" offset="1795" parentId="globals" symbolId="ThermostatControlView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1992" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="2027" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="GarminHomeApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="GarminHomeBackgroundService" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435542" name="onStart" parent="GarminHomeApp" startPc="268435484">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435546" name="getSettingsView" parent="GarminHomeApp" startPc="268435543">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435578" name="getServiceDelegate" parent="GarminHomeApp" startPc="268435547">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435635" name="getInitialView" parent="GarminHomeApp" startPc="268435579">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435650" name="initialize" parent="GarminHomeApp" startPc="268435636">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435702" name="onBackgroundData" parent="GarminHomeApp" startPc="268435651">
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435734" name="getGlanceView" parent="GarminHomeApp" startPc="268435703">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435737" name="onStop" parent="GarminHomeApp" startPc="268435735">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435923" name="onTemporalEvent" parent="GarminHomeBackgroundService" startPc="268435738">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435938" name="initialize" parent="GarminHomeBackgroundService" startPc="268435924">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435997" name="onReceive" parent="GarminHomeBackgroundService" startPc="268435939">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436009" name="&lt;init&gt;" parent="GarminHomeGlanceView" startPc="268435998">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436024" name="initialize" parent="GarminHomeGlanceView" startPc="268436010">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436478" name="onUpdate" parent="GarminHomeGlanceView" startPc="268436025">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436536" name="&lt;globals/GarminHomeGlanceView/&lt;&gt;capitalize&gt;" parent="GarminHomeGlanceView" startPc="268436479">
+            <param id="s"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436548" name="&lt;init&gt;" parent="RoomListView" startPc="268436537">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436560" name="&lt;init&gt;" parent="LightControlView" startPc="268436549">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436580" name="&lt;init&gt;" parent="Rez" startPc="268436561">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436592" name="&lt;init&gt;" parent="DeviceListDelegate" startPc="268436581">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436604" name="&lt;init&gt;" parent="ThermostatControlDelegate" startPc="268436593">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436616" name="&lt;init&gt;" parent="ThermostatModeDelegate" startPc="268436605">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="ApiClient">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="globals/ApiClient">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436628" name="&lt;init&gt;" parent="LightControlDelegate" startPc="268436617">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436640" name="&lt;init&gt;" parent="RoomListDelegate" startPc="268436629">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436652" name="&lt;init&gt;" parent="DeviceListView" startPc="268436641">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436664" name="&lt;init&gt;" parent="ThermostatControlView" startPc="268436653">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436724" name="onShow" parent="RoomListView" startPc="268436665">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437323" name="&lt;globals/RoomListView/&lt;&gt;showMenu&gt;" parent="RoomListView" startPc="268436725">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437338" name="initialize" parent="RoomListView" startPc="268437324">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437575" name="onRoomsReceived" parent="RoomListView" startPc="268437339">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437637" name="fetchRooms" parent="RoomListView" startPc="268437576">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437774" name="onUpdate" parent="RoomListView" startPc="268437638">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437834" name="onShow" parent="LightControlView" startPc="268437775">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437846" name="setOn" parent="LightControlView" startPc="268437835">
+            <param id="on"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437854" name="getBrightness" parent="LightControlView" startPc="268437847">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437976" name="onDeviceReceived" parent="LightControlView" startPc="268437855">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438057" name="&lt;globals/LightControlView/&lt;&gt;drawDownArrow&gt;" parent="LightControlView" startPc="268437977">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438065" name="getDeviceId" parent="LightControlView" startPc="268438058">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438105" name="setBrightness" parent="LightControlView" startPc="268438066">
+            <param id="brightness"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438186" name="&lt;globals/LightControlView/&lt;&gt;drawUpArrow&gt;" parent="LightControlView" startPc="268438106">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438194" name="isOn" parent="LightControlView" startPc="268438187">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438253" name="&lt;globals/LightControlView/&lt;&gt;brightnessToColor&gt;" parent="LightControlView" startPc="268438195">
+            <param id="brightness"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438286" name="initialize" parent="LightControlView" startPc="268438254">
+            <param id="deviceId"/>
+            <param id="name"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438706" name="onUpdate" parent="LightControlView" startPc="268438287">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438724" name="onBack" parent="DeviceListDelegate" startPc="268438707">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268438902" name="vibrate" parent="DeviceListDelegate" startPc="268438725">
+            <param id="success"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438917" name="initialize" parent="DeviceListDelegate" startPc="268438903">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438942" name="onCommandResult" parent="DeviceListDelegate" startPc="268438918">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439341" name="onSelect" parent="DeviceListDelegate" startPc="268438943">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439360" name="onBack" parent="ThermostatControlDelegate" startPc="268439342">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439371" name="onMenu" parent="ThermostatControlDelegate" startPc="268439361">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439433" name="&lt;globals/ThermostatControlDelegate/&lt;&gt;sendTempCommand&gt;" parent="ThermostatControlDelegate" startPc="268439372">
+            <param id="temp"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439444" name="onHold" parent="ThermostatControlDelegate" startPc="268439434">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268439568" name="vibrate" parent="ThermostatControlDelegate" startPc="268439445">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439592" name="initialize" parent="ThermostatControlDelegate" startPc="268439569">
+            <param id="deviceId"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439717" name="onTap" parent="ThermostatControlDelegate" startPc="268439593">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439981" name="&lt;globals/ThermostatControlDelegate/&lt;&gt;showModeMenu&gt;" parent="ThermostatControlDelegate" startPc="268439718">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439996" name="&lt;globals/ThermostatControlDelegate/&lt;&gt;getView&gt;" parent="ThermostatControlDelegate" startPc="268439982">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440018" name="onCommandResult" parent="ThermostatControlDelegate" startPc="268439997">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440036" name="onBack" parent="ThermostatModeDelegate" startPc="268440019">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440218" name="onModeResult" parent="ThermostatModeDelegate" startPc="268440037">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440242" name="initialize" parent="ThermostatModeDelegate" startPc="268440219">
+            <param id="deviceId"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440383" name="onSelect" parent="ThermostatModeDelegate" startPc="268440243">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440457" name="getBaseUrl" parent="ApiClient" startPc="268440384">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440513" name="isConfigured" parent="ApiClient" startPc="268440458">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440569" name="getApiKey" parent="ApiClient" startPc="268440514">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440589" name="post" parent="ApiClient" startPc="268440570">
+            <param id="path"/>
+            <param id="body"/>
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440608" name="get" parent="ApiClient" startPc="268440590">
+            <param id="path"/>
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="initialize" parent="ApiClient">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440695" name="makeRequest" parent="ApiClient" startPc="268440609">
+            <param id="path"/>
+            <param id="method"/>
+            <param id="params"/>
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440714" name="onBack" parent="LightControlDelegate" startPc="268440696">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268440781" name="vibrate" parent="LightControlDelegate" startPc="268440715">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268440843" name="&lt;globals/LightControlDelegate/&lt;&gt;sendBrightnessCommand&gt;" parent="LightControlDelegate" startPc="268440782">
+            <param id="brightness"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440867" name="initialize" parent="LightControlDelegate" startPc="268440844">
+            <param id="deviceId"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441003" name="onTap" parent="LightControlDelegate" startPc="268440868">
+            <param id="evt"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268441018" name="&lt;globals/LightControlDelegate/&lt;&gt;getView&gt;" parent="LightControlDelegate" startPc="268441004">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441040" name="onCommandResult" parent="LightControlDelegate" startPc="268441019">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441181" name="onSelect" parent="LightControlDelegate" startPc="268441041">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441199" name="onBack" parent="RoomListDelegate" startPc="268441182">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268441328" name="&lt;globals/RoomListDelegate/&lt;&gt;drillInto&gt;" parent="RoomListDelegate" startPc="268441200">
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441353" name="onToggleResult" parent="RoomListDelegate" startPc="268441329">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268441563" name="&lt;globals/RoomListDelegate/&lt;&gt;handleToggle&gt;" parent="RoomListDelegate" startPc="268441354">
+            <param id="item"/>
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268441741" name="vibrate" parent="RoomListDelegate" startPc="268441564">
+            <param id="success"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441756" name="initialize" parent="RoomListDelegate" startPc="268441742">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268441848" name="&lt;globals/RoomListDelegate/&lt;&gt;splitId&gt;" parent="RoomListDelegate" startPc="268441757">
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441931" name="onSelect" parent="RoomListDelegate" startPc="268441849">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442138" name="onDevicesReceived" parent="DeviceListView" startPc="268441932">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442215" name="onShow" parent="DeviceListView" startPc="268442139">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268442751" name="&lt;globals/DeviceListView/&lt;&gt;showMenu&gt;" parent="DeviceListView" startPc="268442216">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442784" name="initialize" parent="DeviceListView" startPc="268442752">
+            <param id="entityId"/>
+            <param id="entityType"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442921" name="onUpdate" parent="DeviceListView" startPc="268442785">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442963" name="setTargetTemp" parent="ThermostatControlView" startPc="268442922">
+            <param id="temp"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443023" name="onShow" parent="ThermostatControlView" startPc="268442964">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443179" name="onDeviceReceived" parent="ThermostatControlView" startPc="268443024">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443191" name="setMode" parent="ThermostatControlView" startPc="268443180">
+            <param id="mode"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268443272" name="&lt;globals/ThermostatControlView/&lt;&gt;drawDownArrow&gt;" parent="ThermostatControlView" startPc="268443192">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268443367" name="&lt;globals/ThermostatControlView/&lt;&gt;getModeColor&gt;" parent="ThermostatControlView" startPc="268443273">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443375" name="getDeviceId" parent="ThermostatControlView" startPc="268443368">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268443456" name="&lt;globals/ThermostatControlView/&lt;&gt;drawUpArrow&gt;" parent="ThermostatControlView" startPc="268443376">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443464" name="getTargetTemp" parent="ThermostatControlView" startPc="268443457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443497" name="initialize" parent="ThermostatControlView" startPc="268443465">
+            <param id="deviceId"/>
+            <param id="name"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443505" name="getMode" parent="ThermostatControlView" startPc="268443498">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443941" name="onUpdate" parent="ThermostatControlView" startPc="268443506">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

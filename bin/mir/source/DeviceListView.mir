@@ -1,0 +1,817 @@
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Communications,1,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 6; @symbol_classdef = [DeviceListView,6,6,20]; @symbol_extends<0> = [WatchUi,6,29,36]; @symbol_extends<1> = [View,6,37,41]; ]
+class DeviceListView extends WatchUi.View {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 8; @position = 16; @symbol_vardef = [_entityId,8,16,25]; @symbol_type<0> = [String,8,29,35]; ]
+    private
+    var _entityId as String;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 9; @position = 16; @symbol_vardef = [_entityType,9,16,27]; @symbol_type<0> = [String,9,31,37]; ]
+    private
+    var _entityType as String;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 10; @position = 16; @symbol_vardef = [_loading,10,16,24]; @symbol_type<0> = [Boolean,10,28,35]; ]
+    private
+    var _loading as Boolean = true;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 11; @position = 16; @symbol_vardef = [_error,11,16,22]; @symbol_type<0> = [String,11,26,32]; ]
+    private
+    var _error as String or Null = null;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 12; @position = 16; @symbol_vardef = [_devices,12,16,24]; @symbol_type<0> = [Array,12,28,33]; ]
+    private
+    var _devices as Array or Null = null;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 13; @position = 16; @symbol_vardef = [_roomName,13,16,25]; @symbol_type<0> = [String,13,29,35]; ]
+    private
+    var _roomName as String = "";
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 15; @symbol_functiondef = [initialize,15,13,23]; @symbol_param<0> = [entityId,15,24,32]; @symbol_param<0>_type<0> = [String,15,36,42]; @symbol_param<1> = [entityType,15,44,54]; @symbol_param<1>_type<0> = [String,15,58,64]; ]
+    function initialize(entityId as String, entityType as String) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_15_66_19_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 16 8 ]
+        symbol [ View %tmp.2 16 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 16 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 17 8 ]
+        %tmp.4 = lgetv %entityId;
+        symbol [ entityId %tmp.4 17 20 28 ];
+        symbol [ _entityId ? 17 8 17 ];
+        putv self :_entityId %tmp.4;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 18 8 ]
+        %tmp.5 = lgetv %entityType;
+        symbol [ entityType %tmp.5 18 22 32 ];
+        symbol [ _entityType ? 18 8 19 ];
+        putv self :_entityType %tmp.5;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_15_66_19_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 21; @symbol_functiondef = [onShow,21,13,19]; ]
+    function onShow() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_21_30_27_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 22 8 ]
+        %tmp.1 = true;
+        symbol [ _loading ? 22 8 16 ];
+        putv self :_loading %tmp.1;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 23 8 ]
+        symbol [ WatchUi %tmp.2 23 8 15 ];
+        %tmp.2 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.3 23 16 29 ];
+        %tmp.3 = getv function %tmp.2 :requestUpdate;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 25 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_21_30_27_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_21_30_27_4_stop" ]
+        %path.1 = local;
+        symbol [ path %path.1 25 12 16 ];
+        %tmp.4 = "/api/";
+        symbol [ _entityType %tmp.6 25 29 40 ];
+        %tmp.6 = getv ? :_entityType;
+        %tmp.7 = add %tmp.4 %tmp.6;
+        %tmp.8 = "s/";
+        %tmp.9 = add %tmp.7 %tmp.8;
+        symbol [ _entityId %tmp.11 25 50 59 ];
+        %tmp.11 = getv ? :_entityId;
+        %tmp.12 = add %tmp.9 %tmp.11;
+        lputv %path.1 %tmp.12;
+        symbol [ path %path.1 25 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 26 8 ]
+        symbol [ ApiClient %tmp.14 26 8 17 ];
+        %tmp.14 = getv ? :ApiClient;
+        symbol [ get %tmp.15 26 18 21 ];
+        %tmp.15 = getv function %tmp.14 :get;
+        %tmp.16 = lgetv %path.1;
+        symbol [ path %tmp.16 26 22 26 ];
+        %tmp.17 = self;
+        symbol [ method %tmp.18 26 28 34 ];
+        %tmp.18 = getv function %tmp.17 :method;
+        %tmp.20 = const :onDevicesReceived;
+        symbol [ onDevicesReceived %tmp.20 26 36 53 const ];
+        %tmp.21 = invoke %tmp.17 %tmp.18(%tmp.20);
+        invoke %tmp.14 %tmp.15(%tmp.16, %tmp.21);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_21_30_27_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 29; @symbol_functiondef = [onDevicesReceived,29,13,30]; @symbol_param<0> = [responseCode,29,31,43]; @symbol_param<0>_type<0> = [Number,29,47,53]; @symbol_param<1> = [data,29,55,59]; @symbol_param<1>_type<0> = [Dictionary,29,63,73]; @symbol_param<1>_type<1> = [String,29,77,83]; ]
+    function onDevicesReceived(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 30 8 ]
+        %tmp.1 = false;
+        symbol [ _loading ? 30 8 16 ];
+        putv self :_loading %tmp.1;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 32 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_12_32_63_begin:
+        %tmp.2 = lgetv %responseCode;
+        symbol [ responseCode %tmp.2 32 12 24 ];
+        %tmp.3 = 200;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bt %tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_35_32_63_false:
+        %tmp.5 = lgetv %data;
+        symbol [ data %tmp.5 32 37 41 ];
+        symbol [ Dictionary %tmp.7 32 53 63 ];
+        %tmp.7 = getv ? :Dictionary;
+        %tmp.8 = isa %tmp.5 %tmp.7;
+        %tmp.9 = not %tmp.8;
+        push %tmp.9;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_35_32_63_end:
+        %tmp.10 = phi [%tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_12_32_63_begin] [%tmp.9 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_35_32_63_false] [%tmp.10 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_35_32_63_end];
+        bf %tmp.10 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_66_36_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 33 12 ]
+        %tmp.11 = "Failed to load\nError: ";
+        %tmp.12 = lgetv %responseCode;
+        symbol [ responseCode %tmp.12 33 49 61 ];
+        symbol [ toString %tmp.13 33 62 70 ];
+        %tmp.13 = getv function %tmp.12 :toString;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        %tmp.15 = add %tmp.11 %tmp.14;
+        symbol [ _error ? 33 12 18 ];
+        putv self :_error %tmp.15;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 34 12 ]
+        symbol [ WatchUi %tmp.16 34 12 19 ];
+        %tmp.16 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.17 34 20 33 ];
+        %tmp.17 = getv function %tmp.16 :requestUpdate;
+        invoke %tmp.16 %tmp.17();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 35 12 ]
+        ret ?;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_66_36_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_32_8_36_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 38 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_stop" ]
+        %dict.1 = local;
+        symbol [ dict %dict.1 38 12 16 ];
+        %tmp.18 = lgetv %data;
+        symbol [ data %tmp.18 38 19 23 ];
+        %tmp.19 = as %tmp.18 Dictionary;
+        symbol [ Dictionary %tmp.19 38 27 37 ];
+        lputv %dict.1 %tmp.19;
+        symbol [ dict %dict.1 38 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 39 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_stop" ]
+        %roomName.2 = local;
+        symbol [ roomName %roomName.2 39 12 20 ];
+        %tmp.20 = lgetv %dict.1;
+        symbol [ dict %tmp.20 39 23 27 ];
+        symbol [ get %tmp.21 39 28 31 ];
+        %tmp.21 = getv function %tmp.20 :get;
+        %tmp.22 = "room_name";
+        %tmp.23 = invoke %tmp.20 %tmp.21(%tmp.22);
+        lputv %roomName.2 %tmp.23;
+        symbol [ roomName %roomName.2 39 12 20 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 40 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_12_40_60_begin:
+        %tmp.24 = lgetv %roomName.2;
+        symbol [ roomName %tmp.24 40 12 20 ];
+        %tmp.25 = null;
+        %tmp.26 = eq %tmp.24 %tmp.25;
+        bt %tmp.26 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_32_40_60_false:
+        %tmp.27 = lgetv %roomName.2;
+        symbol [ roomName %tmp.27 40 34 42 ];
+        %tmp.28 = as %tmp.27 { (!Null) };
+        symbol [ String %tmp.30 40 54 60 ];
+        %tmp.30 = getv ? :String;
+        %tmp.31 = isa %tmp.28 %tmp.30;
+        %tmp.32 = not %tmp.31;
+        push %tmp.32;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_32_40_60_end:
+        %tmp.33 = phi [%tmp.26 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_12_40_60_begin] [%tmp.32 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_32_40_60_false] [%tmp.33 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_32_40_60_end];
+        bf %tmp.33 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_63_42_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 41 12 ]
+        %tmp.34 = lgetv %dict.1;
+        symbol [ dict %tmp.34 41 23 27 ];
+        symbol [ get %tmp.35 41 28 31 ];
+        %tmp.35 = getv function %tmp.34 :get;
+        %tmp.36 = "group_name";
+        %tmp.37 = invoke %tmp.34 %tmp.35(%tmp.36);
+        lputv %roomName.2 %tmp.37;
+        symbol [ roomName %roomName.2 41 12 20 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_63_42_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_40_8_42_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 43 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_12_43_60_begin:
+        %tmp.38 = lgetv %roomName.2;
+        symbol [ roomName %tmp.38 43 12 20 ];
+        %tmp.39 = null;
+        %tmp.40 = eq %tmp.38 %tmp.39;
+        bt %tmp.40 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_32_43_60_false:
+        %tmp.41 = lgetv %roomName.2;
+        symbol [ roomName %tmp.41 43 34 42 ];
+        %tmp.42 = as %tmp.41 { (!Null) };
+        symbol [ String %tmp.44 43 54 60 ];
+        %tmp.44 = getv ? :String;
+        %tmp.45 = isa %tmp.42 %tmp.44;
+        %tmp.46 = not %tmp.45;
+        push %tmp.46;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_32_43_60_end:
+        %tmp.47 = phi [%tmp.40 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_12_43_60_begin] [%tmp.46 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_32_43_60_false] [%tmp.47 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_32_43_60_end];
+        bf %tmp.47 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_63_45_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 44 12 ]
+        %tmp.48 = "Devices";
+        symbol [ _roomName ? 44 12 21 ];
+        putv self :_roomName %tmp.48;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_63_45_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_45_15_47_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 46 12 ]
+        %tmp.49 = lgetv %roomName.2;
+        symbol [ roomName %tmp.49 46 24 32 ];
+        %tmp.50 = as %tmp.49 { (String) && (!Null) };
+        %tmp.51 = as %tmp.50 String;
+        symbol [ String %tmp.51 46 36 42 ];
+        symbol [ _roomName ? 46 12 21 ];
+        putv self :_roomName %tmp.51;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_45_15_47_8_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_43_8_47_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 48 8 ]
+        %tmp.52 = lgetv %dict.1;
+        symbol [ dict %tmp.52 48 19 23 ];
+        symbol [ get %tmp.53 48 24 27 ];
+        %tmp.53 = getv function %tmp.52 :get;
+        %tmp.54 = "devices";
+        %tmp.55 = invoke %tmp.52 %tmp.53(%tmp.54);
+        %tmp.56 = as %tmp.55 Array;
+        symbol [ Array %tmp.56 48 42 47 ];
+        symbol [ _devices ? 48 8 16 ];
+        putv self :_devices %tmp.56;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 50 8 ]
+        %tmp.57 = self;
+        symbol [ showMenu %tmp.58 50 8 16 ];
+        %tmp.58 = getv function %tmp.57 :showMenu;
+        invoke %tmp.57 %tmp.58();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_29_101_51_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 53; @symbol_functiondef = [showMenu,53,21,29]; ]
+    private
+    function showMenu() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_53_40_101_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 54 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_53_40_101_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_53_40_101_4_stop" ]
+        %menu.1 = local;
+        symbol [ menu %menu.1 54 12 16 ];
+        symbol [ WatchUi %tmp.3 54 23 30 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.4 54 31 36 ];
+        %tmp.4 = getv function ? %tmp.3 :Menu2;
+        %tmp.5 = newd 1;
+        %tmp.7 = const :title;
+        symbol [ title %tmp.7 54 39 44 const ];
+        symbol [ _roomName %tmp.9 54 48 57 ];
+        %tmp.9 = getv ? :_roomName;
+        %tmp.10 = dup %tmp.5;
+        %tmp.11 = aputv %tmp.10 %tmp.7 %tmp.9;
+        %tmp.1 = newc %tmp.4 (%tmp.11);
+        lputv %menu.1 %tmp.1;
+        symbol [ menu %menu.1 54 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 56 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_8_98_8_if_stmt:
+        symbol [ _devices %tmp.13 56 12 20 ];
+        %tmp.13 = getv ? :_devices;
+        %tmp.14 = null;
+        %tmp.15 = ne %tmp.13 %tmp.14;
+        bf %tmp.15 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_8_98_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_8_98_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_30_98_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 57 12 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_30_98_8_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_30_98_8_stop" ]
+        %devices.2 = local;
+        symbol [ devices %devices.2 57 16 23 ];
+        symbol [ _devices %tmp.17 57 26 34 ];
+        %tmp.17 = getv ? :_devices;
+        %tmp.18 = as %tmp.17 { (!Null) };
+        %tmp.19 = as %tmp.18 Array;
+        symbol [ Array %tmp.19 57 38 43 ];
+        lputv %devices.2 %tmp.19;
+        symbol [ devices %devices.2 57 16 23 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 58 12 ]
+        for @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_test @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_incr @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_init:
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_begin" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_end" ]
+        %i.3 = local;
+        symbol [ i %i.3 58 21 22 ];
+        %tmp.20 = 0;
+        lputv %i.3 %tmp.20;
+        symbol [ i %i.3 58 21 22 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_test:
+        %tmp.21 = lgetv %i.3;
+        symbol [ i %tmp.21 58 28 29 ];
+        %tmp.22 = lgetv %devices.2;
+        symbol [ devices %tmp.22 58 32 39 ];
+        symbol [ size %tmp.23 58 40 44 ];
+        %tmp.23 = getv function %tmp.22 :size;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        %tmp.25 = lt %tmp.21 %tmp.24;
+        bf %tmp.25 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 59 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop" ]
+        %device.4 = local;
+        symbol [ device %device.4 59 20 26 ];
+        %tmp.26 = lgetv %devices.2;
+        symbol [ devices %tmp.26 59 29 36 ];
+        %tmp.27 = lgetv %i.3;
+        symbol [ i %tmp.27 59 37 38 ];
+        %tmp.28 = agetv %tmp.26 %tmp.27;
+        %tmp.29 = as %tmp.28 Dictionary;
+        symbol [ Dictionary %tmp.29 59 43 53 ];
+        lputv %device.4 %tmp.29;
+        symbol [ device %device.4 59 20 26 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 60 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop" ]
+        %name.5 = local;
+        symbol [ name %name.5 60 20 24 ];
+        %tmp.30 = lgetv %device.4;
+        symbol [ device %tmp.30 60 27 33 ];
+        symbol [ get %tmp.31 60 34 37 ];
+        %tmp.31 = getv function %tmp.30 :get;
+        %tmp.32 = "name";
+        %tmp.33 = invoke %tmp.30 %tmp.31(%tmp.32);
+        %tmp.34 = as %tmp.33 String;
+        symbol [ String %tmp.34 60 49 55 ];
+        lputv %name.5 %tmp.34;
+        symbol [ name %name.5 60 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 61 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop" ]
+        %id.6 = local;
+        symbol [ id %id.6 61 20 22 ];
+        %tmp.35 = lgetv %device.4;
+        symbol [ device %tmp.35 61 25 31 ];
+        symbol [ get %tmp.36 61 32 35 ];
+        %tmp.36 = getv function %tmp.35 :get;
+        %tmp.37 = "id";
+        %tmp.38 = invoke %tmp.35 %tmp.36(%tmp.37);
+        %tmp.39 = as %tmp.38 String;
+        symbol [ String %tmp.39 61 45 51 ];
+        lputv %id.6 %tmp.39;
+        symbol [ id %id.6 61 20 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 62 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop" ]
+        %type.7 = local;
+        symbol [ type %type.7 62 20 24 ];
+        %tmp.40 = lgetv %device.4;
+        symbol [ device %tmp.40 62 27 33 ];
+        symbol [ get %tmp.41 62 34 37 ];
+        %tmp.41 = getv function %tmp.40 :get;
+        %tmp.42 = "type";
+        %tmp.43 = invoke %tmp.40 %tmp.41(%tmp.42);
+        %tmp.44 = as %tmp.43 String;
+        symbol [ String %tmp.44 62 49 55 ];
+        lputv %type.7 %tmp.44;
+        symbol [ type %type.7 62 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 63 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop" ]
+        %isOn.8 = local;
+        symbol [ isOn %isOn.8 63 20 24 ];
+        %tmp.45 = lgetv %device.4;
+        symbol [ device %tmp.45 63 27 33 ];
+        symbol [ get %tmp.46 63 34 37 ];
+        %tmp.46 = getv function %tmp.45 :get;
+        %tmp.47 = "on";
+        %tmp.48 = invoke %tmp.45 %tmp.46(%tmp.47);
+        %tmp.49 = as %tmp.48 Boolean;
+        symbol [ Boolean %tmp.49 63 47 54 ];
+        lputv %isOn.8 %tmp.49;
+        symbol [ isOn %isOn.8 63 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 65 16 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_stmt:
+        %tmp.50 = lgetv %type.7;
+        symbol [ type %tmp.50 65 20 24 ];
+        symbol [ equals %tmp.51 65 25 31 ];
+        %tmp.51 = getv function %tmp.50 :equals;
+        %tmp.52 = "thermostat";
+        %tmp.53 = invoke %tmp.50 %tmp.51(%tmp.52);
+        bf %tmp.53 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 66 20 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_stop" ]
+        %temp.9 = local;
+        symbol [ temp %temp.9 66 24 28 ];
+        %tmp.54 = lgetv %device.4;
+        symbol [ device %tmp.54 66 31 37 ];
+        symbol [ get %tmp.55 66 38 41 ];
+        %tmp.55 = getv function %tmp.54 :get;
+        %tmp.56 = "temp";
+        %tmp.57 = invoke %tmp.54 %tmp.55(%tmp.56);
+        lputv %temp.9 %tmp.57;
+        symbol [ temp %temp.9 66 24 28 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 67 20 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_stop" ]
+        %mode.10 = local;
+        symbol [ mode %mode.10 67 24 28 ];
+        %tmp.58 = lgetv %device.4;
+        symbol [ device %tmp.58 67 31 37 ];
+        symbol [ get %tmp.59 67 38 41 ];
+        %tmp.59 = getv function %tmp.58 :get;
+        %tmp.60 = "mode";
+        %tmp.61 = invoke %tmp.58 %tmp.59(%tmp.60);
+        lputv %mode.10 %tmp.61;
+        symbol [ mode %mode.10 67 24 28 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 68 20 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_stop" ]
+        %sublabel.11 = local;
+        symbol [ sublabel %sublabel.11 68 24 32 ];
+        %tmp.62 = "";
+        lputv %sublabel.11 %tmp.62;
+        symbol [ sublabel %sublabel.11 68 24 32 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 69 20 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_20_71_20_if_stmt:
+        %tmp.63 = lgetv %temp.9;
+        symbol [ temp %tmp.63 69 24 28 ];
+        %tmp.64 = null;
+        %tmp.65 = ne %tmp.63 %tmp.64;
+        bf %tmp.65 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_20_71_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_20_71_20_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_38_71_20_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 70 24 ]
+        %tmp.66 = lgetv %temp.9;
+        symbol [ temp %tmp.66 70 35 39 ];
+        %tmp.67 = as %tmp.66 { (!Null) };
+        symbol [ toString %tmp.68 70 40 48 ];
+        %tmp.68 = getv function %tmp.67 :toString;
+        %tmp.69 = invoke %tmp.67 %tmp.68();
+        %tmp.70 = "°F";
+        %tmp.71 = add %tmp.69 %tmp.70;
+        lputv %sublabel.11 %tmp.71;
+        symbol [ sublabel %sublabel.11 70 24 32 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_38_71_20_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_20_71_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_69_20_71_20_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 72 20 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_20_74_20_if_stmt:
+        %tmp.72 = lgetv %mode.10;
+        symbol [ mode %tmp.72 72 24 28 ];
+        %tmp.73 = null;
+        %tmp.74 = ne %tmp.72 %tmp.73;
+        bf %tmp.74 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_20_74_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_20_74_20_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_38_74_20_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 73 24 ]
+        %tmp.75 = lgetv %sublabel.11;
+        symbol [ sublabel %tmp.75 73 24 32 ];
+        %tmp.76 = " ";
+        %tmp.77 = lgetv %mode.10;
+        symbol [ mode %tmp.77 73 42 46 ];
+        %tmp.78 = as %tmp.77 { (!Null) };
+        symbol [ toString %tmp.79 73 47 55 ];
+        %tmp.79 = getv function %tmp.78 :toString;
+        %tmp.80 = invoke %tmp.78 %tmp.79();
+        %tmp.81 = add %tmp.76 %tmp.80;
+        %tmp.82 = add %tmp.75 %tmp.81;
+        lputv %sublabel.11 %tmp.82;
+        symbol [ sublabel %sublabel.11 73 24 32 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_38_74_20_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_20_74_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_72_20_74_20_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 75 20 ]
+        %tmp.83 = lgetv %menu.1;
+        symbol [ menu %tmp.83 75 20 24 ];
+        symbol [ addItem %tmp.84 75 25 32 ];
+        %tmp.84 = getv function %tmp.83 :addItem;
+        symbol [ WatchUi %tmp.87 75 37 44 ];
+        %tmp.87 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.88 75 45 53 ];
+        %tmp.88 = getv function ? %tmp.87 :MenuItem;
+        %tmp.89 = lgetv %name.5;
+        symbol [ name %tmp.89 76 24 28 ];
+        %tmp.90 = lgetv %sublabel.11;
+        symbol [ sublabel %tmp.90 77 24 32 ];
+        %tmp.91 = lgetv %id.6;
+        symbol [ id %tmp.91 78 24 26 ];
+        %tmp.92 = ":thermostat";
+        %tmp.93 = add %tmp.91 %tmp.92;
+        %tmp.94 = null;
+        %tmp.85 = newc %tmp.88 (%tmp.89, %tmp.90, %tmp.93, %tmp.94);
+        invoke %tmp.83 %tmp.84(%tmp.85);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_47_81_16_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_81_23_96_16_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 82 20 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_81_23_96_16_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_81_23_96_16_stop" ]
+        %sublabel.12 = local;
+        symbol [ sublabel %sublabel.12 82 24 32 ];
+        %tmp.95 = "";
+        lputv %sublabel.12 %tmp.95;
+        symbol [ sublabel %sublabel.12 82 24 32 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 83 20 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_20_88_20_if_stmt:
+        %tmp.96 = lgetv %type.7;
+        symbol [ type %tmp.96 83 24 28 ];
+        symbol [ equals %tmp.97 83 29 35 ];
+        %tmp.97 = getv function %tmp.96 :equals;
+        %tmp.98 = "light";
+        %tmp.99 = invoke %tmp.96 %tmp.97(%tmp.98);
+        bf %tmp.99 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_20_88_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_20_88_20_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_46_88_20_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 84 24 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_46_88_20_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_46_88_20_stop" ]
+        %brightness.13 = local;
+        symbol [ brightness %brightness.13 84 28 38 ];
+        %tmp.100 = lgetv %device.4;
+        symbol [ device %tmp.100 84 41 47 ];
+        symbol [ get %tmp.101 84 48 51 ];
+        %tmp.101 = getv function %tmp.100 :get;
+        %tmp.102 = "brightness";
+        %tmp.103 = invoke %tmp.100 %tmp.101(%tmp.102);
+        lputv %brightness.13 %tmp.103;
+        symbol [ brightness %brightness.13 84 28 38 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 85 24 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_28_85_50_begin:
+        %tmp.104 = lgetv %brightness.13;
+        symbol [ brightness %tmp.104 85 28 38 ];
+        %tmp.105 = null;
+        %tmp.106 = ne %tmp.104 %tmp.105;
+        bf %tmp.106 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_50_85_50_true:
+        %tmp.107 = lgetv %isOn.8;
+        symbol [ isOn %tmp.107 85 50 54 ];
+        push %tmp.107;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_50_85_50_end:
+        %tmp.108 = phi [%tmp.106 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_28_85_50_begin] [%tmp.107 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_50_85_50_true] [%tmp.108 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_50_85_50_end];
+        bf %tmp.108 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_56_87_24_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 86 28 ]
+        %tmp.109 = lgetv %brightness.13;
+        symbol [ brightness %tmp.109 86 39 49 ];
+        %tmp.110 = as %tmp.109 { (!Null) };
+        symbol [ toString %tmp.111 86 50 58 ];
+        %tmp.111 = getv function %tmp.110 :toString;
+        %tmp.112 = invoke %tmp.110 %tmp.111();
+        %tmp.113 = "%";
+        %tmp.114 = add %tmp.112 %tmp.113;
+        lputv %sublabel.12 %tmp.114;
+        symbol [ sublabel %sublabel.12 86 28 36 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_56_87_24_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_85_24_87_24_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_46_88_20_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_20_88_20_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_83_20_88_20_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 89 20 ]
+        %tmp.115 = lgetv %menu.1;
+        symbol [ menu %tmp.115 89 20 24 ];
+        symbol [ addItem %tmp.116 89 25 32 ];
+        %tmp.116 = getv function %tmp.115 :addItem;
+        symbol [ WatchUi %tmp.119 89 37 44 ];
+        %tmp.119 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.120 89 45 59 ];
+        %tmp.120 = getv function ? %tmp.119 :ToggleMenuItem;
+        %tmp.121 = lgetv %name.5;
+        symbol [ name %tmp.121 90 24 28 ];
+        %tmp.122 = newd 2;
+        %tmp.124 = const :enabled;
+        symbol [ enabled %tmp.124 91 26 33 const ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_begin:
+        %tmp.125 = lgetv %sublabel.12;
+        symbol [ sublabel %tmp.125 91 37 45 ];
+        symbol [ equals %tmp.126 91 46 52 ];
+        %tmp.126 = getv function %tmp.125 :equals;
+        %tmp.127 = "";
+        %tmp.128 = invoke %tmp.125 %tmp.126(%tmp.127);
+        bf %tmp.128 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_true:
+        %tmp.129 = "On";
+        push %tmp.129;
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_else_false:
+        %tmp.130 = lgetv %sublabel.12;
+        symbol [ sublabel %tmp.130 91 66 74 ];
+        push %tmp.130;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_end:
+        %tmp.131 = phi [%tmp.128 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_begin] [%tmp.129 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_true] [%tmp.130 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_else_false] [%tmp.131 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_91_37_91_66_end];
+        %tmp.132 = dup %tmp.122;
+        %tmp.133 = aputv %tmp.132 %tmp.124 %tmp.131;
+        %tmp.135 = const :disabled;
+        symbol [ disabled %tmp.135 91 77 85 const ];
+        %tmp.136 = "Off";
+        %tmp.137 = dup %tmp.133;
+        %tmp.138 = aputv %tmp.137 %tmp.135 %tmp.136;
+        %tmp.139 = lgetv %id.6;
+        symbol [ id %tmp.139 92 24 26 ];
+        %tmp.140 = ":";
+        %tmp.141 = add %tmp.139 %tmp.140;
+        %tmp.142 = lgetv %type.7;
+        symbol [ type %tmp.142 92 35 39 ];
+        %tmp.143 = add %tmp.141 %tmp.142;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_begin:
+        %tmp.144 = lgetv %isOn.8;
+        symbol [ isOn %tmp.144 93 24 28 ];
+        %tmp.145 = null;
+        %tmp.146 = ne %tmp.144 %tmp.145;
+        bf %tmp.146 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_true:
+        %tmp.147 = lgetv %isOn.8;
+        symbol [ isOn %tmp.147 93 39 43 ];
+        %tmp.148 = as %tmp.147 { (!Null) };
+        push %tmp.148;
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_else_false:
+        %tmp.149 = false;
+        push %tmp.149;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_end:
+        %tmp.150 = phi [%tmp.146 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_begin] [%tmp.148 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_true] [%tmp.149 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_else_false] [%tmp.150 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_93_24_93_46_end];
+        %tmp.151 = null;
+        %tmp.117 = newc %tmp.120 (%tmp.121, %tmp.138, %tmp.143, %tmp.150, %tmp.151);
+        invoke %tmp.115 %tmp.116(%tmp.117);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_81_23_96_16_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_65_16_96_16_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_53_97_12_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_incr:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 58 ]
+        %tmp.154 = lgetv %i.3;
+        symbol [ i %tmp.154 58 48 49 ];
+        %tmp.155 = add %tmp.154 1;
+        lputv %i.3 %tmp.155;
+        symbol [ i %i.3 58 48 49 ];
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_test;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_58_12_97_12_for_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_30_98_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_8_98_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_56_8_98_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 100 8 ]
+        symbol [ WatchUi %tmp.156 100 8 15 ];
+        %tmp.156 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.157 100 16 24 ];
+        %tmp.157 = getv function %tmp.156 :pushView;
+        %tmp.158 = lgetv %menu.1;
+        symbol [ menu %tmp.158 100 25 29 ];
+        symbol [ $ %tmp.162 100 35 36 ];
+        %tmp.162 = getm $;
+        symbol [ DeviceListDelegate %tmp.163 100 37 55 ];
+        %tmp.163 = getv %tmp.162 :DeviceListDelegate;
+        %tmp.159 = newc %tmp.163 ();
+        symbol [ WatchUi %tmp.164 100 59 66 ];
+        %tmp.164 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.165 100 67 77 ];
+        %tmp.165 = getv %tmp.164 :SLIDE_LEFT;
+        invoke %tmp.156 %tmp.157(%tmp.158, %tmp.159, %tmp.165);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_53_40_101_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 103; @symbol_functiondef = [onUpdate,103,13,21]; @symbol_param<0> = [dc,103,22,24]; @symbol_param<0>_type<0> = [Dc,103,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 104 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 104 8 10 ];
+        symbol [ setColor %tmp.2 104 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 104 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 104 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 104 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 104 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 105 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 105 8 10 ];
+        symbol [ clear %tmp.8 105 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 107 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 107 12 14 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 107 17 19 ];
+        symbol [ getWidth %tmp.10 107 20 28 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = 2;
+        %tmp.13 = div %tmp.11 %tmp.12;
+        lputv %cx.1 %tmp.13;
+        symbol [ cx %cx.1 107 12 14 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 108 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 108 12 14 ];
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 108 17 19 ];
+        symbol [ getHeight %tmp.15 108 20 29 ];
+        %tmp.15 = getv function %tmp.14 :getHeight;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = 2;
+        %tmp.18 = div %tmp.16 %tmp.17;
+        lputv %cy.2 %tmp.18;
+        symbol [ cy %cy.2 108 12 14 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 110 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_stmt:
+        symbol [ _loading %tmp.20 110 12 20 ];
+        %tmp.20 = getv ? :_loading;
+        bf %tmp.20 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_22_112_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 111 12 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 111 12 14 ];
+        symbol [ drawText %tmp.22 111 15 23 ];
+        %tmp.22 = getv function %tmp.21 :drawText;
+        %tmp.23 = lgetv %cx.1;
+        symbol [ cx %tmp.23 111 24 26 ];
+        %tmp.24 = lgetv %cy.2;
+        symbol [ cy %tmp.24 111 28 30 ];
+        symbol [ Graphics %tmp.25 111 32 40 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.26 111 41 52 ];
+        %tmp.26 = getv %tmp.25 :FONT_MEDIUM;
+        %tmp.27 = "Loading...";
+        symbol [ Graphics %tmp.28 111 68 76 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.29 111 77 96 ];
+        %tmp.29 = getv %tmp.28 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.30 111 99 107 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.31 111 108 128 ];
+        %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_VCENTER;
+        %tmp.32 = bitor %tmp.29 %tmp.31;
+        invoke %tmp.21 %tmp.22(%tmp.23, %tmp.24, %tmp.26, %tmp.27, %tmp.32);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_22_112_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_false:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 112 15 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_15_115_8_if_stmt:
+        symbol [ _error %tmp.34 112 19 25 ];
+        %tmp.34 = getv ? :_error;
+        %tmp.35 = null;
+        %tmp.36 = ne %tmp.34 %tmp.35;
+        bf %tmp.36 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_15_115_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_15_115_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_35_115_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 113 12 ]
+        %tmp.37 = lgetv %dc;
+        symbol [ dc %tmp.37 113 12 14 ];
+        symbol [ setColor %tmp.38 113 15 23 ];
+        %tmp.38 = getv function %tmp.37 :setColor;
+        symbol [ Graphics %tmp.39 113 24 32 ];
+        %tmp.39 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.40 113 33 42 ];
+        %tmp.40 = getv %tmp.39 :COLOR_RED;
+        symbol [ Graphics %tmp.41 113 44 52 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.42 113 53 64 ];
+        %tmp.42 = getv %tmp.41 :COLOR_BLACK;
+        invoke %tmp.37 %tmp.38(%tmp.40, %tmp.42);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc" 114 12 ]
+        %tmp.43 = lgetv %dc;
+        symbol [ dc %tmp.43 114 12 14 ];
+        symbol [ drawText %tmp.44 114 15 23 ];
+        %tmp.44 = getv function %tmp.43 :drawText;
+        %tmp.45 = lgetv %cx.1;
+        symbol [ cx %tmp.45 114 24 26 ];
+        %tmp.46 = lgetv %cy.2;
+        symbol [ cy %tmp.46 114 28 30 ];
+        symbol [ Graphics %tmp.47 114 32 40 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.48 114 41 51 ];
+        %tmp.48 = getv %tmp.47 :FONT_SMALL;
+        symbol [ _error %tmp.50 114 53 59 ];
+        %tmp.50 = getv ? :_error;
+        %tmp.51 = as %tmp.50 String;
+        symbol [ String %tmp.51 114 63 69 ];
+        symbol [ Graphics %tmp.52 114 71 79 ];
+        %tmp.52 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.53 114 80 99 ];
+        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.54 114 102 110 ];
+        %tmp.54 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.55 114 111 131 ];
+        %tmp.55 = getv %tmp.54 :TEXT_JUSTIFY_VCENTER;
+        %tmp.56 = bitor %tmp.53 %tmp.55;
+        invoke %tmp.43 %tmp.44(%tmp.45, %tmp.46, %tmp.48, %tmp.51, %tmp.56);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_35_115_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_15_115_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_112_15_115_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_110_8_115_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_DeviceListView_mc_103_40_116_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/DeviceListView.mc"; @line = 1; ]
+<init> {
+}

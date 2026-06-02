@@ -1,0 +1,880 @@
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; @symbol_importdef<2> = [Storage,1,26,33]; ]
+import Toybox.Application.Storage;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Communications,2,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Graphics,3,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [WatchUi,5,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 7; @symbol_classdef = [RoomListView,7,6,18]; @symbol_extends<0> = [WatchUi,7,27,34]; @symbol_extends<1> = [View,7,35,39]; ]
+class RoomListView extends WatchUi.View {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 9; @position = 16; @symbol_vardef = [_loading,9,16,24]; @symbol_type<0> = [Boolean,9,28,35]; ]
+    private
+    var _loading as Boolean = true;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 10; @position = 16; @symbol_vardef = [_error,10,16,22]; @symbol_type<0> = [String,10,26,32]; ]
+    private
+    var _error as String or Null = null;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 11; @position = 16; @symbol_vardef = [_roomData,11,16,25]; @symbol_type<0> = [Array,11,29,34]; ]
+    private
+    var _roomData as Array or Null = null;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 12; @position = 16; @symbol_vardef = [_groupData,12,16,26]; @symbol_type<0> = [Array,12,30,35]; ]
+    private
+    var _groupData as Array or Null = null;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 14; @symbol_functiondef = [initialize,14,13,23]; ]
+    function initialize() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_14_26_16_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 15 8 ]
+        symbol [ View %tmp.2 15 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 15 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_14_26_16_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 18; @symbol_functiondef = [onShow,18,13,19]; ]
+    function onShow() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_18_30_26_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 19 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_8_24_8_if_stmt:
+        symbol [ ApiClient %tmp.2 19 13 22 ];
+        %tmp.2 = getv ? :ApiClient;
+        symbol [ isConfigured %tmp.3 19 23 35 ];
+        %tmp.3 = getv function %tmp.2 :isConfigured;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.5 = not %tmp.4;
+        bf %tmp.5 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_8_24_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_39_24_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 20 12 ]
+        %tmp.6 = false;
+        symbol [ _loading ? 20 12 20 ];
+        putv self :_loading %tmp.6;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 21 12 ]
+        %tmp.7 = "Configure API URL\nand Key in\nGarmin Connect";
+        symbol [ _error ? 21 12 18 ];
+        putv self :_error %tmp.7;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 22 12 ]
+        symbol [ WatchUi %tmp.8 22 12 19 ];
+        %tmp.8 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.9 22 20 33 ];
+        %tmp.9 = getv function %tmp.8 :requestUpdate;
+        invoke %tmp.8 %tmp.9();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 23 12 ]
+        ret ?;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_39_24_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_19_8_24_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 25 8 ]
+        %tmp.10 = self;
+        symbol [ fetchRooms %tmp.11 25 8 18 ];
+        %tmp.11 = getv function %tmp.10 :fetchRooms;
+        invoke %tmp.10 %tmp.11();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_18_30_26_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 28; @symbol_functiondef = [fetchRooms,28,13,23]; ]
+    function fetchRooms() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_28_34_33_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 29 8 ]
+        %tmp.1 = true;
+        symbol [ _loading ? 29 8 16 ];
+        putv self :_loading %tmp.1;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 30 8 ]
+        %tmp.2 = null;
+        symbol [ _error ? 30 8 14 ];
+        putv self :_error %tmp.2;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 31 8 ]
+        symbol [ WatchUi %tmp.3 31 8 15 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.4 31 16 29 ];
+        %tmp.4 = getv function %tmp.3 :requestUpdate;
+        invoke %tmp.3 %tmp.4();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 32 8 ]
+        symbol [ ApiClient %tmp.6 32 8 17 ];
+        %tmp.6 = getv ? :ApiClient;
+        symbol [ get %tmp.7 32 18 21 ];
+        %tmp.7 = getv function %tmp.6 :get;
+        %tmp.8 = "/api/rooms";
+        %tmp.9 = self;
+        symbol [ method %tmp.10 32 36 42 ];
+        %tmp.10 = getv function %tmp.9 :method;
+        %tmp.12 = const :onRoomsReceived;
+        symbol [ onRoomsReceived %tmp.12 32 44 59 const ];
+        %tmp.13 = invoke %tmp.9 %tmp.10(%tmp.12);
+        invoke %tmp.6 %tmp.7(%tmp.8, %tmp.13);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_28_34_33_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 35; @symbol_functiondef = [onRoomsReceived,35,13,28]; @symbol_param<0> = [responseCode,35,29,41]; @symbol_param<0>_type<0> = [Number,35,45,51]; @symbol_param<1> = [data,35,53,57]; @symbol_param<1>_type<0> = [Dictionary,35,61,71]; @symbol_param<1>_type<1> = [String,35,75,81]; ]
+    function onRoomsReceived(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_35_99_60_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 36 8 ]
+        %tmp.1 = false;
+        symbol [ _loading ? 36 8 16 ];
+        putv self :_loading %tmp.1;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 38 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_12_38_63_begin:
+        %tmp.2 = lgetv %responseCode;
+        symbol [ responseCode %tmp.2 38 12 24 ];
+        %tmp.3 = 200;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bt %tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_35_38_63_false:
+        %tmp.5 = lgetv %data;
+        symbol [ data %tmp.5 38 37 41 ];
+        symbol [ Dictionary %tmp.7 38 53 63 ];
+        %tmp.7 = getv ? :Dictionary;
+        %tmp.8 = isa %tmp.5 %tmp.7;
+        %tmp.9 = not %tmp.8;
+        push %tmp.9;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_35_38_63_end:
+        %tmp.10 = phi [%tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_12_38_63_begin] [%tmp.9 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_35_38_63_false] [%tmp.10 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_35_38_63_end];
+        bf %tmp.10 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_66_52_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 39 12 ]
+        %tmp.11 = "Failed to load\nError: ";
+        %tmp.12 = lgetv %responseCode;
+        symbol [ responseCode %tmp.12 39 49 61 ];
+        symbol [ toString %tmp.13 39 62 70 ];
+        %tmp.13 = getv function %tmp.12 :toString;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        %tmp.15 = add %tmp.11 %tmp.14;
+        symbol [ _error ? 39 12 18 ];
+        putv self :_error %tmp.15;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 41 12 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_66_52_8_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_66_52_8_stop" ]
+        %cached.1 = local;
+        symbol [ cached %cached.1 41 16 22 ];
+        symbol [ Storage %tmp.16 41 25 32 ];
+        %tmp.16 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.17 41 33 41 ];
+        %tmp.17 = getv function %tmp.16 :getValue;
+        %tmp.18 = "rooms";
+        %tmp.19 = invoke %tmp.16 %tmp.17(%tmp.18);
+        %tmp.20 = as %tmp.19 Dictionary or Null;
+        symbol [ Dictionary %tmp.20 41 54 64 ];
+        lputv %cached.1 %tmp.20;
+        symbol [ cached %cached.1 41 16 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 42 12 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_12_46_12_if_stmt:
+        %tmp.21 = lgetv %cached.1;
+        symbol [ cached %tmp.21 42 16 22 ];
+        %tmp.22 = null;
+        %tmp.23 = ne %tmp.21 %tmp.22;
+        bf %tmp.23 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_12_46_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_12_46_12_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_32_46_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 43 16 ]
+        %tmp.24 = lgetv %cached.1;
+        symbol [ cached %tmp.24 43 28 34 ];
+        %tmp.25 = as %tmp.24 { (!Null) };
+        symbol [ get %tmp.26 43 35 38 ];
+        %tmp.26 = getv function %tmp.25 :get;
+        %tmp.27 = "rooms";
+        %tmp.28 = invoke %tmp.25 %tmp.26(%tmp.27);
+        %tmp.29 = as %tmp.28 Array or Null;
+        symbol [ Array %tmp.29 43 51 56 ];
+        symbol [ _roomData ? 43 16 25 ];
+        putv self :_roomData %tmp.29;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 44 16 ]
+        %tmp.30 = lgetv %cached.1;
+        symbol [ cached %tmp.30 44 29 35 ];
+        %tmp.31 = as %tmp.30 { (!Null) };
+        symbol [ get %tmp.32 44 36 39 ];
+        %tmp.32 = getv function %tmp.31 :get;
+        %tmp.33 = "groups";
+        %tmp.34 = invoke %tmp.31 %tmp.32(%tmp.33);
+        %tmp.35 = as %tmp.34 Array or Null;
+        symbol [ Array %tmp.35 44 53 58 ];
+        symbol [ _groupData ? 44 16 26 ];
+        putv self :_groupData %tmp.35;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 45 16 ]
+        %tmp.36 = null;
+        symbol [ _error ? 45 16 22 ];
+        putv self :_error %tmp.36;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_32_46_12_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_12_46_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_42_12_46_12_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 48 12 ]
+        symbol [ WatchUi %tmp.37 48 12 19 ];
+        %tmp.37 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.38 48 20 33 ];
+        %tmp.38 = getv function %tmp.37 :requestUpdate;
+        invoke %tmp.37 %tmp.38();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 49 12 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_12_51_12_if_stmt:
+        symbol [ _error %tmp.40 49 16 22 ];
+        %tmp.40 = getv ? :_error;
+        %tmp.41 = null;
+        %tmp.42 = ne %tmp.40 %tmp.41;
+        bf %tmp.42 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_12_51_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_12_51_12_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_32_51_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 50 16 ]
+        ret ?;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_32_51_12_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_12_51_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_49_12_51_12_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_66_52_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_52_15_57_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 53 12 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_52_15_57_8_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_52_15_57_8_stop" ]
+        %dict.2 = local;
+        symbol [ dict %dict.2 53 16 20 ];
+        %tmp.43 = lgetv %data;
+        symbol [ data %tmp.43 53 23 27 ];
+        %tmp.44 = as %tmp.43 { (Dictionary) };
+        %tmp.45 = as %tmp.44 Dictionary;
+        symbol [ Dictionary %tmp.45 53 31 41 ];
+        lputv %dict.2 %tmp.45;
+        symbol [ dict %dict.2 53 16 20 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 54 12 ]
+        %tmp.46 = lgetv %dict.2;
+        symbol [ dict %tmp.46 54 24 28 ];
+        symbol [ get %tmp.47 54 29 32 ];
+        %tmp.47 = getv function %tmp.46 :get;
+        %tmp.48 = "rooms";
+        %tmp.49 = invoke %tmp.46 %tmp.47(%tmp.48);
+        %tmp.50 = as %tmp.49 Array or Null;
+        symbol [ Array %tmp.50 54 45 50 ];
+        symbol [ _roomData ? 54 12 21 ];
+        putv self :_roomData %tmp.50;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 55 12 ]
+        %tmp.51 = lgetv %dict.2;
+        symbol [ dict %tmp.51 55 25 29 ];
+        symbol [ get %tmp.52 55 30 33 ];
+        %tmp.52 = getv function %tmp.51 :get;
+        %tmp.53 = "groups";
+        %tmp.54 = invoke %tmp.51 %tmp.52(%tmp.53);
+        %tmp.55 = as %tmp.54 Array or Null;
+        symbol [ Array %tmp.55 55 47 52 ];
+        symbol [ _groupData ? 55 12 22 ];
+        putv self :_groupData %tmp.55;
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 56 12 ]
+        symbol [ Storage %tmp.56 56 12 19 ];
+        %tmp.56 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.57 56 20 28 ];
+        %tmp.57 = getv function %tmp.56 :setValue;
+        %tmp.58 = "rooms";
+        %tmp.59 = lgetv %data;
+        symbol [ data %tmp.59 56 38 42 ];
+        %tmp.60 = as %tmp.59 { (Dictionary) };
+        %tmp.61 = as %tmp.60 Dictionary;
+        symbol [ Dictionary %tmp.61 56 46 56 ];
+        invoke %tmp.56 %tmp.57(%tmp.58, %tmp.61);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_52_15_57_8_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_38_8_57_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 59 8 ]
+        %tmp.62 = self;
+        symbol [ showMenu %tmp.63 59 8 16 ];
+        %tmp.63 = getv function %tmp.62 :showMenu;
+        invoke %tmp.62 %tmp.63();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_35_99_60_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 62; @symbol_functiondef = [showMenu,62,21,29]; ]
+    private
+    function showMenu() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_62_40_109_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 63 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_62_40_109_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_62_40_109_4_stop" ]
+        %menu.1 = local;
+        symbol [ menu %menu.1 63 12 16 ];
+        symbol [ WatchUi %tmp.3 63 23 30 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.4 63 31 36 ];
+        %tmp.4 = getv function ? %tmp.3 :Menu2;
+        %tmp.5 = newd 1;
+        %tmp.7 = const :title;
+        symbol [ title %tmp.7 63 39 44 const ];
+        %tmp.8 = "GarminHome";
+        %tmp.9 = dup %tmp.5;
+        %tmp.10 = aputv %tmp.9 %tmp.7 %tmp.8;
+        %tmp.1 = newc %tmp.4 (%tmp.10);
+        lputv %menu.1 %tmp.1;
+        symbol [ menu %menu.1 63 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 65 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_8_83_8_if_stmt:
+        symbol [ _roomData %tmp.12 65 12 21 ];
+        %tmp.12 = getv ? :_roomData;
+        %tmp.13 = null;
+        %tmp.14 = ne %tmp.12 %tmp.13;
+        bf %tmp.14 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_8_83_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_8_83_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_31_83_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 66 12 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_31_83_8_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_31_83_8_stop" ]
+        %rooms.2 = local;
+        symbol [ rooms %rooms.2 66 16 21 ];
+        symbol [ _roomData %tmp.16 66 24 33 ];
+        %tmp.16 = getv ? :_roomData;
+        %tmp.17 = as %tmp.16 { (!Null) };
+        %tmp.18 = as %tmp.17 Array;
+        symbol [ Array %tmp.18 66 37 42 ];
+        lputv %rooms.2 %tmp.18;
+        symbol [ rooms %rooms.2 66 16 21 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 67 12 ]
+        for @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_test @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_incr @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_init:
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_begin" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_end" ]
+        %i.3 = local;
+        symbol [ i %i.3 67 21 22 ];
+        %tmp.19 = 0;
+        lputv %i.3 %tmp.19;
+        symbol [ i %i.3 67 21 22 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_test:
+        %tmp.20 = lgetv %i.3;
+        symbol [ i %tmp.20 67 28 29 ];
+        %tmp.21 = lgetv %rooms.2;
+        symbol [ rooms %tmp.21 67 32 37 ];
+        symbol [ size %tmp.22 67 38 42 ];
+        %tmp.22 = getv function %tmp.21 :size;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        %tmp.24 = lt %tmp.20 %tmp.23;
+        bf %tmp.24 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 68 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %room.4 = local;
+        symbol [ room %room.4 68 20 24 ];
+        %tmp.25 = lgetv %rooms.2;
+        symbol [ rooms %tmp.25 68 27 32 ];
+        %tmp.26 = lgetv %i.3;
+        symbol [ i %tmp.26 68 33 34 ];
+        %tmp.27 = agetv %tmp.25 %tmp.26;
+        %tmp.28 = as %tmp.27 Dictionary;
+        symbol [ Dictionary %tmp.28 68 39 49 ];
+        lputv %room.4 %tmp.28;
+        symbol [ room %room.4 68 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 69 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %name.5 = local;
+        symbol [ name %name.5 69 20 24 ];
+        %tmp.29 = lgetv %room.4;
+        symbol [ room %tmp.29 69 27 31 ];
+        symbol [ get %tmp.30 69 32 35 ];
+        %tmp.30 = getv function %tmp.29 :get;
+        %tmp.31 = "name";
+        %tmp.32 = invoke %tmp.29 %tmp.30(%tmp.31);
+        %tmp.33 = as %tmp.32 String;
+        symbol [ String %tmp.33 69 47 53 ];
+        lputv %name.5 %tmp.33;
+        symbol [ name %name.5 69 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 70 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %id.6 = local;
+        symbol [ id %id.6 70 20 22 ];
+        %tmp.34 = lgetv %room.4;
+        symbol [ room %tmp.34 70 25 29 ];
+        symbol [ get %tmp.35 70 30 33 ];
+        %tmp.35 = getv function %tmp.34 :get;
+        %tmp.36 = "id";
+        %tmp.37 = invoke %tmp.34 %tmp.35(%tmp.36);
+        %tmp.38 = as %tmp.37 String;
+        symbol [ String %tmp.38 70 43 49 ];
+        lputv %id.6 %tmp.38;
+        symbol [ id %id.6 70 20 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 71 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %onCount.7 = local;
+        symbol [ onCount %onCount.7 71 20 27 ];
+        %tmp.39 = lgetv %room.4;
+        symbol [ room %tmp.39 71 30 34 ];
+        symbol [ get %tmp.40 71 35 38 ];
+        %tmp.40 = getv function %tmp.39 :get;
+        %tmp.41 = "on_count";
+        %tmp.42 = invoke %tmp.39 %tmp.40(%tmp.41);
+        %tmp.43 = as %tmp.42 Number;
+        symbol [ Number %tmp.43 71 54 60 ];
+        lputv %onCount.7 %tmp.43;
+        symbol [ onCount %onCount.7 71 20 27 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 72 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %deviceCount.8 = local;
+        symbol [ deviceCount %deviceCount.8 72 20 31 ];
+        %tmp.44 = lgetv %room.4;
+        symbol [ room %tmp.44 72 34 38 ];
+        symbol [ get %tmp.45 72 39 42 ];
+        %tmp.45 = getv function %tmp.44 :get;
+        %tmp.46 = "device_count";
+        %tmp.47 = invoke %tmp.44 %tmp.45(%tmp.46);
+        %tmp.48 = as %tmp.47 Number;
+        symbol [ Number %tmp.48 72 62 68 ];
+        lputv %deviceCount.8 %tmp.48;
+        symbol [ deviceCount %deviceCount.8 72 20 31 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 73 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop" ]
+        %sublabel.9 = local;
+        symbol [ sublabel %sublabel.9 73 20 28 ];
+        %tmp.49 = lgetv %onCount.7;
+        symbol [ onCount %tmp.49 73 31 38 ];
+        symbol [ toString %tmp.50 73 39 47 ];
+        %tmp.50 = getv function %tmp.49 :toString;
+        %tmp.51 = invoke %tmp.49 %tmp.50();
+        %tmp.52 = "/";
+        %tmp.53 = add %tmp.51 %tmp.52;
+        %tmp.54 = lgetv %deviceCount.8;
+        symbol [ deviceCount %tmp.54 73 58 69 ];
+        symbol [ toString %tmp.55 73 70 78 ];
+        %tmp.55 = getv function %tmp.54 :toString;
+        %tmp.56 = invoke %tmp.54 %tmp.55();
+        %tmp.57 = add %tmp.53 %tmp.56;
+        %tmp.58 = " on";
+        %tmp.59 = add %tmp.57 %tmp.58;
+        lputv %sublabel.9 %tmp.59;
+        symbol [ sublabel %sublabel.9 73 20 28 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 75 16 ]
+        %tmp.60 = lgetv %menu.1;
+        symbol [ menu %tmp.60 75 16 20 ];
+        symbol [ addItem %tmp.61 75 21 28 ];
+        %tmp.61 = getv function %tmp.60 :addItem;
+        symbol [ WatchUi %tmp.64 75 33 40 ];
+        %tmp.64 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.65 75 41 55 ];
+        %tmp.65 = getv function ? %tmp.64 :ToggleMenuItem;
+        %tmp.66 = lgetv %name.5;
+        symbol [ name %tmp.66 76 20 24 ];
+        %tmp.67 = newd 2;
+        %tmp.69 = const :enabled;
+        symbol [ enabled %tmp.69 77 22 29 const ];
+        %tmp.70 = lgetv %sublabel.9;
+        symbol [ sublabel %tmp.70 77 33 41 ];
+        %tmp.71 = dup %tmp.67;
+        %tmp.72 = aputv %tmp.71 %tmp.69 %tmp.70;
+        %tmp.74 = const :disabled;
+        symbol [ disabled %tmp.74 77 44 52 const ];
+        %tmp.75 = "All off";
+        %tmp.76 = dup %tmp.72;
+        %tmp.77 = aputv %tmp.76 %tmp.74 %tmp.75;
+        %tmp.78 = "room:";
+        %tmp.79 = lgetv %id.6;
+        symbol [ id %tmp.79 78 30 32 ];
+        %tmp.80 = add %tmp.78 %tmp.79;
+        %tmp.81 = lgetv %onCount.7;
+        symbol [ onCount %tmp.81 79 20 27 ];
+        %tmp.82 = 0;
+        %tmp.83 = gt %tmp.81 %tmp.82;
+        %tmp.84 = null;
+        %tmp.62 = newc %tmp.65 (%tmp.66, %tmp.77, %tmp.80, %tmp.83, %tmp.84);
+        invoke %tmp.60 %tmp.61(%tmp.62);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_51_82_12_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_incr:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 67 ]
+        %tmp.87 = lgetv %i.3;
+        symbol [ i %tmp.87 67 46 47 ];
+        %tmp.88 = add %tmp.87 1;
+        lputv %i.3 %tmp.88;
+        symbol [ i %i.3 67 46 47 ];
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_test;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_67_12_82_12_for_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_31_83_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_8_83_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_65_8_83_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 85 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_8_106_8_if_stmt:
+        symbol [ _groupData %tmp.90 85 12 22 ];
+        %tmp.90 = getv ? :_groupData;
+        %tmp.91 = null;
+        %tmp.92 = ne %tmp.90 %tmp.91;
+        bf %tmp.92 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_8_106_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_8_106_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_32_106_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 86 12 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_32_106_8_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_32_106_8_stop" ]
+        %groups.10 = local;
+        symbol [ groups %groups.10 86 16 22 ];
+        symbol [ _groupData %tmp.94 86 25 35 ];
+        %tmp.94 = getv ? :_groupData;
+        %tmp.95 = as %tmp.94 { (!Null) };
+        %tmp.96 = as %tmp.95 Array;
+        symbol [ Array %tmp.96 86 39 44 ];
+        lputv %groups.10 %tmp.96;
+        symbol [ groups %groups.10 86 16 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 87 12 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_16_87_88_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_16_87_50_begin:
+        %tmp.97 = lgetv %groups.10;
+        symbol [ groups %tmp.97 87 16 22 ];
+        symbol [ size %tmp.98 87 23 27 ];
+        %tmp.98 = getv function %tmp.97 :size;
+        %tmp.99 = invoke %tmp.97 %tmp.98();
+        %tmp.100 = 0;
+        %tmp.101 = gt %tmp.99 %tmp.100;
+        bf %tmp.101 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_37_87_50_true:
+        symbol [ _roomData %tmp.103 87 37 46 ];
+        %tmp.103 = getv ? :_roomData;
+        %tmp.104 = null;
+        %tmp.105 = ne %tmp.103 %tmp.104;
+        push %tmp.105;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_37_87_50_end:
+        %tmp.106 = phi [%tmp.101 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_16_87_50_begin] [%tmp.105 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_37_87_50_true] [%tmp.106 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_37_87_50_end];
+        bf %tmp.106 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_58_87_88_true:
+        symbol [ _roomData %tmp.108 87 59 68 ];
+        %tmp.108 = getv ? :_roomData;
+        %tmp.109 = as %tmp.108 { (!Null) };
+        %tmp.110 = as %tmp.109 Array;
+        symbol [ Array %tmp.110 87 72 77 ];
+        symbol [ size %tmp.111 87 79 83 ];
+        %tmp.111 = getv function %tmp.110 :size;
+        %tmp.112 = invoke %tmp.110 %tmp.111();
+        %tmp.113 = 0;
+        %tmp.114 = gt %tmp.112 %tmp.113;
+        push %tmp.114;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_58_87_88_end:
+        %tmp.115 = phi [%tmp.106 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_16_87_88_begin] [%tmp.114 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_58_87_88_true] [%tmp.115 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_58_87_88_end];
+        bf %tmp.115 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_91_89_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 88 16 ]
+        %tmp.116 = lgetv %menu.1;
+        symbol [ menu %tmp.116 88 16 20 ];
+        symbol [ addItem %tmp.117 88 21 28 ];
+        %tmp.117 = getv function %tmp.116 :addItem;
+        symbol [ WatchUi %tmp.120 88 33 40 ];
+        %tmp.120 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.121 88 41 49 ];
+        %tmp.121 = getv function ? %tmp.120 :MenuItem;
+        %tmp.122 = "--- Groups ---";
+        %tmp.123 = null;
+        %tmp.125 = const :divider;
+        symbol [ divider %tmp.125 88 75 82 const ];
+        %tmp.126 = null;
+        %tmp.118 = newc %tmp.121 (%tmp.122, %tmp.123, %tmp.125, %tmp.126);
+        invoke %tmp.116 %tmp.117(%tmp.118);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_91_89_12_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_87_12_89_12_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 90 12 ]
+        for @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_test @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_incr @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_init:
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_begin" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_end" ]
+        %i.11 = local;
+        symbol [ i %i.11 90 21 22 ];
+        %tmp.127 = 0;
+        lputv %i.11 %tmp.127;
+        symbol [ i %i.11 90 21 22 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_test:
+        %tmp.128 = lgetv %i.11;
+        symbol [ i %tmp.128 90 28 29 ];
+        %tmp.129 = lgetv %groups.10;
+        symbol [ groups %tmp.129 90 32 38 ];
+        symbol [ size %tmp.130 90 39 43 ];
+        %tmp.130 = getv function %tmp.129 :size;
+        %tmp.131 = invoke %tmp.129 %tmp.130();
+        %tmp.132 = lt %tmp.128 %tmp.131;
+        bf %tmp.132 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 91 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %group.12 = local;
+        symbol [ group %group.12 91 20 25 ];
+        %tmp.133 = lgetv %groups.10;
+        symbol [ groups %tmp.133 91 28 34 ];
+        %tmp.134 = lgetv %i.11;
+        symbol [ i %tmp.134 91 35 36 ];
+        %tmp.135 = agetv %tmp.133 %tmp.134;
+        %tmp.136 = as %tmp.135 Dictionary;
+        symbol [ Dictionary %tmp.136 91 41 51 ];
+        lputv %group.12 %tmp.136;
+        symbol [ group %group.12 91 20 25 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 92 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %name.13 = local;
+        symbol [ name %name.13 92 20 24 ];
+        %tmp.137 = lgetv %group.12;
+        symbol [ group %tmp.137 92 27 32 ];
+        symbol [ get %tmp.138 92 33 36 ];
+        %tmp.138 = getv function %tmp.137 :get;
+        %tmp.139 = "name";
+        %tmp.140 = invoke %tmp.137 %tmp.138(%tmp.139);
+        %tmp.141 = as %tmp.140 String;
+        symbol [ String %tmp.141 92 48 54 ];
+        lputv %name.13 %tmp.141;
+        symbol [ name %name.13 92 20 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 93 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %id.14 = local;
+        symbol [ id %id.14 93 20 22 ];
+        %tmp.142 = lgetv %group.12;
+        symbol [ group %tmp.142 93 25 30 ];
+        symbol [ get %tmp.143 93 31 34 ];
+        %tmp.143 = getv function %tmp.142 :get;
+        %tmp.144 = "id";
+        %tmp.145 = invoke %tmp.142 %tmp.143(%tmp.144);
+        %tmp.146 = as %tmp.145 String;
+        symbol [ String %tmp.146 93 44 50 ];
+        lputv %id.14 %tmp.146;
+        symbol [ id %id.14 93 20 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 94 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %onCount.15 = local;
+        symbol [ onCount %onCount.15 94 20 27 ];
+        %tmp.147 = lgetv %group.12;
+        symbol [ group %tmp.147 94 30 35 ];
+        symbol [ get %tmp.148 94 36 39 ];
+        %tmp.148 = getv function %tmp.147 :get;
+        %tmp.149 = "on_count";
+        %tmp.150 = invoke %tmp.147 %tmp.148(%tmp.149);
+        %tmp.151 = as %tmp.150 Number;
+        symbol [ Number %tmp.151 94 55 61 ];
+        lputv %onCount.15 %tmp.151;
+        symbol [ onCount %onCount.15 94 20 27 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 95 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %deviceCount.16 = local;
+        symbol [ deviceCount %deviceCount.16 95 20 31 ];
+        %tmp.152 = lgetv %group.12;
+        symbol [ group %tmp.152 95 34 39 ];
+        symbol [ get %tmp.153 95 40 43 ];
+        %tmp.153 = getv function %tmp.152 :get;
+        %tmp.154 = "device_count";
+        %tmp.155 = invoke %tmp.152 %tmp.153(%tmp.154);
+        %tmp.156 = as %tmp.155 Number;
+        symbol [ Number %tmp.156 95 63 69 ];
+        lputv %deviceCount.16 %tmp.156;
+        symbol [ deviceCount %deviceCount.16 95 20 31 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 96 16 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop" ]
+        %sublabel.17 = local;
+        symbol [ sublabel %sublabel.17 96 20 28 ];
+        %tmp.157 = lgetv %onCount.15;
+        symbol [ onCount %tmp.157 96 31 38 ];
+        symbol [ toString %tmp.158 96 39 47 ];
+        %tmp.158 = getv function %tmp.157 :toString;
+        %tmp.159 = invoke %tmp.157 %tmp.158();
+        %tmp.160 = "/";
+        %tmp.161 = add %tmp.159 %tmp.160;
+        %tmp.162 = lgetv %deviceCount.16;
+        symbol [ deviceCount %tmp.162 96 58 69 ];
+        symbol [ toString %tmp.163 96 70 78 ];
+        %tmp.163 = getv function %tmp.162 :toString;
+        %tmp.164 = invoke %tmp.162 %tmp.163();
+        %tmp.165 = add %tmp.161 %tmp.164;
+        %tmp.166 = " on";
+        %tmp.167 = add %tmp.165 %tmp.166;
+        lputv %sublabel.17 %tmp.167;
+        symbol [ sublabel %sublabel.17 96 20 28 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 98 16 ]
+        %tmp.168 = lgetv %menu.1;
+        symbol [ menu %tmp.168 98 16 20 ];
+        symbol [ addItem %tmp.169 98 21 28 ];
+        %tmp.169 = getv function %tmp.168 :addItem;
+        symbol [ WatchUi %tmp.172 98 33 40 ];
+        %tmp.172 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.173 98 41 55 ];
+        %tmp.173 = getv function ? %tmp.172 :ToggleMenuItem;
+        %tmp.174 = lgetv %name.13;
+        symbol [ name %tmp.174 99 20 24 ];
+        %tmp.175 = newd 2;
+        %tmp.177 = const :enabled;
+        symbol [ enabled %tmp.177 100 22 29 const ];
+        %tmp.178 = lgetv %sublabel.17;
+        symbol [ sublabel %tmp.178 100 33 41 ];
+        %tmp.179 = dup %tmp.175;
+        %tmp.180 = aputv %tmp.179 %tmp.177 %tmp.178;
+        %tmp.182 = const :disabled;
+        symbol [ disabled %tmp.182 100 44 52 const ];
+        %tmp.183 = "All off";
+        %tmp.184 = dup %tmp.180;
+        %tmp.185 = aputv %tmp.184 %tmp.182 %tmp.183;
+        %tmp.186 = "group:";
+        %tmp.187 = lgetv %id.14;
+        symbol [ id %tmp.187 101 31 33 ];
+        %tmp.188 = add %tmp.186 %tmp.187;
+        %tmp.189 = lgetv %onCount.15;
+        symbol [ onCount %tmp.189 102 20 27 ];
+        %tmp.190 = 0;
+        %tmp.191 = gt %tmp.189 %tmp.190;
+        %tmp.192 = null;
+        %tmp.170 = newc %tmp.173 (%tmp.174, %tmp.185, %tmp.188, %tmp.191, %tmp.192);
+        invoke %tmp.168 %tmp.169(%tmp.170);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_52_105_12_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_incr:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 90 ]
+        %tmp.195 = lgetv %i.11;
+        symbol [ i %tmp.195 90 47 48 ];
+        %tmp.196 = add %tmp.195 1;
+        lputv %i.11 %tmp.196;
+        symbol [ i %i.11 90 47 48 ];
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_test;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_90_12_105_12_for_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_32_106_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_8_106_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_85_8_106_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 108 8 ]
+        symbol [ WatchUi %tmp.197 108 8 15 ];
+        %tmp.197 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.198 108 16 24 ];
+        %tmp.198 = getv function %tmp.197 :pushView;
+        %tmp.199 = lgetv %menu.1;
+        symbol [ menu %tmp.199 108 25 29 ];
+        symbol [ $ %tmp.203 108 35 36 ];
+        %tmp.203 = getm $;
+        symbol [ RoomListDelegate %tmp.204 108 37 53 ];
+        %tmp.204 = getv %tmp.203 :RoomListDelegate;
+        %tmp.200 = newc %tmp.204 ();
+        symbol [ WatchUi %tmp.205 108 57 64 ];
+        %tmp.205 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_UP %tmp.206 108 65 73 ];
+        %tmp.206 = getv %tmp.205 :SLIDE_UP;
+        invoke %tmp.197 %tmp.198(%tmp.199, %tmp.200, %tmp.206);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_62_40_109_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 111; @symbol_functiondef = [onUpdate,111,13,21]; @symbol_param<0> = [dc,111,22,24]; @symbol_param<0>_type<0> = [Dc,111,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 112 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 112 8 10 ];
+        symbol [ setColor %tmp.2 112 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 112 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 112 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 112 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 112 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 113 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 113 8 10 ];
+        symbol [ clear %tmp.8 113 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 115 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 115 12 14 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 115 17 19 ];
+        symbol [ getWidth %tmp.10 115 20 28 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = 2;
+        %tmp.13 = div %tmp.11 %tmp.12;
+        lputv %cx.1 %tmp.13;
+        symbol [ cx %cx.1 115 12 14 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 116 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 116 12 14 ];
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 116 17 19 ];
+        symbol [ getHeight %tmp.15 116 20 29 ];
+        %tmp.15 = getv function %tmp.14 :getHeight;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = 2;
+        %tmp.18 = div %tmp.16 %tmp.17;
+        lputv %cy.2 %tmp.18;
+        symbol [ cy %cy.2 116 12 14 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 118 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_stmt:
+        symbol [ _loading %tmp.20 118 12 20 ];
+        %tmp.20 = getv ? :_loading;
+        bf %tmp.20 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_22_120_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 119 12 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 119 12 14 ];
+        symbol [ drawText %tmp.22 119 15 23 ];
+        %tmp.22 = getv function %tmp.21 :drawText;
+        %tmp.23 = lgetv %cx.1;
+        symbol [ cx %tmp.23 119 24 26 ];
+        %tmp.24 = lgetv %cy.2;
+        symbol [ cy %tmp.24 119 28 30 ];
+        symbol [ Graphics %tmp.25 119 32 40 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.26 119 41 52 ];
+        %tmp.26 = getv %tmp.25 :FONT_MEDIUM;
+        %tmp.27 = "Loading...";
+        symbol [ Graphics %tmp.28 119 68 76 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.29 119 77 96 ];
+        %tmp.29 = getv %tmp.28 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.30 119 99 107 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.31 119 108 128 ];
+        %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_VCENTER;
+        %tmp.32 = bitor %tmp.29 %tmp.31;
+        invoke %tmp.21 %tmp.22(%tmp.23, %tmp.24, %tmp.26, %tmp.27, %tmp.32);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_22_120_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_false:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 120 15 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_15_123_8_if_stmt:
+        symbol [ _error %tmp.34 120 19 25 ];
+        %tmp.34 = getv ? :_error;
+        %tmp.35 = null;
+        %tmp.36 = ne %tmp.34 %tmp.35;
+        bf %tmp.36 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_15_123_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_15_123_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_35_123_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 121 12 ]
+        %tmp.37 = lgetv %dc;
+        symbol [ dc %tmp.37 121 12 14 ];
+        symbol [ setColor %tmp.38 121 15 23 ];
+        %tmp.38 = getv function %tmp.37 :setColor;
+        symbol [ Graphics %tmp.39 121 24 32 ];
+        %tmp.39 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.40 121 33 42 ];
+        %tmp.40 = getv %tmp.39 :COLOR_RED;
+        symbol [ Graphics %tmp.41 121 44 52 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.42 121 53 64 ];
+        %tmp.42 = getv %tmp.41 :COLOR_BLACK;
+        invoke %tmp.37 %tmp.38(%tmp.40, %tmp.42);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc" 122 12 ]
+        %tmp.43 = lgetv %dc;
+        symbol [ dc %tmp.43 122 12 14 ];
+        symbol [ drawText %tmp.44 122 15 23 ];
+        %tmp.44 = getv function %tmp.43 :drawText;
+        %tmp.45 = lgetv %cx.1;
+        symbol [ cx %tmp.45 122 24 26 ];
+        %tmp.46 = lgetv %cy.2;
+        symbol [ cy %tmp.46 122 28 30 ];
+        symbol [ Graphics %tmp.47 122 32 40 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.48 122 41 51 ];
+        %tmp.48 = getv %tmp.47 :FONT_SMALL;
+        symbol [ _error %tmp.50 122 53 59 ];
+        %tmp.50 = getv ? :_error;
+        %tmp.51 = as %tmp.50 String;
+        symbol [ String %tmp.51 122 63 69 ];
+        symbol [ Graphics %tmp.52 122 71 79 ];
+        %tmp.52 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.53 122 80 99 ];
+        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.54 122 102 110 ];
+        %tmp.54 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.55 122 111 131 ];
+        %tmp.55 = getv %tmp.54 :TEXT_JUSTIFY_VCENTER;
+        %tmp.56 = bitor %tmp.53 %tmp.55;
+        invoke %tmp.43 %tmp.44(%tmp.45, %tmp.46, %tmp.48, %tmp.51, %tmp.56);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_35_123_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_15_123_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_120_15_123_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_118_8_123_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_RoomListView_mc_111_40_124_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/RoomListView.mc"; @line = 1; ]
+<init> {
+}

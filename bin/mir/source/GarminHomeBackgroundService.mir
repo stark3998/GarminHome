@@ -1,0 +1,223 @@
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; @symbol_importdef<2> = [Properties,1,26,36]; ]
+import Toybox.Application.Properties;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Background,2,14,24]; ]
+import Toybox.Background;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Communications,3,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [System,5,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 8; background = true; @symbol_classdef = [GarminHomeBackgroundService,8,6,33]; @symbol_extends<0> = [System,8,42,48]; @symbol_extends<1> = [ServiceDelegate,8,49,64]; ]
+class GarminHomeBackgroundService extends System.ServiceDelegate {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; ]
+    function initialize() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_10_26_12_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 11 8 ]
+        symbol [ ServiceDelegate %tmp.2 11 8 23 ];
+        %tmp.2 = getv ? :ServiceDelegate;
+        symbol [ initialize %tmp.3 11 24 34 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_10_26_12_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 14; @symbol_functiondef = [onTemporalEvent,14,13,28]; ]
+    function onTemporalEvent() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 15 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_stop" ]
+        %url.1 = local;
+        symbol [ url %url.1 15 12 15 ];
+        symbol [ Properties %tmp.1 15 18 28 ];
+        %tmp.1 = getm $.Toybox.Application.Properties;
+        symbol [ getValue %tmp.2 15 29 37 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        %tmp.3 = "apiUrl";
+        %tmp.4 = invoke %tmp.1 %tmp.2(%tmp.3);
+        %tmp.5 = as %tmp.4 String;
+        symbol [ String %tmp.5 15 51 57 ];
+        lputv %url.1 %tmp.5;
+        symbol [ url %url.1 15 12 15 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 16 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_stop" ]
+        %apiKey.2 = local;
+        symbol [ apiKey %apiKey.2 16 12 18 ];
+        symbol [ Properties %tmp.6 16 21 31 ];
+        %tmp.6 = getm $.Toybox.Application.Properties;
+        symbol [ getValue %tmp.7 16 32 40 ];
+        %tmp.7 = getv function %tmp.6 :getValue;
+        %tmp.8 = "apiKey";
+        %tmp.9 = invoke %tmp.6 %tmp.7(%tmp.8);
+        %tmp.10 = as %tmp.9 String;
+        symbol [ String %tmp.10 16 54 60 ];
+        lputv %apiKey.2 %tmp.10;
+        symbol [ apiKey %apiKey.2 16 12 18 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 18 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_79_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_55_begin:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_40_begin:
+        %tmp.11 = lgetv %url.1;
+        symbol [ url %tmp.11 18 12 15 ];
+        %tmp.12 = null;
+        %tmp.13 = eq %tmp.11 %tmp.12;
+        bt %tmp.13 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_27_18_40_false:
+        %tmp.14 = lgetv %url.1;
+        symbol [ url %tmp.14 18 27 30 ];
+        %tmp.15 = as %tmp.14 { (!Null) };
+        symbol [ equals %tmp.16 18 31 37 ];
+        %tmp.16 = getv function %tmp.15 :equals;
+        %tmp.17 = "";
+        %tmp.18 = invoke %tmp.15 %tmp.16(%tmp.17);
+        push %tmp.18;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_27_18_40_end:
+        %tmp.19 = phi [%tmp.13 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_40_begin] [%tmp.18 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_27_18_40_false] [%tmp.19 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_27_18_40_end];
+        bt %tmp.19 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_45_18_55_false:
+        %tmp.20 = lgetv %apiKey.2;
+        symbol [ apiKey %tmp.20 18 45 51 ];
+        %tmp.21 = null;
+        %tmp.22 = eq %tmp.20 %tmp.21;
+        push %tmp.22;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_45_18_55_end:
+        %tmp.23 = phi [%tmp.19 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_55_begin] [%tmp.22 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_45_18_55_false] [%tmp.23 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_45_18_55_end];
+        bt %tmp.23 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_true;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_63_18_79_false:
+        %tmp.24 = lgetv %apiKey.2;
+        symbol [ apiKey %tmp.24 18 63 69 ];
+        %tmp.25 = as %tmp.24 { (!Null) };
+        symbol [ equals %tmp.26 18 70 76 ];
+        %tmp.26 = getv function %tmp.25 :equals;
+        %tmp.27 = "";
+        %tmp.28 = invoke %tmp.25 %tmp.26(%tmp.27);
+        push %tmp.28;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_63_18_79_end:
+        %tmp.29 = phi [%tmp.23 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_12_18_79_begin] [%tmp.28 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_63_18_79_false] [%tmp.29 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_63_18_79_end];
+        bf %tmp.29 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_82_21_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 19 12 ]
+        symbol [ Background %tmp.30 19 12 22 ];
+        %tmp.30 = getm $.Toybox.Background;
+        symbol [ exit %tmp.31 19 23 27 ];
+        %tmp.31 = getv function %tmp.30 :exit;
+        %tmp.32 = null;
+        invoke %tmp.30 %tmp.31(%tmp.32);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 20 12 ]
+        ret ?;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_82_21_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_18_8_21_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 23 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_stop" ]
+        %options.3 = local;
+        symbol [ options %options.3 23 12 19 ];
+        %tmp.33 = newd 3;
+        %tmp.35 = const :method;
+        symbol [ method %tmp.35 24 13 19 const ];
+        symbol [ Communications %tmp.36 24 23 37 ];
+        %tmp.36 = getm $.Toybox.Communications;
+        symbol [ HTTP_REQUEST_METHOD_GET %tmp.37 24 38 61 ];
+        %tmp.37 = getv %tmp.36 :HTTP_REQUEST_METHOD_GET;
+        %tmp.38 = dup %tmp.33;
+        %tmp.39 = aputv %tmp.38 %tmp.35 %tmp.37;
+        %tmp.41 = const :responseType;
+        symbol [ responseType %tmp.41 25 13 25 const ];
+        symbol [ Communications %tmp.42 25 29 43 ];
+        %tmp.42 = getm $.Toybox.Communications;
+        symbol [ HTTP_RESPONSE_CONTENT_TYPE_JSON %tmp.43 25 44 75 ];
+        %tmp.43 = getv %tmp.42 :HTTP_RESPONSE_CONTENT_TYPE_JSON;
+        %tmp.44 = dup %tmp.39;
+        %tmp.45 = aputv %tmp.44 %tmp.41 %tmp.43;
+        %tmp.47 = const :headers;
+        symbol [ headers %tmp.47 26 13 20 const ];
+        %tmp.48 = newd 1;
+        %tmp.49 = "X-API-Key";
+        %tmp.50 = lgetv %apiKey.2;
+        symbol [ apiKey %tmp.50 27 31 37 ];
+        %tmp.51 = dup %tmp.48;
+        %tmp.52 = aputv %tmp.51 %tmp.49 %tmp.50;
+        %tmp.53 = dup %tmp.45;
+        %tmp.54 = aputv %tmp.53 %tmp.47 %tmp.52;
+        lputv %options.3 %tmp.54;
+        symbol [ options %options.3 23 12 19 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 31 8 ]
+        symbol [ Communications %tmp.55 31 8 22 ];
+        %tmp.55 = getm $.Toybox.Communications;
+        symbol [ makeWebRequest %tmp.56 31 23 37 ];
+        %tmp.56 = getv function %tmp.55 :makeWebRequest;
+        %tmp.57 = lgetv %url.1;
+        symbol [ url %tmp.57 32 12 15 ];
+        %tmp.58 = "/api/status";
+        %tmp.59 = add %tmp.57 %tmp.58;
+        %tmp.60 = null;
+        %tmp.61 = lgetv %options.3;
+        symbol [ options %tmp.61 34 12 19 ];
+        %tmp.62 = self;
+        symbol [ method %tmp.63 35 12 18 ];
+        %tmp.63 = getv function %tmp.62 :method;
+        %tmp.65 = const :onReceive;
+        symbol [ onReceive %tmp.65 35 20 29 const ];
+        %tmp.66 = invoke %tmp.62 %tmp.63(%tmp.65);
+        invoke %tmp.55 %tmp.56(%tmp.59, %tmp.60, %tmp.61, %tmp.66);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_14_39_37_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 39; @symbol_functiondef = [onReceive,39,13,22]; @symbol_param<0> = [responseCode,39,23,35]; @symbol_param<0>_type<0> = [Number,39,39,45]; @symbol_param<1> = [data,39,47,51]; @symbol_param<1>_type<0> = [Dictionary,39,55,65]; @symbol_param<1>_type<1> = [String,39,69,75]; ]
+    function onReceive(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_39_93_45_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 40 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_stmt:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_12_40_51_begin:
+        %tmp.1 = lgetv %responseCode;
+        symbol [ responseCode %tmp.1 40 12 24 ];
+        %tmp.2 = 200;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_35_40_51_true:
+        %tmp.4 = lgetv %data;
+        symbol [ data %tmp.4 40 35 39 ];
+        symbol [ Dictionary %tmp.6 40 51 61 ];
+        %tmp.6 = getv ? :Dictionary;
+        %tmp.7 = isa %tmp.4 %tmp.6;
+        push %tmp.7;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_35_40_51_end:
+        %tmp.8 = phi [%tmp.3 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_12_40_51_begin] [%tmp.7 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_35_40_51_true] [%tmp.8 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_35_40_51_end];
+        bf %tmp.8 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_63_42_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 41 12 ]
+        symbol [ Background %tmp.9 41 12 22 ];
+        %tmp.9 = getm $.Toybox.Background;
+        symbol [ exit %tmp.10 41 23 27 ];
+        %tmp.10 = getv function %tmp.9 :exit;
+        %tmp.11 = lgetv %data;
+        symbol [ data %tmp.11 41 28 32 ];
+        %tmp.12 = as %tmp.11 { (Dictionary) };
+        invoke %tmp.9 %tmp.10(%tmp.12);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_63_42_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_42_15_44_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc" 43 12 ]
+        symbol [ Background %tmp.13 43 12 22 ];
+        %tmp.13 = getm $.Toybox.Background;
+        symbol [ exit %tmp.14 43 23 27 ];
+        %tmp.14 = getv function %tmp.13 :exit;
+        %tmp.15 = null;
+        invoke %tmp.13 %tmp.14(%tmp.15);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_42_15_44_8_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_40_8_44_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_GarminHomeBackgroundService_mc_39_93_45_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/GarminHomeBackgroundService.mc"; @line = 1; ]
+<init> {
+}

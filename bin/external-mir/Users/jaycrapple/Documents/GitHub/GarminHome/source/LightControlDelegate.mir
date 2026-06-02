@@ -1,0 +1,425 @@
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Attention,1,14,23]; ]
+import Toybox.Attention;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Communications,2,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 6; @symbol_classdef = [LightControlDelegate,6,6,26]; @symbol_extends<0> = [WatchUi,6,35,42]; @symbol_extends<1> = [BehaviorDelegate,6,43,59]; ]
+class LightControlDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 8; @position = 16; @symbol_vardef = [_deviceId,8,16,25]; @symbol_type<0> = [String,8,29,35]; ]
+    private
+    var _deviceId as String;
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; @symbol_param<0> = [deviceId,10,24,32]; @symbol_param<0>_type<0> = [String,10,36,42]; ]
+    function initialize(deviceId as String) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_10_44_13_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 11 8 ]
+        symbol [ BehaviorDelegate %tmp.2 11 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 11 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 12 8 ]
+        %tmp.4 = lgetv %deviceId;
+        symbol [ deviceId %tmp.4 12 20 28 ];
+        symbol [ _deviceId ? 12 8 17 ];
+        putv self :_deviceId %tmp.4;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_10_44_13_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 15; @symbol_functiondef = [onTap,15,13,18]; @symbol_param<0> = [evt,15,19,22]; @symbol_param<0>_type<0> = [ClickEvent,15,26,36]; @symbol_return<0> = [Boolean,15,41,48]; ]
+    function onTap(evt as ClickEvent) as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 16 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %coords.1 = local;
+        symbol [ coords %coords.1 16 12 18 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 16 21 24 ];
+        symbol [ getCoordinates %tmp.2 16 25 39 ];
+        %tmp.2 = getv function %tmp.1 :getCoordinates;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %coords.1 %tmp.3;
+        symbol [ coords %coords.1 16 12 18 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 17 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %y.2 = local;
+        symbol [ y %y.2 17 12 13 ];
+        %tmp.4 = lgetv %coords.1;
+        symbol [ coords %tmp.4 17 16 22 ];
+        %tmp.5 = 1;
+        %tmp.6 = agetv %tmp.4 %tmp.5;
+        lputv %y.2 %tmp.6;
+        symbol [ y %y.2 17 12 13 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 18 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %screenHeight.3 = local;
+        symbol [ screenHeight %screenHeight.3 18 12 24 ];
+        %tmp.7 = 454;
+        lputv %screenHeight.3 %tmp.7;
+        symbol [ screenHeight %screenHeight.3 18 12 24 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 19 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %midpoint.4 = local;
+        symbol [ midpoint %midpoint.4 19 12 20 ];
+        %tmp.8 = lgetv %screenHeight.3;
+        symbol [ screenHeight %tmp.8 19 23 35 ];
+        %tmp.9 = 2;
+        %tmp.10 = div %tmp.8 %tmp.9;
+        lputv %midpoint.4 %tmp.10;
+        symbol [ midpoint %midpoint.4 19 12 20 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 21 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %view.5 = local;
+        symbol [ view %view.5 21 12 16 ];
+        %tmp.11 = self;
+        symbol [ getView %tmp.12 21 19 26 ];
+        %tmp.12 = getv function %tmp.11 :getView;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        lputv %view.5 %tmp.13;
+        symbol [ view %view.5 21 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 22 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_8_24_8_if_stmt:
+        %tmp.14 = lgetv %view.5;
+        symbol [ view %tmp.14 22 12 16 ];
+        %tmp.15 = null;
+        %tmp.16 = eq %tmp.14 %tmp.15;
+        bf %tmp.16 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_8_24_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_26_24_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 23 12 ]
+        %tmp.17 = false;
+        ret %tmp.17;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_26_24_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_8_24_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_22_8_24_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 26 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_8_28_8_if_stmt:
+        %tmp.18 = lgetv %view.5;
+        symbol [ view %tmp.18 26 13 17 ];
+        symbol [ isOn %tmp.19 26 18 22 ];
+        %tmp.19 = getv function %tmp.18 :isOn;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        %tmp.21 = not %tmp.20;
+        bf %tmp.21 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_8_28_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_8_28_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_26_28_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 27 12 ]
+        %tmp.22 = false;
+        ret %tmp.22;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_26_28_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_8_28_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_26_8_28_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 30 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop" ]
+        %brightness.6 = local;
+        symbol [ brightness %brightness.6 30 12 22 ];
+        %tmp.23 = lgetv %view.5;
+        symbol [ view %tmp.23 30 25 29 ];
+        symbol [ getBrightness %tmp.24 30 30 43 ];
+        %tmp.24 = getv function %tmp.23 :getBrightness;
+        %tmp.25 = invoke %tmp.23 %tmp.24();
+        lputv %brightness.6 %tmp.25;
+        symbol [ brightness %brightness.6 30 12 22 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 31 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_stmt:
+        %tmp.26 = lgetv %y.2;
+        symbol [ y %tmp.26 31 12 13 ];
+        %tmp.27 = lgetv %midpoint.4;
+        symbol [ midpoint %tmp.27 31 16 24 ];
+        %tmp.28 = lt %tmp.26 %tmp.27;
+        bf %tmp.28 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_26_33_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 32 12 ]
+        %tmp.29 = lgetv %brightness.6;
+        symbol [ brightness %tmp.29 32 12 22 ];
+        %tmp.30 = 10;
+        %tmp.31 = add %tmp.29 %tmp.30;
+        lputv %brightness.6 %tmp.31;
+        symbol [ brightness %brightness.6 32 12 22 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_26_33_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_else_false:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_33_15_35_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 34 12 ]
+        %tmp.32 = lgetv %brightness.6;
+        symbol [ brightness %tmp.32 34 12 22 ];
+        %tmp.33 = 10;
+        %tmp.34 = sub %tmp.32 %tmp.33;
+        lputv %brightness.6 %tmp.34;
+        symbol [ brightness %brightness.6 34 12 22 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_33_15_35_8_stop:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_31_8_35_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 36 8 ]
+        %tmp.35 = lgetv %view.5;
+        symbol [ view %tmp.35 36 8 12 ];
+        symbol [ setBrightness %tmp.36 36 13 26 ];
+        %tmp.36 = getv function %tmp.35 :setBrightness;
+        %tmp.37 = lgetv %brightness.6;
+        symbol [ brightness %tmp.37 36 27 37 ];
+        invoke %tmp.35 %tmp.36(%tmp.37);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 37 8 ]
+        symbol [ WatchUi %tmp.38 37 8 15 ];
+        %tmp.38 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.39 37 16 29 ];
+        %tmp.39 = getv function %tmp.38 :requestUpdate;
+        invoke %tmp.38 %tmp.39();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 39 8 ]
+        %tmp.40 = self;
+        symbol [ sendBrightnessCommand %tmp.41 39 8 29 ];
+        %tmp.41 = getv function %tmp.40 :sendBrightnessCommand;
+        %tmp.42 = lgetv %brightness.6;
+        symbol [ brightness %tmp.42 39 30 40 ];
+        invoke %tmp.40 %tmp.41(%tmp.42);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 40 8 ]
+        %tmp.43 = true;
+        ret %tmp.43;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_15_49_41_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 43; @symbol_functiondef = [onSelect,43,13,21]; @symbol_return<0> = [Boolean,43,27,34]; ]
+    function onSelect() as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 44 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_stop" ]
+        %view.1 = local;
+        symbol [ view %view.1 44 12 16 ];
+        %tmp.1 = self;
+        symbol [ getView %tmp.2 44 19 26 ];
+        %tmp.2 = getv function %tmp.1 :getView;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %view.1 %tmp.3;
+        symbol [ view %view.1 44 12 16 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 45 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_8_47_8_if_stmt:
+        %tmp.4 = lgetv %view.1;
+        symbol [ view %tmp.4 45 12 16 ];
+        %tmp.5 = null;
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bf %tmp.6 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_8_47_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_8_47_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_26_47_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 46 12 ]
+        %tmp.7 = false;
+        ret %tmp.7;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_26_47_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_8_47_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_45_8_47_8_if_end:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 49 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_stop" ]
+        %newState.2 = local;
+        symbol [ newState %newState.2 49 12 20 ];
+        %tmp.8 = lgetv %view.1;
+        symbol [ view %tmp.8 49 24 28 ];
+        symbol [ isOn %tmp.9 49 29 33 ];
+        %tmp.9 = getv function %tmp.8 :isOn;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        %tmp.11 = not %tmp.10;
+        lputv %newState.2 %tmp.11;
+        symbol [ newState %newState.2 49 12 20 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 50 8 ]
+        %tmp.12 = lgetv %view.1;
+        symbol [ view %tmp.12 50 8 12 ];
+        symbol [ setOn %tmp.13 50 13 18 ];
+        %tmp.13 = getv function %tmp.12 :setOn;
+        %tmp.14 = lgetv %newState.2;
+        symbol [ newState %tmp.14 50 19 27 ];
+        invoke %tmp.12 %tmp.13(%tmp.14);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 51 8 ]
+        symbol [ WatchUi %tmp.15 51 8 15 ];
+        %tmp.15 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.16 51 16 29 ];
+        %tmp.16 = getv function %tmp.15 :requestUpdate;
+        invoke %tmp.15 %tmp.16();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 53 8 ]
+        [ "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_start" "_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_stop" ]
+        %command.3 = local;
+        symbol [ command %command.3 53 12 19 ];
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_begin:
+        %tmp.17 = lgetv %newState.2;
+        symbol [ newState %tmp.17 53 22 30 ];
+        bf %tmp.17 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_else_false;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_true:
+        %tmp.18 = "on";
+        push %tmp.18;
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_else_false:
+        %tmp.19 = "off";
+        push %tmp.19;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_end:
+        %tmp.20 = phi [%tmp.17 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_begin] [%tmp.18 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_true] [%tmp.19 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_else_false] [%tmp.20 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_53_22_53_40_end];
+        lputv %command.3 %tmp.20;
+        symbol [ command %command.3 53 12 19 ];
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 54 8 ]
+        symbol [ ApiClient %tmp.22 54 8 17 ];
+        %tmp.22 = getv ? :ApiClient;
+        symbol [ post %tmp.23 54 18 22 ];
+        %tmp.23 = getv function %tmp.22 :post;
+        %tmp.24 = "/api/devices/";
+        symbol [ _deviceId %tmp.26 55 30 39 ];
+        %tmp.26 = getv ? :_deviceId;
+        %tmp.27 = add %tmp.24 %tmp.26;
+        %tmp.28 = "/command";
+        %tmp.29 = add %tmp.27 %tmp.28;
+        %tmp.30 = newd 1;
+        %tmp.31 = "command";
+        %tmp.32 = lgetv %command.3;
+        symbol [ command %tmp.32 56 26 33 ];
+        %tmp.33 = dup %tmp.30;
+        %tmp.34 = aputv %tmp.33 %tmp.31 %tmp.32;
+        %tmp.35 = self;
+        symbol [ method %tmp.36 57 12 18 ];
+        %tmp.36 = getv function %tmp.35 :method;
+        %tmp.38 = const :onCommandResult;
+        symbol [ onCommandResult %tmp.38 57 20 35 const ];
+        %tmp.39 = invoke %tmp.35 %tmp.36(%tmp.38);
+        invoke %tmp.22 %tmp.23(%tmp.29, %tmp.34, %tmp.39);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 59 8 ]
+        %tmp.40 = self;
+        symbol [ vibrate %tmp.41 59 8 15 ];
+        %tmp.41 = getv function %tmp.40 :vibrate;
+        invoke %tmp.40 %tmp.41();
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 60 8 ]
+        %tmp.42 = true;
+        ret %tmp.42;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_43_35_61_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 63; @symbol_functiondef = [onBack,63,13,19]; @symbol_return<0> = [Boolean,63,25,32]; ]
+    function onBack() as Boolean {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_63_33_66_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 64 8 ]
+        symbol [ WatchUi %tmp.1 64 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 64 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 64 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.4 64 32 43 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 65 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_63_33_66_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 68; @symbol_functiondef = [sendBrightnessCommand,68,21,42]; @symbol_param<0> = [brightness,68,43,53]; @symbol_param<0>_type<0> = [Number,68,57,63]; ]
+    private
+    function sendBrightnessCommand(brightness as Number) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_68_73_74_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 69 8 ]
+        symbol [ ApiClient %tmp.2 69 8 17 ];
+        %tmp.2 = getv ? :ApiClient;
+        symbol [ post %tmp.3 69 18 22 ];
+        %tmp.3 = getv function %tmp.2 :post;
+        %tmp.4 = "/api/devices/";
+        symbol [ _deviceId %tmp.6 70 30 39 ];
+        %tmp.6 = getv ? :_deviceId;
+        %tmp.7 = add %tmp.4 %tmp.6;
+        %tmp.8 = "/command";
+        %tmp.9 = add %tmp.7 %tmp.8;
+        %tmp.10 = newd 2;
+        %tmp.11 = "command";
+        %tmp.12 = "brightness";
+        %tmp.13 = dup %tmp.10;
+        %tmp.14 = aputv %tmp.13 %tmp.11 %tmp.12;
+        %tmp.15 = "value";
+        %tmp.16 = lgetv %brightness;
+        symbol [ brightness %tmp.16 71 51 61 ];
+        %tmp.17 = dup %tmp.14;
+        %tmp.18 = aputv %tmp.17 %tmp.15 %tmp.16;
+        %tmp.19 = self;
+        symbol [ method %tmp.20 72 12 18 ];
+        %tmp.20 = getv function %tmp.19 :method;
+        %tmp.22 = const :onCommandResult;
+        symbol [ onCommandResult %tmp.22 72 20 35 const ];
+        %tmp.23 = invoke %tmp.19 %tmp.20(%tmp.22);
+        invoke %tmp.2 %tmp.3(%tmp.9, %tmp.18, %tmp.23);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_68_73_74_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 76; @symbol_functiondef = [onCommandResult,76,13,28]; @symbol_param<0> = [responseCode,76,29,41]; @symbol_param<0>_type<0> = [Number,76,45,51]; @symbol_param<1> = [data,76,53,57]; @symbol_param<1>_type<0> = [Dictionary,76,61,71]; @symbol_param<1>_type<1> = [String,76,75,81]; ]
+    function onCommandResult(responseCode as Number, data as Dictionary or String or Null) as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_76_99_80_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 77 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_8_79_8_if_stmt:
+        %tmp.1 = lgetv %responseCode;
+        symbol [ responseCode %tmp.1 77 12 24 ];
+        %tmp.2 = 200;
+        %tmp.3 = ne %tmp.1 %tmp.2;
+        bf %tmp.3 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_8_79_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_8_79_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_33_79_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 78 12 ]
+        %tmp.4 = self;
+        symbol [ vibrate %tmp.5 78 12 19 ];
+        %tmp.5 = getv function %tmp.4 :vibrate;
+        invoke %tmp.4 %tmp.5();
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_33_79_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_8_79_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_77_8_79_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_76_99_80_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 82; @symbol_functiondef = [getView,82,21,28]; @symbol_return<0> = [LightControlView,82,34,50]; ]
+    private
+    function getView() as LightControlView or Null {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_82_52_84_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 83 8 ]
+        symbol [ WatchUi %tmp.1 83 15 22 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ getCurrentView %tmp.2 83 23 37 ];
+        %tmp.2 = getv function %tmp.1 :getCurrentView;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 0;
+        %tmp.5 = agetv %tmp.3 %tmp.4;
+        %tmp.6 = as %tmp.5 LightControlView or Null;
+        symbol [ LightControlView %tmp.6 83 46 62 ];
+        ret %tmp.6;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_82_52_84_4_stop:
+    }
+    [ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 86; @symbol_functiondef = [vibrate,86,23,30]; ]
+    protected
+    function vibrate() as Void {
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_86_41_90_4_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 87 8 ]
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_8_89_8_if_stmt:
+        symbol [ Attention %tmp.1 87 12 21 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        %tmp.3 = const :vibrate;
+        symbol [ vibrate %tmp.3 87 27 34 const ];
+        %tmp.4 = canhazplz %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_8_89_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_8_89_8_if_true:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_36_89_8_start:
+[ "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc" 88 12 ]
+        symbol [ Attention %tmp.5 88 12 21 ];
+        %tmp.5 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.6 88 22 29 ];
+        %tmp.6 = getv function %tmp.5 :vibrate;
+        %tmp.7 = newa 1 Array<VibeProfile>;
+        symbol [ Array %tmp.7 88 70 75 ];
+        symbol [ VibeProfile %tmp.7 88 76 87 ];
+        symbol [ Attention %tmp.10 88 35 44 ];
+        %tmp.10 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.11 88 45 56 ];
+        %tmp.11 = getv function ? %tmp.10 :VibeProfile;
+        %tmp.12 = 50;
+        %tmp.13 = 100;
+        %tmp.8 = newc %tmp.11 (%tmp.12, %tmp.13);
+        %tmp.14 = dup %tmp.7;
+        %tmp.15 = aputv %tmp.14 0 %tmp.8;
+        invoke %tmp.5 %tmp.6(%tmp.15);
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_36_89_8_stop:
+        goto @_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_8_89_8_if_end;
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_87_8_89_8_if_end:
+_Users_jaycrapple_Documents_GitHub_GarminHome_source_LightControlDelegate_mc_86_41_90_4_stop:
+    }
+}
+[ @file = "/Users/jaycrapple/Documents/GitHub/GarminHome/source/LightControlDelegate.mc"; @line = 1; ]
+<init> {
+}

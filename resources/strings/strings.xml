@@ -1,0 +1,15 @@
+<strings>
+    <string id="AppName">GarminHome</string>
+    <string id="ApiUrlTitle">Azure Function URL</string>
+    <string id="ApiKeyTitle">API Key</string>
+    <string id="Loading">Loading...</string>
+    <string id="NoData">No data yet</string>
+    <string id="Error">Error</string>
+    <string id="Rooms">Rooms</string>
+    <string id="Groups">Groups</string>
+    <string id="On">On</string>
+    <string id="Off">Off</string>
+    <string id="Brightness">Brightness</string>
+    <string id="Temperature">Temperature</string>
+    <string id="NoConnection">No connection</string>
+</strings>
